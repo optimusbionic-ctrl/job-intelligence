@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-11-28T15:50:13Z",
+  "evidence": [
+   {
+    "detail": "Graphic/Animation Designer — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/graphic-animation-designer/neend-mattress/20147228",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-11-28T15:50:13Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "cf590ab4cf",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Neend Mattress",
+ "slug": "neend-mattress",
+ "tier": 3
+}
