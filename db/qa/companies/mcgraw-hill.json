@@ -1,0 +1,30 @@
+{
+ "category": "Product / SaaS",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-11-28T21:46:12Z",
+  "evidence": [
+   {
+    "detail": "QA Automation Test Analyst — India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://himalayas.app/companies/mcgraw-hill/jobs/qa-automation-test-analyst?utm_source=api",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-11-28T21:46:12Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "dba4df8658",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "McGraw Hill",
+ "slug": "mcgraw-hill",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}
