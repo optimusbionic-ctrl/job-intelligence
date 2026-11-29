@@ -15,8 +15,8 @@
     "India",
     "Germany",
     "Switzerland",
-    "United Kingdom",
-    "Spain"
+    "Spain",
+    "United Kingdom"
    ],
    "india": 164,
    "india_samples": [
@@ -42,8 +42,8 @@
     }
    ],
    "open_samples": [],
-   "remote": 3621,
-   "restricted_remote": 3457,
+   "remote": 3419,
+   "restricted_remote": 3255,
    "restricted_samples": [
     {
      "location": "Germany",
@@ -67,17 +67,17 @@
     }
    ],
    "slug": "jobgether",
-   "total": 3621,
+   "total": 3419,
    "type": "lever",
    "url": "https://jobs.lever.co/jobgether",
    "worldwide": 0
   },
-  "changed_at": "2026-11-28T20:50:59Z",
+  "changed_at": "2026-11-29T21:51:13Z",
   "evidence": [
    {
     "detail": ".Net Developer with PLANISWARE (India); AR Collections Accountant (India); AVD Consultant - Contractual (India)",
     "kind": "board",
-    "label": "164 of 3621 open roles are located in India",
+    "label": "164 of 3419 open roles are located in India",
     "url": "https://jobs.lever.co/jobgether",
     "weight": 5
    },
@@ -92,8 +92,8 @@
   "first_checked_at": "2026-11-19T20:06:27Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "730d53b018",
-  "summary": "164 of 3621 open roles are located in India.",
+  "sig": "5bc68cc81e",
+  "summary": "164 of 3419 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,

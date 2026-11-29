@@ -1,0 +1,79 @@
+{
+ "aliases": [
+  "PostHog"
+ ],
+ "ats": {
+  "slug": "posthog",
+  "type": "ashby"
+ },
+ "careers": "https://jobs.ashbyhq.com/posthog",
+ "category": "Developer tools",
+ "classification": "Motion Intelligence registry (curated)",
+ "domain": "posthog.com",
+ "facts_note": "HQ and maturity from public company information; funding not verified",
+ "hq": "Remote-first",
+ "india_hiring": {
+  "board": {
+   "apac": 0,
+   "countries": [
+    "US | EU",
+    "United States",
+    "European Union",
+    "United Kingdom"
+   ],
+   "india": 0,
+   "india_samples": [],
+   "open_samples": [],
+   "remote": 9,
+   "restricted_remote": 8,
+   "restricted_samples": [
+    {
+     "location": "Remote",
+     "title": " Technical Support Engineer",
+     "url": "https://jobs.ashbyhq.com/PostHog/db808740-242e-4a40-ad43-d41f26c049d7"
+    },
+    {
+     "location": "Hybrid (UK)",
+     "title": "AI Research Engineer",
+     "url": "https://jobs.ashbyhq.com/PostHog/8dc3f33a-b930-4c54-b4c4-3e6bd2ff28d3"
+    },
+    {
+     "location": "Remote • Remote",
+     "title": "Animator & Motion Graphics Designer",
+     "url": "https://jobs.ashbyhq.com/PostHog/4a8a1ee5-aa45-447e-a438-919b4577f14d"
+    },
+    {
+     "location": "Remote (US)",
+     "title": "Finance Manager, Revenue Accounting",
+     "url": "https://jobs.ashbyhq.com/PostHog/2a78f2f8-4fd3-413b-9c7d-55db568e68c1"
+    }
+   ],
+   "slug": "posthog",
+   "total": 9,
+   "type": "ashby",
+   "url": "https://jobs.ashbyhq.com/posthog",
+   "worldwide": 0
+  },
+  "changed_at": "2026-11-29T21:51:13Z",
+  "evidence": [
+   {
+    "detail": "None are located in India or open worldwide; 8 remote roles are limited to named countries",
+    "kind": "board",
+    "label": "All 9 open roles are in US | EU, United States, European Union and United Kingdom",
+    "url": "https://jobs.ashbyhq.com/posthog",
+    "weight": -3
+   }
+  ],
+  "first_checked_at": "2026-11-29T21:51:13Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "6d49efcf3a",
+  "summary": "All 9 open roles are in US | EU, United States, European Union and United Kingdom. None are located in India or open worldwide; 8 remote roles are limited to named countries.",
+  "verdict": "no"
+ },
+ "logo": "https://cdn.dribbble.com/userupload/49776930/file/1dc5aee9e654650f71d95ab592b413eb.png?resize=24x24",
+ "maturity": "Growth-stage private",
+ "name": "PostHog",
+ "slug": "posthog",
+ "tier": 1
+}
