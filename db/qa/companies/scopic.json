@@ -1,0 +1,38 @@
+{
+ "category": "Product / SaaS",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-11-29T02:17:00Z",
+  "evidence": [
+   {
+    "detail": "Remote Meteorology Software QA — Worldwide",
+    "kind": "posting",
+    "label": "A current posting is open worldwide",
+    "url": "https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa-1644003973?utm_source=api",
+    "weight": 3
+   },
+   {
+    "detail": "…he passion to join the Scopic family? Apply today to join our growing team of remote professionals from around the world. TERMS OF APPLICATION By submitting an application; I consent that th…",
+    "kind": "posting",
+    "label": "Posting describes hiring across countries",
+    "url": "https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa-1644003973?utm_source=api",
+    "weight": 3
+   }
+  ],
+  "first_checked_at": "2026-11-29T02:17:00Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "79f6b02db8",
+  "summary": "No India-located roles found, but a current posting is open worldwide.",
+  "verdict": "likely"
+ },
+ "inferred": true,
+ "logo": "https://cdn-images.himalayas.app/0gc5br5geegpn5lx2l95biup8tww",
+ "name": "Scopic",
+ "slug": "scopic",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}
