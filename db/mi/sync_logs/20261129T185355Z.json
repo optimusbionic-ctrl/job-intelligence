@@ -1,8 +1,8 @@
 {
- "alerts_count": 2,
+ "alerts_count": 0,
  "changed_count": 0,
- "closed_count": 22,
- "duration_s": 84.0,
+ "closed_count": 23,
+ "duration_s": 93.9,
  "enrichment": {
   "careers_emails": 0,
   "dates_estimated": 0,
@@ -11,20 +11,20 @@
   "searches": 0
  },
  "excluded_counts": {
-  "Adjacent title without substantial motion work": 34,
-  "Character / film / game animation": 16,
-  "Generic product/UX designer (no motion specialisation in title)": 68,
+  "Adjacent title without substantial motion work": 33,
+  "Character / film / game animation": 17,
+  "Generic product/UX designer (no motion specialisation in title)": 65,
   "Graphic / illustration role": 38,
-  "Intern / junior / entry level": 24,
-  "Junior experience requirement": 4,
-  "Not a design role": 17,
-  "Not a motion role": 226,
-  "Not open to India": 101,
-  "Older than window": 136,
-  "Pure video editing role": 57,
-  "Social content role": 4,
-  "Staffing agency listing — employer not identified": 17,
-  "Talent pool / not a specific opening": 3,
+  "Intern / junior / entry level": 22,
+  "Junior experience requirement": 5,
+  "Not a design role": 60,
+  "Not a motion role": 290,
+  "Not open to India": 99,
+  "Older than window": 133,
+  "Pure video editing role": 58,
+  "Social content role": 3,
+  "Staffing agency listing — employer not identified": 14,
+  "Talent pool / not a specific opening": 2,
   "Unpaid / volunteer": 3
  },
  "excluded_samples": [
@@ -48,6 +48,13 @@
    "source": "Himalayas",
    "title": "Freelance Senior Animator",
    "url": "https://himalayas.app/companies/outpost-vfx-com/jobs/freelance-senior-animator?utm_source=api"
+  },
+  {
+   "company": "Vibrant Emotional Health",
+   "reason": "Not open to India: Restricted to United States",
+   "source": "Himalayas",
+   "title": "Senior Motion Designer",
+   "url": "https://himalayas.app/companies/vibrant-emotional-health/jobs/senior-motion-designer?utm_source=api"
   },
   {
    "company": "Bjak",
@@ -78,13 +85,6 @@
    "url": "https://himalayas.app/companies/dotyeti-design/jobs/senior-motion-graphic-designer-5252290785?utm_source=api"
   },
   {
-   "company": "Symphony Solutions",
-   "reason": "Not open to India: Restricted to Poland",
-   "source": "Himalayas",
-   "title": "Senior Motion Designer",
-   "url": "https://himalayas.app/companies/symphonysol/jobs/senior-motion-designer?utm_source=api"
-  },
-  {
    "company": "dentsu international",
    "reason": "Not open to India: Restricted to United States",
    "source": "Himalayas",
@@ -113,11 +113,11 @@
    "url": "https://himalayas.app/companies/pinterestcareers/jobs/staff-motion-designer-design-innovation-4550058863?utm_source=api"
   },
   {
-   "company": "Wolf Games",
-   "reason": "Not open to India: Restricted to United States",
+   "company": "Paintgun",
+   "reason": "Not open to India: Restricted to Germany",
    "source": "Himalayas",
-   "title": "Senior Video Editor & AI Motion Designer",
-   "url": "https://himalayas.app/companies/wolf-games/jobs/senior-video-editor-ai-motion-designer?utm_source=api"
+   "title": "Motion Designer (Freelance)",
+   "url": "https://himalayas.app/companies/paintgun/jobs/motion-designer-freelance?utm_source=api"
   },
   {
    "company": "Red Door Collaborative",
@@ -218,20 +218,6 @@
    "url": "https://weworkremotely.com/remote-jobs/silverback-strategies-senior-motion-graphic-designer-remote"
   },
   {
-   "company": "Moon Active",
-   "reason": "Not open to India: Restricted to Spain",
-   "source": "Jobicy",
-   "title": "Generative Motion Artist",
-   "url": "https://jobicy.com/jobs/164045-generative-motion-artist"
-  },
-  {
-   "company": "M+C Saatchi World Services",
-   "reason": "Not open to India: On-site outside India (Washington, D. C., United States), no sponsorship stated",
-   "source": "Dribbble Jobs",
-   "title": "Motion Graphics Designer",
-   "url": "https://dribbble.com/jobs/311429-Motion-Graphics-Designer"
-  },
-  {
    "company": "JoVE",
    "reason": "Junior experience requirement",
    "source": "Workable job marketplace",
@@ -251,6 +237,13 @@
    "source": "Workable job marketplace",
    "title": "Motion Capture (Mocap) Animator",
    "url": "https://jobs.workable.com/view/mDz6MBZsQUZ7nAUfDtdPCw/remote-motion-capture-(mocap)-animator-in-hyderabad-at-side"
+  },
+  {
+   "company": "robusta",
+   "reason": "Junior experience requirement",
+   "source": "Workable job marketplace",
+   "title": "Motion Designer - Remote - RTG (Immediate Hire)",
+   "url": "https://jobs.workable.com/view/xb6HjkqyQV7FpvsShPc1HG/motion-designer---remote---rtg-(immediate-hire)-in-cairo-at-robusta"
   },
   {
    "company": "Skin + Me",
@@ -344,13 +337,6 @@
    "url": "https://jobs.workable.com/view/edan7pH4QDYkuHeLxWy3bW/remote-senior-animator%2F-technical-animator---freelance-talent-pool-(2027-opportunities-in-poland-at-keywords-studios"
   },
   {
-   "company": "Keywords Studios",
-   "reason": "Talent pool / not a specific opening",
-   "source": "Workable job marketplace",
-   "title": "Senior Animator/ Technical Animator - Freelance Talent Pool (2027 Opportunities",
-   "url": "https://jobs.workable.com/view/9H4xZc8nFWcYhFCddFQeSH/remote-senior-animator%2F-technical-animator---freelance-talent-pool-(2027-opportunities-in-belgium-at-keywords-studios"
-  },
-  {
    "company": "Freelancer.com",
    "reason": "Not open to India: On-site outside India (Sydney, New South Wales, Australia), no sponsorship stated",
    "source": "Workable job marketplace",
@@ -372,13 +358,6 @@
    "url": "https://jobs.workable.com/view/bKpeEvSFRc7VjzcMbN1VhD/remote-freelance-marketing-artist%3A-video-editor%2C-motion-graphics-designers-in-amman-at-tamatem"
   },
   {
-   "company": "Zain Cash Jordan",
-   "reason": "Intern / junior / entry level",
-   "source": "Workable job marketplace",
-   "title": "Motion Graphic Designer & Video Editor-internship",
-   "url": "https://jobs.workable.com/view/oTHGPodgXGtqcWDn3jcmMS/motion-graphic-designer-%26-video-editor-internship-in-amman-at-zain-cash-jordan"
-  },
-  {
    "company": "Lifely",
    "reason": "Not open to India: Restricted to Malaysia",
    "source": "Workable job marketplace",
@@ -398,6 +377,13 @@
    "source": "Shine.com",
    "title": "Junior / Senior Graphic Designer + Motion Graphics Designer",
    "url": "https://www.shine.com/jobs/junior-senior-graphic-designer-motion-graphics-designer/kreata-global/20079260"
+  },
+  {
+   "company": "Modmacon",
+   "reason": "Character / film / game animation",
+   "source": "Shine.com",
+   "title": "Animator/ Senior Animator",
+   "url": "https://www.shine.com/jobs/animator-senior-animator/modmacon/20155063"
   },
   {
    "company": "Lilo And Stitch Merchandise Pvt Ltd",
@@ -647,23 +633,9 @@
   {
    "company": "Plum",
    "reason": "Intern / junior / entry level",
-   "source": "Plum careers (Kula, via search index)",
+   "source": "Plum careers (via search index)",
    "title": "Senior Associate, Motion Designer",
    "url": "https://careers.kula.ai/plumhq/8480/apply"
-  },
-  {
-   "company": "TIGI HR",
-   "reason": "Staffing agency listing — employer not identified",
-   "source": "Web (via search index)",
-   "title": "Motion Designer",
-   "url": "https://jobs.weekday.works/motion-designer-at-tigi-hr-4387329678"
-  },
-  {
-   "company": "Recruvento",
-   "reason": "Staffing agency listing — employer not identified",
-   "source": "Web (via search index)",
-   "title": "Motion Graphic Designer",
-   "url": "https://jobs.weekday.works/motion-graphic-designer-at-recruvento-4406946816"
   },
   {
    "company": "Talent Pro",
@@ -671,13 +643,6 @@
    "source": "Cutshort (via search index)",
    "title": "Senior Motion Graphics Designer",
    "url": "https://cutshort.io/job/Senior-Motion-Graphics-Designer-Bengaluru-Bangalore-Mangaluru-Talent-Pro--pWLDYA3m"
-  },
-  {
-   "company": "TIGI HR Solution Pvt Ltd",
-   "reason": "Staffing agency listing — employer not identified",
-   "source": "Cutshort (via search index)",
-   "title": "Motion Graphic Designer",
-   "url": "https://cutshort.io/job/Motion-Graphic-Designer-Ahmedabad-TIGI-HR-Solution-Pvt-Ltd--imTcKOCW"
   },
   {
    "company": "Jobgether",
@@ -799,28 +764,28 @@
    "url": "https://www.jobtarget.com/jobs/jt-foehbw1qz7/senior-motion-designer-india"
   }
  ],
- "finished_at": "2026-11-27T14:59:10Z",
+ "finished_at": "2026-11-29T18:55:29Z",
  "fx": {
-  "as_of": "Fri, 27 Nov 2026 00:02:31 +0000",
+  "as_of": "Sun, 29 Nov 2026 00:02:31 +0000",
   "source": "https://open.er-api.com/v6/latest/USD (ExchangeRate-API open access)",
-  "usd_inr": 92.520426
+  "usd_inr": 92.944558
  },
- "id": "20261127T145746Z",
+ "id": "20261129T185355Z",
  "india_checks": {
-  "companies": 148,
+  "companies": 154,
   "roles_clarified": 3,
   "verdicts": {
    "likely": 2,
    "no": 5,
-   "unclear": 48,
-   "yes": 93
+   "unclear": 43,
+   "yes": 104
   },
   "web_checked": 0
  },
- "kept": 133,
- "new_count": 2,
+ "kept": 134,
+ "new_count": 0,
  "pipeline_version": "2.1.0",
- "raw_count": 903,
+ "raw_count": 998,
  "source_status": {
   "ashby": {
    "boards": 89,
@@ -830,12 +795,12 @@
   },
   "cutshort": {
    "fetched": 45,
-   "ms": 40966,
+   "ms": 37338,
    "ok": true
   },
   "dribbble": {
-   "fetched": 25,
-   "ms": 10377,
+   "fetched": 24,
+   "ms": 8327,
    "ok": true
   },
   "greenhouse": {
@@ -848,18 +813,18 @@
    "ok": true
   },
   "himalayas": {
-   "fetched": 255,
-   "ms": 21813,
+   "fetched": 254,
+   "ms": 13227,
    "ok": true
   },
   "hn": {
    "fetched": 1,
-   "ms": 7243,
+   "ms": 6853,
    "ok": true
   },
   "jobicy": {
-   "fetched": 43,
-   "ms": 3002,
+   "fetched": 148,
+   "ms": 3023,
    "ok": true
   },
   "lever": {
@@ -869,23 +834,23 @@
    "ok": true
   },
   "motionographer": {
-   "fetched": 1,
-   "ms": 235,
+   "fetched": 0,
+   "ms": 4517,
    "ok": true
   },
   "remoteok": {
-   "fetched": 89,
-   "ms": 7485,
+   "fetched": 86,
+   "ms": 6663,
    "ok": true
   },
   "remotive": {
-   "fetched": 17,
-   "ms": 4847,
+   "fetched": 16,
+   "ms": 4356,
    "ok": true
   },
   "shine": {
-   "fetched": 30,
-   "ms": 17435,
+   "fetched": 29,
+   "ms": 10531,
    "ok": true
   },
   "smartrecruiters": {
@@ -895,20 +860,20 @@
    "ok": true
   },
   "workable": {
-   "fetched": 53,
-   "ms": 24850,
+   "fetched": 52,
+   "ms": 21705,
    "ok": true
   },
   "workingnomads": {
    "fetched": 36,
-   "ms": 459,
+   "ms": 70,
    "ok": true
   },
   "wwr": {
    "fetched": 37,
-   "ms": 360,
+   "ms": 929,
    "ok": true
   }
  },
- "started_at": "2026-11-27T14:57:46Z"
+ "started_at": "2026-11-29T18:53:55Z"
 }
