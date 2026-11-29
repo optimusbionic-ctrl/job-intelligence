@@ -3,14 +3,22 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-10-22T12:28:52Z",
-  "evidence": [],
+  "changed_at": "2026-11-29T01:08:42Z",
+  "evidence": [
+   {
+    "detail": "Motion Designer — India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://jobs.weekday.works/motion-designer-at-tigi-hr-4387329678",
+    "weight": 5
+   }
+  ],
   "first_checked_at": "2026-10-22T12:28:52Z",
   "india_based": false,
   "method": "Careers board, posting text, web search",
-  "sig": "54391d7cdf",
-  "summary": "No public evidence yet about hiring from India.",
-  "verdict": "unclear",
+  "sig": "b3eff5f8fb",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes",
   "web": {
    "checked_at": "2026-10-22T13:27:49Z",
    "query": "\"Tigi HR\" careers (India OR \"work from anywhere\" OR countries OR \"employer of record\" OR \"remote\")",
@@ -49,7 +57,7 @@
   }
  },
  "inferred": true,
- "name": "Tigi HR",
+ "name": "TIGI HR",
  "slug": "tigi-hr",
  "tier": 3
 }

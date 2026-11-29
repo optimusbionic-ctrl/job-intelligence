@@ -3,14 +3,22 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-28T00:24:34Z",
-  "evidence": [],
+  "changed_at": "2026-11-29T01:06:49Z",
+  "evidence": [
+   {
+    "detail": "QA Engineer, Software (Slot Game Exp Mandate) — Bengaluru",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://builtinbengaluru.in/job/qa-engineer-software-slot-game-exp-mandate/8740656",
+    "weight": 5
+   }
+  ],
   "first_checked_at": "2026-10-19T15:45:44Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "54391d7cdf",
-  "summary": "No public evidence yet about hiring from India.",
-  "verdict": "unclear"
+  "sig": "9e9d7f53eb",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
  },
  "inferred": true,
  "name": "SciPlay",

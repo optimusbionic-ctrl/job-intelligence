@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-27T01:21:22Z",
+  "changed_at": "2026-11-29T01:08:42Z",
   "evidence": [
    {
-    "detail": "Senior Motion Designer — Bengaluru, India",
+    "detail": "Senior Motion Designer — India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.foundit.in/job/senior-motion-designer-kwalee-bengaluru-bangalore-36886724",
+    "url": "https://jobs.weekday.works/senior-motion-designer-at-kwalee-4310333644",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-03T18:34:57Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "22ec6a8ab6",
+  "sig": "e249b61c7a",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

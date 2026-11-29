@@ -6,32 +6,34 @@
  "company": "SciPlay",
  "company_slug": "sciplay",
  "concerns": [
-  "Employer has not confirmed hiring from India",
+  "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
   "Full description not available from this source"
  ],
  "contacts_count": 0,
- "content_hash": "a2311a59dd1a",
+ "content_hash": "f43d14fea485",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-10-19T15:45:44Z",
- "fit": 69,
+ "fit": 73,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
  "id": "815f322e9fda93",
  "include_reason": "Slot / casino / real-money game QA",
  "india": {
-  "cities": [],
-  "company": "unclear",
-  "reason": "Location not stated",
-  "status": "unconfirmed",
+  "cities": [
+   "Bengaluru"
+  ],
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
   "visa": false
  },
  "kind": "slot-qa",
- "last_verified": "2026-11-28T00:24:34Z",
- "location": "",
+ "last_verified": "2026-11-29T01:06:49Z",
+ "location": "Bengaluru",
  "logo": null,
  "needs_review": false,
  "official": false,
@@ -46,7 +48,7 @@
   "ai": 55,
   "comp": 60,
   "company": 66,
-  "location": 36,
+  "location": 60,
   "seniority": 84,
   "skill": 86
  },
@@ -60,17 +62,8 @@
    "kind": "search",
    "name": "Built In Bengaluru (via search index)",
    "posted_at": null,
-   "seen_at": "2026-11-28T00:24:34Z",
+   "seen_at": "2026-11-29T01:06:49Z",
    "url": "https://builtinbengaluru.in/job/qa-engineer-software-slot-game-exp-mandate/8740656"
-  },
-  {
-   "id": "web",
-   "job_id": "https://builtinbengaluru.in/job/qa-engineer-software-2-4-years/3578825",
-   "kind": "search",
-   "name": "Web (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-11-28T00:24:34Z",
-   "url": "https://builtinbengaluru.in/job/qa-engineer-software-2-4-years/3578825"
   }
  ],
  "specializations": [
@@ -85,9 +78,10 @@
  "url": "https://builtinbengaluru.in/job/qa-engineer-software-slot-game-exp-mandate/8740656",
  "why": [
   "Slot / casino game QA — you have tested slot mechanics, betting, payouts and bonus features (Savannah)",
-  "Platforms you test on: Slot / casino games"
+  "Platforms you test on: Slot / casino games",
+  "Location lists India"
  ],
- "work_mode": "unspecified",
+ "work_mode": "onsite",
  "years_max": null,
  "years_min": null
 }
