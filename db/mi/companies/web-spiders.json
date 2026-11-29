@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-11-29T06:02:01Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphics Designer (2D, 3D & Video) — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphics-designer-2d-3d-video/web-spiders/20025532",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-11-29T06:02:01Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "8f641100b8",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Web Spiders",
+ "slug": "web-spiders",
+ "tier": 3
+}

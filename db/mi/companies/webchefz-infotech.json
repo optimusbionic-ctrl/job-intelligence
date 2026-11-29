@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-11-29T06:02:01Z",
+  "evidence": [
+   {
+    "detail": "Creative Motion Designer (India) — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/creative-motion-designer-india/webchefz-infotech/20142069",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-11-29T06:02:01Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "d0f0c6f3f2",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Webchefz Infotech",
+ "slug": "webchefz-infotech",
+ "tier": 3
+}

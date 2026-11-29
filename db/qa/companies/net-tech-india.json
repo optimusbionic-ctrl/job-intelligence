@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-11-29T05:59:22Z",
+  "evidence": [
+   {
+    "detail": "Software Tester - Software Testing, Automation Testing, Manual Testing — Navi Mumbai, Mumbai City, Thane, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-tester-software-testing-automation-testing-manual-testing/net-tech-india/20163637",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-11-29T05:59:22Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "96d7299578",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Net Tech India",
+ "slug": "net-tech-india",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
