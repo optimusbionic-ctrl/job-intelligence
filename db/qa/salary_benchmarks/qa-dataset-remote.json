@@ -1,42 +1,15 @@
 {
- "avg": 5204895,
+ "avg": 3662286,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 6056174,
+ "high": 5576673,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 2788337,
+ "low": 3346004,
  "market": "Remote (global)",
- "n": 12,
+ "n": 6,
  "retrieved_at": "2026-11-29",
  "samples": [
-  {
-   "company": "Kwanii",
-   "currency": "PHP",
-   "location": "Philippines",
-   "max": 600000,
-   "min": 600000,
-   "title": "QA Analyst (WFH, Full-Time)",
-   "url": "https://himalayas.app/companies/kwanii/jobs/qa-analyst-wfh-full-time?utm_source=api"
-  },
-  {
-   "company": "AIDA Recruitment",
-   "currency": "USD",
-   "location": "Ukraine",
-   "max": 17400,
-   "min": 10800,
-   "title": "Manual QA Engineer",
-   "url": "https://himalayas.app/companies/aida-recruitment/jobs/manual-qa-engineer?utm_source=api"
-  },
-  {
-   "company": "Storware Sp. z o.o.",
-   "currency": "PLN",
-   "location": "Poland",
-   "max": 108000,
-   "min": 84000,
-   "title": "Manual Tester with Linux (QA team)",
-   "url": "https://himalayas.app/companies/storware-sp-z-o-o/jobs/manual-tester-with-linux-qa-team?utm_source=api"
-  },
   {
    "company": "Syd Life AI",
    "currency": "USD",
@@ -83,15 +56,6 @@
    "url": "https://himalayas.app/companies/lavendo/jobs/qa-tester-data-privacy-platform-dc?utm_source=api"
   },
   {
-   "company": "9th Way Insignia",
-   "currency": "USD",
-   "location": "United States",
-   "max": 67500,
-   "min": 62818,
-   "title": "Junior Tester",
-   "url": "https://himalayas.app/companies/9th-way-insignia/jobs/junior-tester?utm_source=api"
-  },
-  {
    "company": "ICF",
    "currency": "USD",
    "location": "United States",
@@ -99,24 +63,6 @@
    "min": 67355,
    "title": "Quality Assurance Analyst",
    "url": "https://himalayas.app/companies/icf/jobs/quality-assurance-analyst?utm_source=api"
-  },
-  {
-   "company": "OpenDataJobs",
-   "currency": "USD",
-   "location": "United States",
-   "max": 140000,
-   "min": 100000,
-   "title": "QA Tester",
-   "url": "https://himalayas.app/companies/opendatajobs/jobs/qa-tester?utm_source=api"
-  },
-  {
-   "company": "Xperteez Technology",
-   "currency": "USD",
-   "location": "United States",
-   "max": 140000,
-   "min": 100000,
-   "title": "QA Engineer",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/qa-engineer?utm_source=api"
   }
  ],
  "source_name": "QA Intelligence dataset",
