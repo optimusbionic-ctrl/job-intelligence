@@ -18,17 +18,12 @@
     "Portugal",
     "Bulgaria"
    ],
-   "india": 29,
+   "india": 28,
    "india_samples": [
     {
      "location": "Bengaluru",
      "title": " Akeneo PIM & SFCC L2 Support",
      "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/4958966101"
-    },
-    {
-     "location": "Bengaluru",
-     "title": ".NET Architect",
-     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5026823101"
     },
     {
      "location": "Bengaluru",
@@ -39,6 +34,11 @@
      "location": "Bengaluru",
      "title": "AI Tech Lead",
      "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/4947666101"
+    },
+    {
+     "location": "Bengaluru",
+     "title": "AI-Technical Lead",
+     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/4948275101"
     }
    ],
    "open_samples": [],
@@ -67,17 +67,17 @@
     }
    ],
    "slug": "valtech",
-   "total": 124,
+   "total": 122,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/valtech",
    "worldwide": 0
   },
-  "changed_at": "2026-11-30T12:07:21Z",
+  "changed_at": "2026-11-30T14:48:09Z",
   "evidence": [
    {
-    "detail": " Akeneo PIM & SFCC L2 Support (Bengaluru); .NET Architect (Bengaluru); AEM - Developer / Senior Developer (Bengaluru)",
+    "detail": " Akeneo PIM & SFCC L2 Support (Bengaluru); AEM - Developer / Senior Developer (Bengaluru); AI Tech Lead (Bengaluru)",
     "kind": "board",
-    "label": "29 of 124 open roles are located in India",
+    "label": "28 of 122 open roles are located in India",
     "url": "https://boards.greenhouse.io/valtech",
     "weight": 5
    },
@@ -92,8 +92,8 @@
   "first_checked_at": "2026-11-13T15:44:28Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "1c2bb9bb11",
-  "summary": "29 of 124 open roles are located in India.",
+  "sig": "caa9b60dc1",
+  "summary": "28 of 122 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,
