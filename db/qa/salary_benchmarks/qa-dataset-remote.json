@@ -1,13 +1,13 @@
 {
- "avg": 3353565,
+ "avg": 5216656,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 6069859,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 2189355,
+ "low": 2794637,
  "market": "Remote (global)",
- "n": 9,
+ "n": 12,
  "retrieved_at": "2026-11-30",
  "samples": [
   {
@@ -56,6 +56,24 @@
    "url": "https://himalayas.app/companies/mercor/jobs/linguistic-qa-expert-fully-remote-upto-18-hr?utm_source=api"
   },
   {
+   "company": "IRIUM",
+   "currency": "EUR",
+   "location": "Spain",
+   "max": 37000,
+   "min": 35000,
+   "title": "QA Tester",
+   "url": "https://himalayas.app/companies/irium/jobs/qa-tester?utm_source=api"
+  },
+  {
+   "company": "micro1",
+   "currency": "USD",
+   "location": "United States",
+   "max": 70000,
+   "min": 42000,
+   "title": "AI Product Tester (Consumer Safety & Security)",
+   "url": "https://himalayas.app/companies/micro1/jobs/ai-product-tester-consumer-safety-security?utm_source=api"
+  },
+  {
    "company": "Lavendo",
    "currency": "USD",
    "location": "United States",
@@ -72,6 +90,15 @@
    "min": 62818,
    "title": "Junior Tester",
    "url": "https://himalayas.app/companies/9th-way-insignia/jobs/junior-tester?utm_source=api"
+  },
+  {
+   "company": "ICF",
+   "currency": "USD",
+   "location": "United States",
+   "max": 114503,
+   "min": 67355,
+   "title": "Quality Assurance Analyst",
+   "url": "https://himalayas.app/companies/icf/jobs/quality-assurance-analyst?utm_source=api"
   },
   {
    "company": "OpenDataJobs",
