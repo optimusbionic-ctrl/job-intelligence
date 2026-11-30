@@ -13,8 +13,8 @@
     "Canada",
     "Brazil",
     "India",
-    "Germany",
     "United Kingdom",
+    "Germany",
     "Spain",
     "Switzerland"
    ],
@@ -42,8 +42,8 @@
     }
    ],
    "open_samples": [],
-   "remote": 3946,
-   "restricted_remote": 3772,
+   "remote": 4052,
+   "restricted_remote": 3878,
    "restricted_samples": [
     {
      "location": "Nigeria",
@@ -56,28 +56,28 @@
      "url": "https://jobs.lever.co/jobgether/58fec703-e7a8-4d9c-bd29-e0093978e31d"
     },
     {
+     "location": "Spain",
+     "title": "(English C1) Senior Full Stack Developer",
+     "url": "https://jobs.lever.co/jobgether/59d17fe9-0dae-44aa-bb57-ee84e7e0580c"
+    },
+    {
      "location": "Denmark",
      "title": "(English C1) Senior Full Stack Developer",
      "url": "https://jobs.lever.co/jobgether/a0be7b01-a98c-43b3-ac50-d1026804f2eb"
-    },
-    {
-     "location": "Poland",
-     "title": "(English C1) Senior Full Stack Developer",
-     "url": "https://jobs.lever.co/jobgether/c037c8b5-baa1-4ad8-94dd-20e8d41eaea9"
     }
    ],
    "slug": "jobgether",
-   "total": 3946,
+   "total": 4052,
    "type": "lever",
    "url": "https://jobs.lever.co/jobgether",
    "worldwide": 0
   },
-  "changed_at": "2026-11-30T10:52:02Z",
+  "changed_at": "2026-11-30T13:20:54Z",
   "evidence": [
    {
     "detail": ".Net Developer with PLANISWARE (India); AR Collections Accountant (India); AVD Consultant - Contractual (India)",
     "kind": "board",
-    "label": "174 of 3946 open roles are located in India",
+    "label": "174 of 4052 open roles are located in India",
     "url": "https://jobs.lever.co/jobgether",
     "weight": 5
    },
@@ -92,8 +92,8 @@
   "first_checked_at": "2026-11-19T20:06:27Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "55d1884293",
-  "summary": "174 of 3946 open roles are located in India.",
+  "sig": "2233006b7c",
+  "summary": "174 of 4052 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,
