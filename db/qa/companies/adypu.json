@@ -1,0 +1,31 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "domain": "adypu.edu.in",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-11-30T12:07:21Z",
+  "evidence": [
+   {
+    "detail": "Automation Test Engineer — India (Remote)",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://jobs.workable.com/view/jzGR2bwPgX7uNWLcrweUT4/remote-automation-test-engineer-in-india-at-adypu",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-11-30T12:07:21Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "c9be8caa43",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "ADYPU",
+ "slug": "adypu",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

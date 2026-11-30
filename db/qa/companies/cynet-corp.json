@@ -1,0 +1,32 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "domain": "cynetcorp.com",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-11-30T12:07:21Z",
+  "evidence": [
+   {
+    "detail": "AI-Enabled Automation QA Engineer — Dehradun, Uttarakhand, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://jobs.workable.com/view/ofYRbVWidezk4LKovzgF4T/ai-enabled-automation-qa-engineer-in-dehradun-at-cynet-corp",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-11-30T12:07:21Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "66198f1722",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/696907/logo",
+ "name": "Cynet Corp",
+ "slug": "cynet-corp",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
