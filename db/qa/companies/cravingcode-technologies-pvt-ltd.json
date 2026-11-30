@@ -3,14 +3,22 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-10-19T15:45:44Z",
-  "evidence": [],
+  "changed_at": "2026-11-30T01:14:23Z",
+  "evidence": [
+   {
+    "detail": "Jr. Quality Assurance Tester — Mumbai",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://hiremee.co.in/jobs-list/cravingcode-technologies-pvt-ltd/jr-quality-assurance-tester-70623",
+    "weight": 5
+   }
+  ],
   "first_checked_at": "2026-10-19T15:45:44Z",
   "india_based": false,
   "method": "Careers board, posting text, web search",
-  "sig": "54391d7cdf",
-  "summary": "No public evidence yet about hiring from India.",
-  "verdict": "unclear",
+  "sig": "dc299ebbac",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes",
   "web": {
    "checked_at": "2026-10-19T16:45:07Z",
    "query": "\"Cravingcode Technologies Pvt Ltd\" careers (India OR \"work from anywhere\" OR countries OR \"employer of record\" OR \"remote\")",
@@ -49,7 +57,7 @@
   }
  },
  "inferred": true,
- "name": "Cravingcode Technologies Pvt Ltd",
+ "name": "CravingCode Technologies Pvt Ltd",
  "slug": "cravingcode-technologies-pvt-ltd",
  "tier": 3,
  "tracks": [

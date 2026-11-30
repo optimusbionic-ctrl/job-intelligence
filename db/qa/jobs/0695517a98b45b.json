@@ -3,21 +3,20 @@
  "board_apply": "https://jobs.theindiajobs.com/c/Rtpl-Digital/jobs/Qa-Engineer-I-remote-wSanr45NX1",
  "category": "Other",
  "comp_potential": "unknown",
- "company": "Rtpl Digital",
+ "company": "RTPL Digital",
  "company_slug": "rtpl-digital",
  "concerns": [
-  "Employer has not confirmed hiring from India",
   "Entry-level role — pay may be at the lower end",
   "Pay not disclosed — ask for the range early",
   "Full description not available from this source"
  ],
  "contacts_count": 0,
- "content_hash": "ccb4282c9b0f",
+ "content_hash": "801f6faa8bf2",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-10-30T00:44:29Z",
- "fit": 66,
+ "fit": 76,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -25,14 +24,14 @@
  "include_reason": "QA / test engineer title",
  "india": {
   "cities": [],
-  "company": "unclear",
-  "reason": "Remote, region not stated",
-  "status": "unconfirmed",
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
   "visa": false
  },
  "kind": "qa-engineer",
- "last_verified": "2026-10-30T00:44:29Z",
- "location": "Remote",
+ "last_verified": "2026-11-30T01:14:23Z",
+ "location": "Remote, India",
  "logo": null,
  "needs_review": false,
  "official": false,
@@ -41,14 +40,13 @@
  "requirements": [],
  "responsibilities": [],
  "salary": {
-  "context_benchmark": "qa-dataset-remote",
   "state": "unavailable"
  },
  "scores": {
   "ai": 55,
   "comp": 60,
   "company": 66,
-  "location": 36,
+  "location": 100,
   "seniority": 86,
   "skill": 74
  },
@@ -62,7 +60,7 @@
    "kind": "search",
    "name": "Web (via search index)",
    "posted_at": null,
-   "seen_at": "2026-10-30T00:44:29Z",
+   "seen_at": "2026-11-30T01:14:23Z",
    "url": "https://jobs.theindiajobs.com/c/Rtpl-Digital/jobs/Qa-Engineer-I-remote-wSanr45NX1"
   }
  ],
@@ -75,7 +73,8 @@
  "updated_at": null,
  "url": "https://jobs.theindiajobs.com/c/Rtpl-Digital/jobs/Qa-Engineer-I-remote-wSanr45NX1",
  "why": [
-  "QA / test engineer role"
+  "QA / test engineer role",
+  "Location lists India"
  ],
  "work_mode": "remote",
  "years_max": null,

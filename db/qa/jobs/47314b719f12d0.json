@@ -6,18 +6,18 @@
  "company": "Ubisoft",
  "company_slug": "ubisoft",
  "concerns": [
-  "Employer has not confirmed hiring from India",
   "Entry-level role — pay may be at the lower end",
+  "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
   "Full description not available from this source"
  ],
  "contacts_count": 0,
- "content_hash": "94228682d177",
+ "content_hash": "83d01b8ccf49",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-10-19T15:45:44Z",
- "fit": 70,
+ "fit": 76,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -25,14 +25,14 @@
  "include_reason": "Game tester title",
  "india": {
   "cities": [],
-  "company": "unclear",
-  "reason": "Location not stated",
-  "status": "unconfirmed",
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
   "visa": false
  },
  "kind": "game-tester",
- "last_verified": "2026-11-25T00:23:48Z",
- "location": "",
+ "last_verified": "2026-11-30T01:14:23Z",
+ "location": "India",
  "logo": null,
  "needs_review": false,
  "official": false,
@@ -47,7 +47,7 @@
   "ai": 55,
   "comp": 60,
   "company": 66,
-  "location": 36,
+  "location": 80,
   "seniority": 86,
   "skill": 86
  },
@@ -61,7 +61,7 @@
    "kind": "search",
    "name": "Web (via search index)",
    "posted_at": null,
-   "seen_at": "2026-11-25T00:23:48Z",
+   "seen_at": "2026-11-30T01:14:23Z",
    "url": "https://jobs.weekday.works/ubisoft-junior-game-tester"
   },
   {
@@ -70,7 +70,7 @@
    "kind": "search",
    "name": "Web (via search index)",
    "posted_at": null,
-   "seen_at": "2026-11-25T00:23:48Z",
+   "seen_at": "2026-11-30T01:14:23Z",
    "url": "https://hitmarker.net/jobs/ubisoft-junior-game-tester-1666962"
   }
  ],
@@ -83,9 +83,10 @@
  "updated_at": null,
  "url": "https://jobs.weekday.works/ubisoft-junior-game-tester",
  "why": [
-  "Game tester role — matches your game QA work at Webmobril and Golden Horde"
+  "Game tester role — matches your game QA work at Webmobril and Golden Horde",
+  "Location lists India"
  ],
- "work_mode": "unspecified",
+ "work_mode": "onsite",
  "years_max": null,
  "years_min": null
 }

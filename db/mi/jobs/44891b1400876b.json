@@ -6,16 +6,17 @@
  "company": "Intigly",
  "company_slug": "intigly",
  "concerns": [
+  "Employer has not confirmed hiring from India",
   "Compensation not disclosed",
   "Full description not available from this source"
  ],
  "contacts_count": 0,
- "content_hash": "136abbe5b887",
+ "content_hash": "d50e15ae7447",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-11-03T18:34:57Z",
- "fit": 56,
+ "fit": 50,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -23,14 +24,14 @@
  "include_reason": "Mixed graphic + motion title",
  "india": {
   "cities": [],
-  "company": "yes",
-  "reason": "Location lists India",
-  "status": "confirmed",
+  "company": "unclear",
+  "reason": "Location not stated",
+  "status": "unconfirmed",
   "visa": false
  },
  "kind": "graphic-motion",
- "last_verified": "2026-11-28T00:26:16Z",
- "location": "India",
+ "last_verified": "2026-11-30T01:15:48Z",
+ "location": "",
  "logo": null,
  "needs_review": false,
  "official": false,
@@ -45,7 +46,7 @@
   "ai": 45,
   "comp": 48,
   "company": 40,
-  "location": 88,
+  "location": 38,
   "seniority": 96,
   "skill": 42
  },
@@ -59,7 +60,7 @@
    "kind": "search",
    "name": "Weekday (via search index)",
    "posted_at": null,
-   "seen_at": "2026-11-28T00:26:16Z",
+   "seen_at": "2026-11-30T01:15:48Z",
    "url": "https://jobs.weekday.works/motion-graphic-designer-team-lead-at-intigly-4420517999"
   }
  ],
@@ -70,9 +71,7 @@
  "tools": [],
  "updated_at": null,
  "url": "https://jobs.weekday.works/motion-graphic-designer-team-lead-at-intigly-4420517999",
- "why": [
-  "Location lists India"
- ],
- "work_mode": "onsite",
+ "why": [],
+ "work_mode": "unspecified",
  "years_min": null
 }

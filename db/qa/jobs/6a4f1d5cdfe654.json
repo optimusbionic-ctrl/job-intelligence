@@ -6,18 +6,18 @@
  "company": "ISS Institutional Shareholder Services",
  "company_slug": "iss-institutional-shareholder-services",
  "concerns": [
-  "Employer has not confirmed hiring from India",
   "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
+  "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
   "Full description not available from this source"
  ],
  "contacts_count": 0,
- "content_hash": "94048b5a3894",
+ "content_hash": "cfecfa19c40f",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-11-03T18:50:05Z",
- "fit": 56,
+ "fit": 62,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -25,14 +25,14 @@
  "include_reason": "Automation-heavy QA (SDET)",
  "india": {
   "cities": [],
-  "company": "unclear",
-  "reason": "Location not stated",
-  "status": "unconfirmed",
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
   "visa": false
  },
  "kind": "automation",
- "last_verified": "2026-11-03T18:50:05Z",
- "location": "",
+ "last_verified": "2026-11-30T01:14:23Z",
+ "location": "India",
  "logo": null,
  "needs_review": false,
  "official": false,
@@ -47,7 +47,7 @@
   "ai": 55,
   "comp": 60,
   "company": 66,
-  "location": 36,
+  "location": 80,
   "seniority": 84,
   "skill": 41
  },
@@ -61,7 +61,7 @@
    "kind": "search",
    "name": "Web (via search index)",
    "posted_at": null,
-   "seen_at": "2026-11-03T18:50:05Z",
+   "seen_at": "2026-11-30T01:14:23Z",
    "url": "https://www.ziprecruiter.in/jobs/543987783-qa-engineer-manual-testing-automation-exposure-at-iss-institutional-shareholder-services"
   }
  ],
@@ -73,8 +73,10 @@
  "track": "software",
  "updated_at": null,
  "url": "https://www.ziprecruiter.in/jobs/543987783-qa-engineer-manual-testing-automation-exposure-at-iss-institutional-shareholder-services",
- "why": [],
- "work_mode": "unspecified",
+ "why": [
+  "Location lists India"
+ ],
+ "work_mode": "onsite",
  "years_max": null,
  "years_min": null
 }

@@ -3,22 +3,14 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-28T00:26:16Z",
-  "evidence": [
-   {
-    "detail": "Senior Motion Graphic Designer (MGD2604IN) — India",
-    "kind": "posting",
-    "label": "A current posting lists India as a location",
-    "url": "https://jobs.weekday.works/senior-motion-graphic-designer-mgd2604in-at-kimp-4399263656",
-    "weight": 5
-   }
-  ],
+  "changed_at": "2026-11-30T01:15:48Z",
+  "evidence": [],
   "first_checked_at": "2026-11-03T18:34:57Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "ebc29693f4",
-  "summary": "A current posting lists India as a location.",
-  "verdict": "yes"
+  "sig": "54391d7cdf",
+  "summary": "No public evidence yet about hiring from India.",
+  "verdict": "unclear"
  },
  "inferred": true,
  "name": "Kimp",

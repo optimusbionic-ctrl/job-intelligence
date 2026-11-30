@@ -6,32 +6,33 @@
  "company": "Gametion Technologies",
  "company_slug": "gametion-technologies",
  "concerns": [
-  "Employer has not confirmed hiring from India",
   "Pay not disclosed — ask for the range early",
   "Full description not available from this source"
  ],
  "contacts_count": 0,
- "content_hash": "38f234148445",
+ "content_hash": "6365b5429449",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-11-03T18:50:05Z",
- "fit": 66,
+ "fit": 75,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
  "id": "9b81d09cbe2b47",
  "include_reason": "QA / test engineer title",
  "india": {
-  "cities": [],
+  "cities": [
+   "Mumbai"
+  ],
   "company": "yes",
-  "reason": "Location not stated",
-  "status": "unconfirmed",
+  "reason": "Location lists India",
+  "status": "confirmed",
   "visa": false
  },
  "kind": "qa-engineer",
- "last_verified": "2026-11-03T18:50:05Z",
- "location": "",
+ "last_verified": "2026-11-30T01:14:23Z",
+ "location": "Navi Mumbai",
  "logo": null,
  "needs_review": false,
  "official": false,
@@ -46,7 +47,7 @@
   "ai": 55,
   "comp": 60,
   "company": 66,
-  "location": 36,
+  "location": 100,
   "seniority": 84,
   "skill": 74
  },
@@ -60,7 +61,7 @@
    "kind": "search",
    "name": "Web (via search index)",
    "posted_at": null,
-   "seen_at": "2026-11-03T18:50:05Z",
+   "seen_at": "2026-11-30T01:14:23Z",
    "url": "https://jobs.weekday.works/quality-assurance-engineer-at-gametion-technologies-pvt-ltd-4406545252"
   }
  ],
@@ -74,9 +75,9 @@
  "url": "https://jobs.weekday.works/quality-assurance-engineer-at-gametion-technologies-pvt-ltd-4406545252",
  "why": [
   "QA / test engineer role",
-  "Gametion Technologies already hires people in India"
+  "Location lists India"
  ],
- "work_mode": "unspecified",
+ "work_mode": "onsite",
  "years_max": null,
  "years_min": null
 }

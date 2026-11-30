@@ -6,17 +6,17 @@
  "company": "Rockstar Games",
  "company_slug": "rockstar-games",
  "concerns": [
-  "Employer has not confirmed hiring from India",
+  "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
   "Full description not available from this source"
  ],
  "contacts_count": 1,
- "content_hash": "46b2c78548b2",
+ "content_hash": "41e0d4b71e57",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-10-19T15:45:44Z",
- "fit": 74,
+ "fit": 80,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -25,13 +25,13 @@
  "india": {
   "cities": [],
   "company": "yes",
-  "reason": "Location not stated",
-  "status": "unconfirmed",
+  "reason": "Location lists India",
+  "status": "confirmed",
   "visa": false
  },
  "kind": "manual-qa",
- "last_verified": "2026-10-19T15:45:44Z",
- "location": "",
+ "last_verified": "2026-11-30T01:14:23Z",
+ "location": "India",
  "logo": null,
  "needs_review": false,
  "official": false,
@@ -46,21 +46,21 @@
   "ai": 55,
   "comp": 60,
   "company": 95,
-  "location": 36,
+  "location": 80,
   "seniority": 84,
   "skill": 86
  },
  "seniority": "unspecified",
  "snippet": "",
- "source_primary": "Hitmarker (via search index)",
+ "source_primary": "Web (via search index)",
  "sources": [
   {
    "id": "web",
    "job_id": "https://hitmarker.net/jobs/rockstar-games-online-services-qa-tester-1588774",
    "kind": "search",
-   "name": "Hitmarker (via search index)",
+   "name": "Web (via search index)",
    "posted_at": null,
-   "seen_at": "2026-10-19T15:45:44Z",
+   "seen_at": "2026-11-30T01:14:23Z",
    "url": "https://hitmarker.net/jobs/rockstar-games-online-services-qa-tester-1588774"
   }
  ],
@@ -75,9 +75,9 @@
  "why": [
   "Manual / functional QA — the core of your resume",
   "Game studio company",
-  "Rockstar Games already hires people in India"
+  "Location lists India"
  ],
- "work_mode": "unspecified",
+ "work_mode": "onsite",
  "years_max": null,
  "years_min": null
 }

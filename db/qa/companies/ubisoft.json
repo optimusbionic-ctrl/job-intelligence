@@ -3,14 +3,22 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-10-19T15:45:44Z",
-  "evidence": [],
+  "changed_at": "2026-11-30T01:14:23Z",
+  "evidence": [
+   {
+    "detail": "Junior Game Tester — India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://jobs.weekday.works/ubisoft-junior-game-tester",
+    "weight": 5
+   }
+  ],
   "first_checked_at": "2026-10-19T15:45:44Z",
   "india_based": false,
   "method": "Careers board, posting text, web search",
-  "sig": "54391d7cdf",
-  "summary": "No public evidence yet about hiring from India.",
-  "verdict": "unclear",
+  "sig": "81d4dc0daa",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes",
   "web": {
    "checked_at": "2026-10-19T16:45:07Z",
    "query": "\"Ubisoft\" careers (India OR \"work from anywhere\" OR countries OR \"employer of record\" OR \"remote\")",

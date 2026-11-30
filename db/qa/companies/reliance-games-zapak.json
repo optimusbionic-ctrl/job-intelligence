@@ -3,14 +3,22 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-10-28T03:44:48Z",
-  "evidence": [],
+  "changed_at": "2026-11-30T01:14:23Z",
+  "evidence": [
+   {
+    "detail": "Game Tester — India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://jobs.weekday.works/reliance-games%2Fzapak-game-tester",
+    "weight": 5
+   }
+  ],
   "first_checked_at": "2026-10-28T03:44:48Z",
   "india_based": false,
   "method": "Careers board, posting text, web search",
-  "sig": "54391d7cdf",
-  "summary": "No public evidence yet about hiring from India.",
-  "verdict": "unclear",
+  "sig": "a3ce2b62d5",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes",
   "web": {
    "checked_at": "2026-10-28T04:44:00Z",
    "query": "\"Reliance Games (Zapak)\" careers (India OR \"work from anywhere\" OR countries OR \"employer of record\" OR \"remote\")",
@@ -49,7 +57,7 @@
   }
  },
  "inferred": true,
- "name": "Reliance Games/Zapak",
+ "name": "Reliance Games / Zapak",
  "slug": "reliance-games-zapak",
  "tier": 1,
  "tracks": [
