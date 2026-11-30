@@ -11,8 +11,13 @@
    "countries": [
     "India"
    ],
-   "india": 35,
+   "india": 36,
    "india_samples": [
+    {
+     "location": "Mumbai",
+     "title": "Client Representative - BFSI",
+     "url": "https://jobs.ashbyhq.com/sarvam/a3c04966-50c2-4893-b3ab-f87bf4266438"
+    },
     {
      "location": "Bengaluru",
      "title": "Data Scientist - Evaluations, Chanakya",
@@ -27,11 +32,6 @@
      "location": "Mumbai • Delhi",
      "title": "Deployment Strategist II (DS-2)",
      "url": "https://jobs.ashbyhq.com/sarvam/0e02db36-768a-4d16-9a54-a8eee10eb2c1"
-    },
-    {
-     "location": "Delhi",
-     "title": "Embedded Data Scientist, Chanakya",
-     "url": "https://jobs.ashbyhq.com/sarvam/dc047f4f-97be-4bb3-a9f1-cebbfc4de3e6"
     }
    ],
    "open_samples": [],
@@ -39,17 +39,17 @@
    "restricted_remote": 0,
    "restricted_samples": [],
    "slug": "sarvam",
-   "total": 35,
+   "total": 36,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/sarvam",
    "worldwide": 0
   },
-  "changed_at": "2026-11-27T13:55:04Z",
+  "changed_at": "2026-11-30T07:37:37Z",
   "evidence": [
    {
-    "detail": "Data Scientist - Evaluations, Chanakya (Bengaluru); Deployment Strategist I (DS-1) (Mumbai); Deployment Strategist II (DS-2) (Mumbai • Delhi)",
+    "detail": "Client Representative - BFSI (Mumbai); Data Scientist - Evaluations, Chanakya (Bengaluru); Deployment Strategist I (DS-1) (Mumbai)",
     "kind": "board",
-    "label": "35 of 35 open roles are located in India",
+    "label": "36 of 36 open roles are located in India",
     "url": "https://jobs.ashbyhq.com/sarvam",
     "weight": 5
    },
@@ -64,8 +64,8 @@
   "first_checked_at": "2026-11-10T21:34:53Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "a70b8af93a",
-  "summary": "35 of 35 open roles are located in India.",
+  "sig": "ae749b29b9",
+  "summary": "36 of 36 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,

@@ -18,7 +18,7 @@
     "Spain",
     "United Kingdom"
    ],
-   "india": 164,
+   "india": 165,
    "india_samples": [
     {
      "location": "India",
@@ -42,42 +42,42 @@
     }
    ],
    "open_samples": [],
-   "remote": 3419,
-   "restricted_remote": 3255,
+   "remote": 3666,
+   "restricted_remote": 3501,
    "restricted_samples": [
     {
-     "location": "Germany",
-     "title": "(Senior) Accountant (w/m/d)",
-     "url": "https://jobs.lever.co/jobgether/4bfc372a-44ce-45c6-be49-171c24096247"
+     "location": "Nigeria",
+     "title": "(English C1) Senior Full Stack Developer",
+     "url": "https://jobs.lever.co/jobgether/26031c74-e631-4c16-808a-47c4c14f60a3"
     },
     {
-     "location": "Switzerland",
-     "title": "(Senior) Consultant Data Migration",
-     "url": "https://jobs.lever.co/jobgether/28ee4dc1-dc6e-48e7-bcad-2c3ec3d2e55b"
+     "location": "Turkey",
+     "title": "(English C1) Senior Full Stack Developer",
+     "url": "https://jobs.lever.co/jobgether/58fec703-e7a8-4d9c-bd29-e0093978e31d"
     },
     {
-     "location": "Germany",
-     "title": "(Senior) Digital Strategist",
-     "url": "https://jobs.lever.co/jobgether/bf0aa5f6-083e-4cea-985a-caeb54cabf2c"
+     "location": "Denmark",
+     "title": "(English C1) Senior Full Stack Developer",
+     "url": "https://jobs.lever.co/jobgether/a0be7b01-a98c-43b3-ac50-d1026804f2eb"
     },
     {
-     "location": "Hungary",
-     "title": "(Senior) Java Test Automation Engineer",
-     "url": "https://jobs.lever.co/jobgether/194f751c-9e95-4871-90cb-4b1c91b5bd37"
+     "location": "Poland",
+     "title": "(English C1) Senior Full Stack Developer",
+     "url": "https://jobs.lever.co/jobgether/c037c8b5-baa1-4ad8-94dd-20e8d41eaea9"
     }
    ],
    "slug": "jobgether",
-   "total": 3419,
+   "total": 3666,
    "type": "lever",
    "url": "https://jobs.lever.co/jobgether",
    "worldwide": 0
   },
-  "changed_at": "2026-11-29T21:51:13Z",
+  "changed_at": "2026-11-30T07:37:37Z",
   "evidence": [
    {
     "detail": ".Net Developer with PLANISWARE (India); AR Collections Accountant (India); AVD Consultant - Contractual (India)",
     "kind": "board",
-    "label": "164 of 3419 open roles are located in India",
+    "label": "165 of 3666 open roles are located in India",
     "url": "https://jobs.lever.co/jobgether",
     "weight": 5
    },
@@ -92,8 +92,8 @@
   "first_checked_at": "2026-11-19T20:06:27Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "5bc68cc81e",
-  "summary": "164 of 3419 open roles are located in India.",
+  "sig": "3c91891acc",
+  "summary": "165 of 3666 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,
