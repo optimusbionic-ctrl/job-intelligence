@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-11-30T18:31:01Z",
+  "evidence": [
+   {
+    "detail": "Calypso Derivative Tester / QA — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/calypso-derivative-tester-qa/quinnox/20169002",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-11-30T18:31:01Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "0a979496d2",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Quinnox",
+ "slug": "quinnox",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
