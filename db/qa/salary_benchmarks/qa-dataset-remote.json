@@ -1,13 +1,13 @@
 {
- "avg": 5543091,
+ "avg": 5173551,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 6019704,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 2771545,
+ "low": 2161072,
  "market": "Remote (global)",
- "n": 12,
+ "n": 13,
  "retrieved_at": "2026-12-01",
  "samples": [
   {
@@ -18,6 +18,15 @@
    "min": 7200,
    "title": "QA Specialist",
    "url": "https://himalayas.app/companies/fuelerate/jobs/qa-specialist?utm_source=api"
+  },
+  {
+   "company": "Kwanii",
+   "currency": "PHP",
+   "location": "Philippines",
+   "max": 600000,
+   "min": 600000,
+   "title": "QA Analyst (WFH, Full-Time)",
+   "url": "https://himalayas.app/companies/kwanii/jobs/qa-analyst-wfh-full-time?utm_source=api"
   },
   {
    "company": "AIDA Recruitment",
@@ -49,7 +58,7 @@
   {
    "company": "Mercor",
    "currency": "USD",
-   "location": "India",
+   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
    "max": 36000,
    "min": 36000,
    "title": "Linguistic QA Expert - Fully Remote | Upto $18/hr",

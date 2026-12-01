@@ -1,0 +1,83 @@
+{
+ "apply_url": null,
+ "board_apply": "https://news.ycombinator.com/item?id=50720459",
+ "category": "Developer tools",
+ "comp_potential": "unknown",
+ "company": "PostHog",
+ "company_slug": "posthog",
+ "concerns": [
+  "PostHog's other roles are limited to named countries; confirm India is eligible",
+  "Employer has not confirmed hiring from India",
+  "Compensation not disclosed"
+ ],
+ "contacts_count": 1,
+ "content_hash": "e60b4243e136",
+ "date_quality": "exact",
+ "deadline": null,
+ "employment": "full-time",
+ "first_seen": "2026-12-01T21:36:16Z",
+ "fit": 54,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "108a3bffdf373a",
+ "include_reason": "Mixed graphic + motion title",
+ "india": {
+  "cities": [],
+  "company": "no",
+  "reason": "Remote, region not stated · PostHog hires only in named countries",
+  "status": "unconfirmed",
+  "visa": false
+ },
+ "kind": "graphic-motion",
+ "last_verified": "2026-12-01T21:36:16Z",
+ "location": "Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer | R",
+ "logo": null,
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2026-12-01T20:17:05Z",
+ "repost": false,
+ "requirements": [],
+ "responsibilities": [
+  "we're hiring: ai research engineer, technical customer success managers (americas & emea), finance manager, product manager (observability), site reliability engineer, and more. https://posthog.com/careers"
+ ],
+ "salary": {
+  "context_benchmark": "mi-dataset-remote",
+  "note": "Not disclosed. Global remote pay context is available, but there is no evidence it applies to this employer or to India-based hires.",
+  "state": "unavailable"
+ },
+ "scores": {
+  "ai": 44,
+  "comp": 48,
+  "company": 98,
+  "location": 38,
+  "seniority": 66,
+  "skill": 29
+ },
+ "seniority": "unspecified",
+ "snippet": "PostHog | Full-Time | Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer | REMOTE (all remote) | Hiring GMT-8 to GMT+2 | PostHog makes your product self-driving.\n* we have a public handbook (posthog.com/handbook) if you want to learn how we work, pay and more in complete detail.\n* we are growing through more autonomy and transparency not through proces",
+ "source_primary": "Hacker News — Who is hiring",
+ "sources": [
+  {
+   "id": "hn",
+   "job_id": "50720459",
+   "kind": "community",
+   "name": "Hacker News — Who is hiring",
+   "posted_at": "2026-12-01T20:17:05Z",
+   "seen_at": "2026-12-01T21:36:16Z",
+   "url": "https://news.ycombinator.com/item?id=50720459"
+  }
+ ],
+ "specializations": [],
+ "status": "lead",
+ "tier": 1,
+ "title": "Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer",
+ "tools": [],
+ "updated_at": null,
+ "url": "https://news.ycombinator.com/item?id=50720459",
+ "why": [
+  "Developer tools company (Tier 1 priority)"
+ ],
+ "work_mode": "remote",
+ "years_min": null
+}

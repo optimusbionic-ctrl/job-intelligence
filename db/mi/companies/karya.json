@@ -11,7 +11,7 @@
    "countries": [
     "India"
    ],
-   "india": 24,
+   "india": 26,
    "india_samples": [
     {
      "location": "Bangalore",
@@ -24,14 +24,14 @@
      "url": "https://job-boards.greenhouse.io/karya/jobs/5464495008"
     },
     {
+     "location": "Bengaluru, India",
+     "title": "Associate Project Manager ",
+     "url": "https://job-boards.greenhouse.io/karya/jobs/5498217008"
+    },
+    {
      "location": "Bengaluru, Karnataka, India, Delhi, India",
      "title": "Community Coordinator - Work Management",
      "url": "https://job-boards.greenhouse.io/karya/jobs/5314843008"
-    },
-    {
-     "location": "Bengaluru",
-     "title": "Content Developer - Learning and Curriculum",
-     "url": "https://job-boards.greenhouse.io/karya/jobs/5044438008"
     }
    ],
    "open_samples": [],
@@ -39,17 +39,17 @@
    "restricted_remote": 0,
    "restricted_samples": [],
    "slug": "karya",
-   "total": 24,
+   "total": 26,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/karya",
    "worldwide": 0
   },
-  "changed_at": "2026-12-01T15:15:27Z",
+  "changed_at": "2026-12-01T21:36:16Z",
   "evidence": [
    {
-    "detail": "AI Engineer (Bangalore); Associate - Founder's Office (Bengaluru ); Community Coordinator - Work Management (Bengaluru, Karnataka, India, Delhi, India)",
+    "detail": "AI Engineer (Bangalore); Associate - Founder's Office (Bengaluru ); Associate Project Manager  (Bengaluru, India)",
     "kind": "board",
-    "label": "24 of 24 open roles are located in India",
+    "label": "26 of 26 open roles are located in India",
     "url": "https://boards.greenhouse.io/karya",
     "weight": 5
    }
@@ -57,8 +57,8 @@
   "first_checked_at": "2026-11-10T21:34:53Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "e8f41f37e0",
-  "summary": "24 of 24 open roles are located in India.",
+  "sig": "b04b8b3f57",
+  "summary": "26 of 26 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,
