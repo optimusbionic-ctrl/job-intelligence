@@ -1,0 +1,32 @@
+{
+ "category": "Fintech",
+ "classification": "Inferred from job description",
+ "domain": "marketnode.com",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-01T15:13:26Z",
+  "evidence": [
+   {
+    "detail": "Test Engineer -Java — Bengaluru, Karnataka, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://jobs.workable.com/view/dsgg3utPfQnRtoqpnurP3z/test-engineer--java-in-bengaluru-at-marketnode",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-01T15:13:26Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "e51b9252df",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/743190/logo",
+ "name": "Marketnode",
+ "slug": "marketnode",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}

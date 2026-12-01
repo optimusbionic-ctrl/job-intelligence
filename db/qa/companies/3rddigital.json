@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-01T15:13:26Z",
+  "evidence": [
+   {
+    "detail": "Jr . QA Tester — Ahmedabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/jr-qa-tester/3rddigital/20174891",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-01T15:13:26Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "772621d286",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "3rdDigital",
+ "slug": "3rddigital",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
