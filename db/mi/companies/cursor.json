@@ -13,88 +13,15 @@
  "facts_note": "HQ and maturity from public company information; funding not verified",
  "hq": "San Francisco, US",
  "india_hiring": {
-  "board": {
-   "apac": 0,
-   "countries": [
-    "United States",
-    "Australia",
-    "Singapore",
-    "Japan",
-    "India",
-    "Brazil",
-    "South Korea",
-    "United Kingdom"
-   ],
-   "india": 5,
-   "india_samples": [
-    {
-     "location": "Bengaluru • New Delhi • Mumbai",
-     "title": "AI Deployment Manager - India",
-     "url": "https://jobs.ashbyhq.com/cursor/3d35fde4-b950-40ae-8ed8-aaac9f371693"
-    },
-    {
-     "location": "Bengaluru • New Delhi • Mumbai",
-     "title": "Field Engineer - India",
-     "url": "https://jobs.ashbyhq.com/cursor/42c030dd-7b5a-4ea1-8627-2052dd89b1d6"
-    },
-    {
-     "location": "Bengaluru • New Delhi • Mumbai",
-     "title": "Forward Deployed Engineer - India",
-     "url": "https://jobs.ashbyhq.com/cursor/5f17ee48-29e8-4f48-bbc4-dc250731250b"
-    },
-    {
-     "location": "Singapore • New Delhi • Mumbai",
-     "title": "Regional Director, Forward Deployed Engineering (Singapore)",
-     "url": "https://jobs.ashbyhq.com/cursor/c30b1b69-518a-4fdd-a316-667380bcd608"
-    }
-   ],
-   "open_samples": [],
-   "remote": 42,
-   "restricted_remote": 41,
-   "restricted_samples": [
-    {
-     "location": "Remote",
-     "title": "AI Deployment Manager",
-     "url": "https://jobs.ashbyhq.com/cursor/8d4e9639-3e65-46d1-a1e7-e5facaefcb00"
-    },
-    {
-     "location": "Australia",
-     "title": "AI Deployment Manager - Australia",
-     "url": "https://jobs.ashbyhq.com/cursor/45abdab8-6d12-4e46-8108-e23aba34cec1"
-    },
-    {
-     "location": "Japan",
-     "title": "AI Deployment Manager - Japan",
-     "url": "https://jobs.ashbyhq.com/cursor/18d5d868-a393-4a94-b65b-01c89eee26d2"
-    },
-    {
-     "location": "Remote",
-     "title": "AI Deployment Manager, Scale",
-     "url": "https://jobs.ashbyhq.com/cursor/053a8b5a-32bc-4a08-8dad-b4fc20f2883c"
-    }
-   ],
-   "slug": "cursor",
-   "total": 85,
-   "type": "ashby",
-   "url": "https://jobs.ashbyhq.com/cursor",
-   "worldwide": 0
-  },
-  "changed_at": "2026-11-30T18:33:41Z",
-  "evidence": [
-   {
-    "detail": "AI Deployment Manager - India (Bengaluru • New Delhi • Mumbai); Field Engineer - India (Bengaluru • New Delhi • Mumbai); Forward Deployed Engineer - India (Bengaluru • New Delhi • Mumbai)",
-    "kind": "board",
-    "label": "5 of 85 open roles are located in India",
-    "url": "https://jobs.ashbyhq.com/cursor",
-    "weight": 5
-   }
-  ],
+  "board": null,
+  "changed_at": "2026-12-01T00:31:08Z",
+  "evidence": [],
   "first_checked_at": "2026-11-03T18:34:57Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "44f5efbc27",
-  "summary": "5 of 85 open roles are located in India.",
-  "verdict": "yes"
+  "sig": "54391d7cdf",
+  "summary": "No public evidence yet about hiring from India.",
+  "verdict": "unclear"
  },
  "maturity": "Late-stage private",
  "name": "Cursor",

@@ -6,32 +6,33 @@
  "company": "Reliance Games / Zapak",
  "company_slug": "reliance-games-zapak",
  "concerns": [
-  "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
   "Full description not available from this source"
  ],
  "contacts_count": 0,
- "content_hash": "c17b4c54a005",
+ "content_hash": "60ab7763043e",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-10-28T03:44:48Z",
- "fit": 80,
+ "fit": 84,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
  "id": "4d848f2bb1d1a5",
  "include_reason": "Game tester title",
  "india": {
-  "cities": [],
+  "cities": [
+   "Mumbai"
+  ],
   "company": "yes",
   "reason": "Location lists India",
   "status": "confirmed",
   "visa": false
  },
  "kind": "game-tester",
- "last_verified": "2026-11-30T01:14:23Z",
- "location": "India",
+ "last_verified": "2026-12-01T00:28:59Z",
+ "location": "Mumbai, India",
  "logo": null,
  "needs_review": false,
  "official": false,
@@ -46,7 +47,7 @@
   "ai": 55,
   "comp": 60,
   "company": 96,
-  "location": 80,
+  "location": 100,
   "seniority": 84,
   "skill": 86
  },
@@ -60,7 +61,7 @@
    "kind": "search",
    "name": "Web (via search index)",
    "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
+   "seen_at": "2026-12-01T00:28:59Z",
    "url": "https://jobs.weekday.works/reliance-games%2Fzapak-game-tester"
   }
  ],

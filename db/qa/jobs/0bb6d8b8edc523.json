@@ -6,33 +6,32 @@
  "company": "Vervali Systems",
  "company_slug": "vervali-systems",
  "concerns": [
+  "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
   "Full description not available from this source"
  ],
  "contacts_count": 0,
- "content_hash": "2ec46e45345c",
+ "content_hash": "759583c04e4b",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-10-30T00:44:29Z",
- "fit": 79,
+ "fit": 76,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
  "id": "0bb6d8b8edc523",
  "include_reason": "Manual / functional QA title",
  "india": {
-  "cities": [
-   "Mumbai"
-  ],
+  "cities": [],
   "company": "yes",
   "reason": "Location lists India",
   "status": "confirmed",
   "visa": false
  },
  "kind": "manual-qa",
- "last_verified": "2026-11-30T01:14:23Z",
- "location": "Mumbai",
+ "last_verified": "2026-12-01T00:28:59Z",
+ "location": "India",
  "logo": null,
  "needs_review": false,
  "official": false,
@@ -47,7 +46,7 @@
   "ai": 55,
   "comp": 60,
   "company": 66,
-  "location": 100,
+  "location": 80,
   "seniority": 84,
   "skill": 86
  },
@@ -61,7 +60,7 @@
    "kind": "search",
    "name": "Web (via search index)",
    "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
+   "seen_at": "2026-12-01T00:28:59Z",
    "url": "https://jobs.theindiajobs.com/c/Vervali-Systems/jobs/Manual-Qa-software-Tester-m2q7nmNHRR"
   }
  ],

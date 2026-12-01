@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-30T01:14:23Z",
+  "changed_at": "2026-12-01T00:28:59Z",
   "evidence": [
    {
     "detail": "Associate QA Tester — India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://ea.gr8people.com/jobs/168902?locale=de",
+    "url": "https://ea.gr8people.com/jobs/168902?locale=zh",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-19T15:45:44Z",
   "india_based": false,
   "method": "Careers board, posting text, web search",
-  "sig": "b5a97d9e12",
+  "sig": "2940e1c782",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes",
   "web": {

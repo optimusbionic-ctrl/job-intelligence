@@ -1,38 +1,37 @@
 {
  "apply_url": null,
- "board_apply": "https://www.foundit.in/job/senior-motion-designer-kwalee-bengaluru-bangalore-36886724",
+ "board_apply": "https://jobs.weekday.works/senior-motion-designer-at-kwalee-4310333644",
  "category": "Other",
  "comp_potential": "unknown",
  "company": "Kwalee",
  "company_slug": "kwalee",
  "concerns": [
+  "Employer has not confirmed hiring from India",
   "Compensation not disclosed",
   "Full description not available from this source"
  ],
  "contacts_count": 0,
- "content_hash": "c3bfbadf732b",
+ "content_hash": "cf74bb19e6d7",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-11-03T18:34:57Z",
- "fit": 64,
+ "fit": 59,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
  "id": "443c8f6f35b263",
  "include_reason": "Motion design title",
  "india": {
-  "cities": [
-   "Bengaluru"
-  ],
-  "company": "yes",
-  "reason": "Location lists India",
-  "status": "confirmed",
+  "cities": [],
+  "company": "unclear",
+  "reason": "Location not stated",
+  "status": "unconfirmed",
   "visa": false
  },
  "kind": "motion",
- "last_verified": "2026-11-30T01:15:48Z",
- "location": "Bengaluru",
+ "last_verified": "2026-12-01T00:31:08Z",
+ "location": "",
  "logo": null,
  "needs_review": false,
  "official": false,
@@ -47,31 +46,31 @@
   "ai": 45,
   "comp": 48,
   "company": 40,
-  "location": 86,
+  "location": 38,
   "seniority": 100,
   "skill": 69
  },
  "seniority": "senior",
  "snippet": "",
- "source_primary": "foundit (via search index)",
+ "source_primary": "Weekday (via search index)",
  "sources": [
+  {
+   "id": "web",
+   "job_id": "https://jobs.weekday.works/senior-motion-designer-at-kwalee-4310333644",
+   "kind": "search",
+   "name": "Weekday (via search index)",
+   "posted_at": null,
+   "seen_at": "2026-12-01T00:31:08Z",
+   "url": "https://jobs.weekday.works/senior-motion-designer-at-kwalee-4310333644"
+  },
   {
    "id": "foundit",
    "job_id": "https://www.foundit.in/job/senior-motion-designer-kwalee-bengaluru-bangalore-36886724",
    "kind": "search",
    "name": "foundit (via search index)",
    "posted_at": null,
-   "seen_at": "2026-11-30T01:15:48Z",
+   "seen_at": "2026-12-01T00:31:08Z",
    "url": "https://www.foundit.in/job/senior-motion-designer-kwalee-bengaluru-bangalore-36886724"
-  },
-  {
-   "id": "web",
-   "job_id": "https://jobs.weekday.works/senior-motion-designer-at-kwalee-4310333644",
-   "kind": "search",
-   "name": "Web (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-11-30T01:15:48Z",
-   "url": "https://jobs.weekday.works/senior-motion-designer-at-kwalee-4310333644"
   },
   {
    "id": "lever",
@@ -79,7 +78,7 @@
    "kind": "search",
    "name": "Lever (via search index)",
    "posted_at": null,
-   "seen_at": "2026-11-30T01:15:48Z",
+   "seen_at": "2026-12-01T00:31:08Z",
    "url": "https://jobs.eu.lever.co/kwalee/53acd171-0dd4-4571-a683-e5d9d8dd9900"
   }
  ],
@@ -89,11 +88,10 @@
  "title": "Senior Motion Designer",
  "tools": [],
  "updated_at": null,
- "url": "https://www.foundit.in/job/senior-motion-designer-kwalee-bengaluru-bangalore-36886724",
+ "url": "https://jobs.weekday.works/senior-motion-designer-at-kwalee-4310333644",
  "why": [
-  "Core motion design role",
-  "Location lists India"
+  "Core motion design role"
  ],
- "work_mode": "onsite",
+ "work_mode": "unspecified",
  "years_min": null
 }
