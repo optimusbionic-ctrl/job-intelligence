@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-01T19:22:00Z",
+  "evidence": [
+   {
+    "detail": "Quality Assurance Engineer — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/quality-assurance-engineer/nephroplus-dialysis/20165201",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-01T19:22:00Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "eb04fe2557",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "NephroPlus Dialysis",
+ "slug": "nephroplus-dialysis",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
