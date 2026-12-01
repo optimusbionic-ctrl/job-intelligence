@@ -1,0 +1,81 @@
+{
+ "apply_url": null,
+ "board_apply": "https://news.ycombinator.com/item?id=50716636",
+ "category": "Other",
+ "comp_potential": "unknown",
+ "company": "We The Flywheel",
+ "company_slug": "we-the-flywheel",
+ "concerns": [
+  "Pay not disclosed — ask for the range early"
+ ],
+ "contacts_count": 0,
+ "content_hash": "8944f225a03e",
+ "date_quality": "exact",
+ "deadline": null,
+ "employment": "full-time",
+ "first_seen": "2026-12-01T17:22:06Z",
+ "fit": 64,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "88b6d2c4f190f8",
+ "include_reason": "QA / test engineer title",
+ "india": {
+  "cities": [],
+  "company": "likely",
+  "reason": "Worldwide remote",
+  "status": "likely",
+  "visa": false
+ },
+ "kind": "qa-engineer",
+ "last_verified": "2026-12-01T17:22:06Z",
+ "location": "REMOTE (worldwide) | Contract, hourly, 10-20 h/week We run a portfolio of 500+ sites and products, built and maintained",
+ "logo": null,
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2026-12-01T16:02:53Z",
+ "repost": false,
+ "requirements": [],
+ "responsibilities": [],
+ "salary": {
+  "context_benchmark": "qa-dataset-remote",
+  "state": "unavailable"
+ },
+ "scores": {
+  "ai": 58,
+  "comp": 60,
+  "company": 66,
+  "location": 86,
+  "seniority": 84,
+  "skill": 43
+ },
+ "seniority": "unspecified",
+ "snippet": "We The Flywheel | Agentic QA Engineer | REMOTE (worldwide) | Contract, hourly, 10-20 h/week We run a portfolio of 500+ sites and products, built and maintained with a team of AI agents. We need someone to check that what the agents ship actually works and feels right. You'll write the prompts that drive agent-run tests, run end-to-end checks of real user journeys (sign-up, sign-in, forms, checkout), confirm real issu",
+ "source_primary": "Hacker News — Who is hiring",
+ "sources": [
+  {
+   "id": "hn",
+   "job_id": "50716636",
+   "kind": "community",
+   "name": "Hacker News — Who is hiring",
+   "posted_at": "2026-12-01T16:02:53Z",
+   "seen_at": "2026-12-01T17:22:06Z",
+   "url": "https://news.ycombinator.com/item?id=50716636"
+  }
+ ],
+ "specializations": [],
+ "status": "lead",
+ "tier": 3,
+ "title": "Agentic QA Engineer",
+ "tools": [],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://news.ycombinator.com/item?id=50716636",
+ "why": [
+  "QA / test engineer role",
+  "Worldwide remote"
+ ],
+ "work_mode": "remote",
+ "years_max": null,
+ "years_min": null
+}

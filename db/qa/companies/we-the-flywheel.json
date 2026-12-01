@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-01T17:22:06Z",
+  "evidence": [
+   {
+    "detail": "Agentic QA Engineer — REMOTE (worldwide) | Contract, hourly, 10-20 h/week We run a portfolio of 500+ sites and products, built and maintained",
+    "kind": "posting",
+    "label": "A current posting is open worldwide",
+    "url": "https://news.ycombinator.com/item?id=50716636",
+    "weight": 3
+   }
+  ],
+  "first_checked_at": "2026-12-01T17:22:06Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "0562afec66",
+  "summary": "No India-located roles found, but a current posting is open worldwide.",
+  "verdict": "likely"
+ },
+ "inferred": true,
+ "name": "We The Flywheel",
+ "slug": "we-the-flywheel",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
