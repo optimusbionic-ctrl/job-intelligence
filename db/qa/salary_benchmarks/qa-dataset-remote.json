@@ -1,5 +1,5 @@
 {
- "avg": 3621890,
+ "avg": 5173551,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 6019704,
@@ -7,7 +7,7 @@
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
  "low": 2161072,
  "market": "Remote (global)",
- "n": 13,
+ "n": 12,
  "retrieved_at": "2026-12-01",
  "samples": [
   {
@@ -63,15 +63,6 @@
    "min": 36000,
    "title": "Linguistic QA Expert - Fully Remote | Upto $18/hr",
    "url": "https://himalayas.app/companies/mercor/jobs/linguistic-qa-expert-fully-remote-upto-18-hr?utm_source=api"
-  },
-  {
-   "company": "IRIUM",
-   "currency": "EUR",
-   "location": "Spain",
-   "max": 37000,
-   "min": 35000,
-   "title": "QA Tester",
-   "url": "https://himalayas.app/companies/irium/jobs/qa-tester?utm_source=api"
   },
   {
    "company": "micro1",

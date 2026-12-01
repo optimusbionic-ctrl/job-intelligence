@@ -11,8 +11,13 @@
    "countries": [
     "India"
    ],
-   "india": 37,
+   "india": 38,
    "india_samples": [
+    {
+     "location": "Bengaluru",
+     "title": "Agent Solutions Lead",
+     "url": "https://jobs.ashbyhq.com/sarvam/de6cc1ef-2adb-4629-b100-1a78cdf4e6ea"
+    },
     {
      "location": "Mumbai",
      "title": "Client Representative - BFSI",
@@ -27,11 +32,6 @@
      "location": "Mumbai",
      "title": "Deployment Strategist I (DS-1)",
      "url": "https://jobs.ashbyhq.com/sarvam/9d8a0c6b-c391-46bf-960d-1b733f999863"
-    },
-    {
-     "location": "Mumbai • Delhi",
-     "title": "Deployment Strategist II (DS-2)",
-     "url": "https://jobs.ashbyhq.com/sarvam/0e02db36-768a-4d16-9a54-a8eee10eb2c1"
     }
    ],
    "open_samples": [],
@@ -39,17 +39,17 @@
    "restricted_remote": 0,
    "restricted_samples": [],
    "slug": "sarvam",
-   "total": 37,
+   "total": 38,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/sarvam",
    "worldwide": 0
   },
-  "changed_at": "2026-11-30T10:52:02Z",
+  "changed_at": "2026-12-01T10:18:47Z",
   "evidence": [
    {
-    "detail": "Client Representative - BFSI (Mumbai); Data Scientist - Evaluations, Chanakya (Bengaluru); Deployment Strategist I (DS-1) (Mumbai)",
+    "detail": "Agent Solutions Lead (Bengaluru); Client Representative - BFSI (Mumbai); Data Scientist - Evaluations, Chanakya (Bengaluru)",
     "kind": "board",
-    "label": "37 of 37 open roles are located in India",
+    "label": "38 of 38 open roles are located in India",
     "url": "https://jobs.ashbyhq.com/sarvam",
     "weight": 5
    },
@@ -64,8 +64,8 @@
   "first_checked_at": "2026-11-10T21:34:53Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "ef7683a019",
-  "summary": "37 of 37 open roles are located in India.",
+  "sig": "78b48bd4da",
+  "summary": "38 of 38 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,

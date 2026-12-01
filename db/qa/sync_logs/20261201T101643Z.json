@@ -1,8 +1,8 @@
 {
  "alerts_count": 0,
- "changed_count": 0,
- "closed_count": 11,
- "duration_s": 93.5,
+ "changed_count": 2,
+ "closed_count": 18,
+ "duration_s": 123.7,
  "enrichment": {
   "careers_emails": 0,
   "dates_estimated": 0,
@@ -11,23 +11,24 @@
   "searches": 0
  },
  "excluded_counts": {
-  "AI training / data labelling": 19,
+  "AI training / data labelling": 15,
   "Asks for 10+ years": 1,
   "Asks for 18+ years": 2,
-  "Asks for 5+ years": 20,
+  "Asks for 5+ years": 18,
   "Asks for 6+ years": 21,
-  "Asks for 7+ years": 6,
+  "Asks for 7+ years": 7,
   "Call-centre / process quality role": 5,
-  "Data / ETL testing (SQL-heavy)": 4,
+  "Data / ETL testing (SQL-heavy)": 5,
   "Hardware / embedded testing": 8,
-  "Internship / trainee": 13,
-  "Needs a language other than English or Hindi": 40,
-  "Not open to India": 68,
-  "Not software QA (manufacturing, pharma, construction…)": 28,
+  "Internship / trainee": 12,
+  "Needs a language other than English or Hindi": 56,
+  "Not open to India": 99,
+  "Not software QA (manufacturing, pharma, construction…)": 31,
   "Older than window": 139,
   "Security / penetration testing": 5,
   "Senior / lead level": 124,
-  "Staffing agency listing — employer not identified": 4
+  "Staffing agency listing — employer not identified": 4,
+  "Support role": 2
  },
  "excluded_samples": [
   {
@@ -80,13 +81,6 @@
    "url": "https://www.shine.com/jobs/performance-tester-java-aws-api-testing/ifocus-systec-india-pvt-ltd/20139907"
   },
   {
-   "company": "INTELLICS GLOBAL SERVICES PRIVATE LIMITED",
-   "reason": "Asks for 5+ years",
-   "source": "Shine.com",
-   "title": "Automation Test Engineer - Playwright Automation, Automation Testing, Cypress",
-   "url": "https://www.shine.com/jobs/automation-test-engineer-playwright-automation-automation-testing-cypress/intellics-global-services-private-limited/20136345"
-  },
-  {
    "company": "Edstate Learning",
    "reason": "Internship / trainee",
    "source": "Shine.com",
@@ -101,27 +95,6 @@
    "url": "https://www.shine.com/jobs/qa-engineer-trainee/kyoora-ventures/20078163"
   },
   {
-   "company": "Icogz Pvt Ltd",
-   "reason": "Internship / trainee",
-   "source": "Shine.com",
-   "title": "QA & Testing Intern",
-   "url": "https://www.shine.com/jobs/qa-testing-intern/icogz-pvt-ltd/20101037"
-  },
-  {
-   "company": "Aviyana Ventures Pvt. Ltd.",
-   "reason": "Asks for 6+ years",
-   "source": "Shine.com",
-   "title": "Quality Assurance Executive - QA Executive",
-   "url": "https://www.shine.com/jobs/quality-assurance-executive-qa-executive/aviyana-ventures-pvt-ltd/20157223"
-  },
-  {
-   "company": "Global Services",
-   "reason": "Not software QA (manufacturing, pharma, construction…)",
-   "source": "Shine.com",
-   "title": "Quality Assurance Analyst - Qctools, TNA, OJT",
-   "url": "https://www.shine.com/jobs/quality-assurance-analyst-qctools-tna-ojt/global-services/20134264"
-  },
-  {
    "company": "Quality Kiosk Software Llp",
    "reason": "Senior / lead level",
    "source": "Shine.com",
@@ -129,11 +102,11 @@
    "url": "https://www.shine.com/jobs/qa-lead-corporate-banking-and-payments/quality-kiosk-software-llp/20040297"
   },
   {
-   "company": "INTELLICS GLOBAL SERVICES PRIVATE LIMITED",
-   "reason": "Asks for 5+ years",
+   "company": "Icogz Pvt Ltd",
+   "reason": "Internship / trainee",
    "source": "Shine.com",
-   "title": "Quality Assurance Tester - QA Testing, Patient, Services",
-   "url": "https://www.shine.com/jobs/quality-assurance-tester-qa-testing-patient-services/intellics-global-services-private-limited/20134173"
+   "title": "QA & Testing Intern",
+   "url": "https://www.shine.com/jobs/qa-testing-intern/icogz-pvt-ltd/20101037"
   },
   {
    "company": "Team Ace HR LLP",
@@ -143,11 +116,11 @@
    "url": "https://www.shine.com/jobs/senior-automation-tester-react-testing/team-ace-hr-llp/20139428"
   },
   {
-   "company": "Alphacom Systems and Solutions Pvt Ltd",
-   "reason": "Asks for 5+ years",
+   "company": "Arting Digital Private Limited",
+   "reason": "Hardware / embedded testing",
    "source": "Shine.com",
-   "title": "Java Automation Tester - Automation Testing",
-   "url": "https://www.shine.com/jobs/java-automation-tester-automation-testing/alphacom-systems-and-solutions-pvt-ltd/20161780"
+   "title": "Embedded Software Test Engineer",
+   "url": "https://www.shine.com/jobs/embedded-software-test-engineer/arting-digital-private-limited/20171242"
   },
   {
    "company": "Propix Technologies Private Limited",
@@ -192,13 +165,6 @@
    "url": "https://www.shine.com/jobs/jr-engineer-engineer-qa-qc/job-excel/20143504"
   },
   {
-   "company": "Ekluvya Consultancy Services",
-   "reason": "Not software QA (manufacturing, pharma, construction…)",
-   "source": "Shine.com",
-   "title": "Quality Engineer - Civil - QA, QC, Quality Assurance",
-   "url": "https://www.shine.com/jobs/quality-engineer-civil-qa-qc-quality-assurance/ekluvya-consultancy-services/20157303"
-  },
-  {
    "company": "Ani Integrated Services Ltd.",
    "reason": "Not software QA (manufacturing, pharma, construction…)",
    "source": "Shine.com",
@@ -213,18 +179,18 @@
    "url": "https://www.shine.com/jobs/quality-engineer-trainee/iquest-management-consultants-pvt-ltd/20096206"
   },
   {
-   "company": "LIVEC STAFFING SERVICES PRIVATE LIMITED",
-   "reason": "Not software QA (manufacturing, pharma, construction…)",
-   "source": "Shine.com",
-   "title": "Welding Quality Assurance Engineer - BIW, Spot Welding, QA Weld",
-   "url": "https://www.shine.com/jobs/welding-quality-assurance-engineer-biw-spot-welding-qa-weld/livec-staffing-services-private-limited/20157780"
-  },
-  {
    "company": "Evoke HR Solutions Pvt. Ltd.",
    "reason": "Not software QA (manufacturing, pharma, construction…)",
    "source": "Shine.com",
    "title": "Quality Engineer - QMS, Capa, RCA",
    "url": "https://www.shine.com/jobs/quality-engineer-qms-capa-rca/evoke-hr-solutions-pvt-ltd/20085553"
+  },
+  {
+   "company": "Ekluvya Consultancy Services",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Shine.com",
+   "title": "Quality Engineer - Civil - QA, QC, Quality Assurance",
+   "url": "https://www.shine.com/jobs/quality-engineer-civil-qa-qc-quality-assurance/ekluvya-consultancy-services/20157303"
   },
   {
    "company": "Evoke HR Solutions Pvt. Ltd.",
@@ -241,11 +207,39 @@
    "url": "https://www.shine.com/jobs/engineer-qa-qc-electrical/greythr/20107383"
   },
   {
-   "company": "Larsen & Toubro Ltd",
+   "company": "LIVEC STAFFING SERVICES PRIVATE LIMITED",
    "reason": "Not software QA (manufacturing, pharma, construction…)",
    "source": "Shine.com",
-   "title": "QA/QC Engineer - Civil, Mechanical, and Electrical & Instrumentation",
-   "url": "https://www.shine.com/jobs/qa-qc-engineer-civil-mechanical-and-electrical-instrumentation/larsen-toubro-ltd/19960168"
+   "title": "Welding Quality Assurance Engineer - BIW, Spot Welding, QA Weld",
+   "url": "https://www.shine.com/jobs/welding-quality-assurance-engineer-biw-spot-welding-qa-weld/livec-staffing-services-private-limited/20157780"
+  },
+  {
+   "company": "Top Syringe Mfg. Co. Pvt. Ltd",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Shine.com",
+   "title": "Qa Engineer",
+   "url": "https://www.shine.com/jobs/qa-engineer/top-syringe-mfg-co-pvt-ltd/19687312"
+  },
+  {
+   "company": "RISHABRAJ ESTATE DEVELOPERS PRIVATE LIMITED",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Shine.com",
+   "title": "Quality Engineer (Construction)",
+   "url": "https://www.shine.com/jobs/quality-engineer-construction/rishabraj-estate-developers-private-limited/19654463"
+  },
+  {
+   "company": "Vipin Shah And Associates",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Shine.com",
+   "title": "Qa/qc Engineer Civil Building Construction Andheri (India)",
+   "url": "https://www.shine.com/jobs/qa-qc-engineer-civil-building-construction-andheri-india/vipin-shah-and-associates/20144299"
+  },
+  {
+   "company": "DSRP HR SERVICES",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Shine.com",
+   "title": "Quality Engineer - Quality Assurance, Quality Control, Quality Inspection",
+   "url": "https://www.shine.com/jobs/quality-engineer-quality-assurance-quality-control-quality-inspection/dsrp-hr-services/20138094"
   },
   {
    "company": "RAJPUT PROTECTION SERVICE PRIVATE LIMITED",
@@ -279,15 +273,22 @@
    "company": "INTELLICS GLOBAL SERVICES PRIVATE LIMITED",
    "reason": "Asks for 5+ years",
    "source": "Shine.com",
-   "title": "QA Tester - Patient Services, Workflows, CRM Platforms",
-   "url": "https://www.shine.com/jobs/qa-tester-patient-services-workflows-crm-platforms/intellics-global-services-private-limited/20133966"
+   "title": "Quality Assurance Tester - QA Testing, Patient, Services",
+   "url": "https://www.shine.com/jobs/quality-assurance-tester-qa-testing-patient-services/intellics-global-services-private-limited/20134173"
   },
   {
    "company": "INTELLICS GLOBAL SERVICES PRIVATE LIMITED",
    "reason": "Asks for 5+ years",
    "source": "Shine.com",
    "title": "QA Tester - Patient Services, Workflows, CRM Platforms",
-   "url": "https://www.shine.com/jobs/qa-tester-patient-services-workflows-crm-platforms/intellics-global-services-private-limited/20131188"
+   "url": "https://www.shine.com/jobs/qa-tester-patient-services-workflows-crm-platforms/intellics-global-services-private-limited/20133966"
+  },
+  {
+   "company": "T&S CONSULTING GROUP",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Shine.com",
+   "title": "Quality Control Engineer - QC, QA, Third Party Inspection",
+   "url": "https://www.shine.com/jobs/quality-control-engineer-qc-qa-third-party-inspection/ts-consulting-group/20161342"
   },
   {
    "company": "PureSoftware",
@@ -297,6 +298,13 @@
    "url": "https://www.shine.com/jobs/game-test-architect/puresoftware/19680154"
   },
   {
+   "company": "INTELLICS GLOBAL SERVICES PRIVATE LIMITED",
+   "reason": "Data / ETL testing (SQL-heavy)",
+   "source": "Shine.com",
+   "title": "Data Tester - Data Testing",
+   "url": "https://www.shine.com/jobs/data-tester-data-testing/intellics-global-services-private-limited/20157552"
+  },
+  {
    "company": "Pole To Win (PTW)",
    "reason": "Needs a language other than English or Hindi",
    "source": "Shine.com",
@@ -304,11 +312,11 @@
    "url": "https://www.shine.com/jobs/lqa-game-tester-turkish-freelance-remote/pole-to-win-ptw/20093523"
   },
   {
-   "company": "UST",
-   "reason": "Senior / lead level",
+   "company": "Quantanxt Technologies",
+   "reason": "Security / penetration testing",
    "source": "Shine.com",
-   "title": "Tester III - Software Testing (Playwright) (Telangana)",
-   "url": "https://www.shine.com/jobs/tester-iii-software-testing-playwright-telangana/ust/20112443"
+   "title": "Penetration Tester / Red Team Lead (Bengaluru)",
+   "url": "https://www.shine.com/jobs/penetration-tester-red-team-lead-bengaluru/quantanxt-technologies/20145582"
   },
   {
    "company": "Right Move Staffing Solutions Private Limited",
@@ -316,13 +324,6 @@
    "source": "Shine.com",
    "title": "Performance Testing Engineer - Automation, Playwriting, Jmeter",
    "url": "https://www.shine.com/jobs/performance-testing-engineer-automation-playwriting-jmeter/right-move-staffing-solutions-private-limited/20063042"
-  },
-  {
-   "company": "Quantanxt Technologies",
-   "reason": "Security / penetration testing",
-   "source": "Shine.com",
-   "title": "Penetration Tester / Red Team Lead (Bengaluru)",
-   "url": "https://www.shine.com/jobs/penetration-tester-red-team-lead-bengaluru/quantanxt-technologies/20145582"
   },
   {
    "company": "Manpowergroup Services India",
@@ -388,6 +389,13 @@
    "url": "https://www.shine.com/jobs/qa-automation-lead/sunil-kumar/20137325"
   },
   {
+   "company": "Virtuoso Infotech",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Lead QA - Software Testing",
+   "url": "https://www.shine.com/jobs/lead-qa-software-testing/virtuoso-infotech/20164137"
+  },
+  {
    "company": "Customertimes",
    "reason": "Senior / lead level",
    "source": "Shine.com",
@@ -395,11 +403,18 @@
    "url": "https://www.shine.com/jobs/sr-salesforce-qa-pune/customertimes/20144874"
   },
   {
-   "company": "Customertimes",
+   "company": "Persistent Systems Limited.",
+   "reason": "Asks for 5+ years",
+   "source": "Shine.com",
+   "title": "Persistent Systems - Adobe Workfront QA Engineer",
+   "url": "https://www.shine.com/jobs/persistent-systems-adobe-workfront-qa-engineer/persistent-systems-limited/20165805"
+  },
+  {
+   "company": "Synergy Tech Solutions",
    "reason": "Senior / lead level",
    "source": "Shine.com",
-   "title": "Sr Salesforce Qa Pune",
-   "url": "https://www.shine.com/jobs/sr-salesforce-qa-pune/customertimes/20154597"
+   "title": "QA Sr . QA Engineers",
+   "url": "https://www.shine.com/jobs/qa-sr-qa-engineers/synergy-tech-solutions/20076538"
   },
   {
    "company": "Right Move Staffing Solutions Private Limited",
@@ -598,13 +613,6 @@
    "url": "https://jobs.workable.com/view/dxfq4JXj8fcDpjMXKt7r5a/hybrid-senior-product-quality-analyst---retail-and-corporate-banking-in-pune-at-sap-fioneer"
   },
   {
-   "company": "Centrient Pharmaceuticals Netherlands",
-   "reason": "Not software QA (manufacturing, pharma, construction…)",
-   "source": "Workable job marketplace",
-   "title": "Deputy Manager - Quality Assurance Operations",
-   "url": "https://jobs.workable.com/view/hHfVnV6vDJhnLqx12JoRSH/deputy-manager---quality-assurance-operations-in-taunsa-at-centrient-pharmaceuticals-netherlands"
-  },
-  {
    "company": "Exponent Energy",
    "reason": "Hardware / embedded testing",
    "source": "Workable job marketplace",
@@ -624,13 +632,6 @@
    "source": "Workable job marketplace",
    "title": "Penetration Tester (Pune)",
    "url": "https://jobs.workable.com/view/jZ4MXees2KuSB8bhDnpcBt/penetration-tester-(pune)-in-pune-at-breachlock"
-  },
-  {
-   "company": "The Missing Link",
-   "reason": "Security / penetration testing",
-   "source": "Workable job marketplace",
-   "title": "OSCP Penetration Tester",
-   "url": "https://jobs.workable.com/view/r4HyEdKo3aRDMuqeXFDSk6/oscp-penetration-tester-in-bengaluru-at-the-missing-link"
   },
   {
    "company": "Side",
@@ -696,6 +697,13 @@
    "url": "https://jobs.workable.com/view/cEViqiGg8RUZF6CKvLRE2x/hybrid-quality-assurance-tester-(manual)-in-athens-at-qualco-group"
   },
   {
+   "company": "Side",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Workable job marketplace",
+   "title": "Arabe/Arabic - Localisation de jeux vidéo | Localization Video Game QA Tester",
+   "url": "https://jobs.workable.com/view/2Z1sijwE99n9trLuBfqpHw/arabe%2Farabic---localisation-de-jeux-vid%C3%A9o-%7C-localization-video-game-qa-tester-in-montreal-at-side"
+  },
+  {
    "company": "Testronic",
    "reason": "Needs a language other than English or Hindi",
    "source": "Workable job marketplace",
@@ -759,11 +767,18 @@
    "url": "https://jobs.workable.com/view/ceDQG2NVazW2iRMpKbEd4v/qa-qc-inspector-in-riffa-at-nass"
   },
   {
-   "company": "Murray Company Mechanical Contractors",
-   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "company": "Techconnect.id",
+   "reason": "Asks for 5+ years",
    "source": "Workable job marketplace",
-   "title": "QA/QC Manager - Process Piping",
-   "url": "https://jobs.workable.com/view/ccvt3GeAuDbAodMRztFZSi/qa%2Fqc-manager---process-piping-in-san-leandro-at-murray-company-mechanical-contractors"
+   "title": "QA Engineer (Contract Basis)",
+   "url": "https://jobs.workable.com/view/nSq5bNgVWxqF3PxPv4L9ir/qa-engineer-(contract-basis)-in-tangerang-at-techconnect.id"
+  },
+  {
+   "company": "robusta",
+   "reason": "Senior / lead level",
+   "source": "Workable job marketplace",
+   "title": "Senior/Mid QA Engineer - (AEM) - 3 Months (Extendable)",
+   "url": "https://jobs.workable.com/view/6zZr5yCYMTTqCCkksCCY98/remote-senior%2Fmid-qa-engineer---(aem)---3-months-(extendable)-in-cairo-at-robusta"
   },
   {
    "company": "Sedona Digital",
@@ -787,13 +802,6 @@
    "url": "https://jobs.workable.com/view/22vCM4dbUJVgJsv9AoP845/hybrid-senior-qa-engineer-(unreal-%26-simulator)-in-london-at-ocean-infinity"
   },
   {
-   "company": "Concord Servicing",
-   "reason": "Not open to India: On-site outside India (Mexico City, Mexico City, Mexico), no sponsorship stated",
-   "source": "Workable job marketplace",
-   "title": "QA Engineer",
-   "url": "https://jobs.workable.com/view/tCT6JpR4VBaBDYBPtD5iHY/hybrid-qa-engineer-in-mexico-city-at-concord-servicing"
-  },
-  {
    "company": "Titan OS",
    "reason": "Internship / trainee",
    "source": "Workable job marketplace",
@@ -808,18 +816,18 @@
    "url": "https://jobs.workable.com/view/ewytPjxz3iBGbMaSToHwd6/hybrid-junior-qa-automation-engineer-(saudi-nationality)-in-riyadh-at-advansys"
   },
   {
+   "company": "Murray Company Mechanical Contractors",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Workable job marketplace",
+   "title": "QA/QC Manager - Process Piping",
+   "url": "https://jobs.workable.com/view/ccvt3GeAuDbAodMRztFZSi/qa%2Fqc-manager---process-piping-in-san-leandro-at-murray-company-mechanical-contractors"
+  },
+  {
    "company": "Qode",
    "reason": "Senior / lead level",
    "source": "Workable job marketplace",
    "title": "Senior QA Engineer (Automation - Python)",
    "url": "https://jobs.workable.com/view/boBUCRsJ2P8RgT3wLdQAZ6/senior-qa-engineer-(automation---python)-in-ha-noi-at-qode"
-  },
-  {
-   "company": "MacDonald-Miller Facility Solutions",
-   "reason": "Senior / lead level",
-   "source": "Workable job marketplace",
-   "title": "ERP QA & Test Automation Lead",
-   "url": "https://jobs.workable.com/view/jMuiDAzvg55ttpWqhQ6iKa/erp-qa-%26-test-automation-lead-in-seattle-at-macdonald-miller-facility-solutions"
   },
   {
    "company": "Genetec",
@@ -829,18 +837,18 @@
    "url": "https://jobs.workable.com/view/8Y81Qt2fr7qRU3k1tWTWVZ/hybrid-testeur(euse)-logiciel-%2F-software-tester---appliances-platform-(edge-os)-in-montreal-at-genetec"
   },
   {
-   "company": "EUROPEAN DYNAMICS",
-   "reason": "Not open to India: On-site outside India (Athens, Attica, Greece), no sponsorship stated",
-   "source": "Workable job marketplace",
-   "title": "Software Tester",
-   "url": "https://jobs.workable.com/view/w8FTvoC1fUbsKngKhgW9wp/software-tester-in-athens-at-european-dynamics"
-  },
-  {
    "company": "Matternet",
    "reason": "Not open to India: On-site outside India (Mountain View, California, United States), no sponsorship stated",
    "source": "Workable job marketplace",
    "title": "Software Test Engineer",
    "url": "https://jobs.workable.com/view/cEC2xEhc9hEvkyzCm55MEc/software-test-engineer-in-mountain-view-at-matternet"
+  },
+  {
+   "company": "EUROPEAN DYNAMICS",
+   "reason": "Not open to India: On-site outside India (Athens, Attica, Greece), no sponsorship stated",
+   "source": "Workable job marketplace",
+   "title": "Software Tester",
+   "url": "https://jobs.workable.com/view/w8FTvoC1fUbsKngKhgW9wp/software-tester-in-athens-at-european-dynamics"
   },
   {
    "company": "EUROPEAN DYNAMICS",
@@ -899,20 +907,6 @@
    "url": "https://jobs.workable.com/view/4xJ4BNC3y2qvCRZysDw5A9/remote-business-analyst%2Fsoftware-tester-fluent-in-french-in-athens-at-european-dynamics"
   },
   {
-   "company": "Briljent",
-   "reason": "Asks for 5+ years",
-   "source": "Workable job marketplace",
-   "title": "System Tester (Medicaid Provider Management System Implementation)",
-   "url": "https://jobs.workable.com/view/oGBZdDWUY9u8deL2yxj45D/remote-system-tester-(medicaid-provider-management-system-implementation)-in-united-states-at-briljent"
-  },
-  {
-   "company": "Side",
-   "reason": "Needs a language other than English or Hindi",
-   "source": "Workable job marketplace",
-   "title": "Arabe/Arabic - Localisation de jeux vidéo | Localization Video Game QA Tester",
-   "url": "https://jobs.workable.com/view/2Z1sijwE99n9trLuBfqpHw/arabe%2Farabic---localisation-de-jeux-vid%C3%A9o-%7C-localization-video-game-qa-tester-in-montreal-at-side"
-  },
-  {
    "company": "Side",
    "reason": "Needs a language other than English or Hindi",
    "source": "Workable job marketplace",
@@ -932,6 +926,13 @@
    "source": "Workable job marketplace",
    "title": "Lead QA - UK Only (Remote/Hybrid - Brighton)",
    "url": "https://jobs.workable.com/view/95ccgmWKPaz6Gc2UFumsWU/lead-qa---uk-only-(remote%2Fhybrid---brighton)-in-brighton-at-futurlab-ltd"
+  },
+  {
+   "company": "BioPharma Consulting JAD Group",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Workable job marketplace",
+   "title": "QA Specialist - Drug Substance Quality Assurance",
+   "url": "https://jobs.workable.com/view/omqyPmfZWhMXupsp4Rq46x/qa-specialist---drug-substance-quality-assurance-in-juncos-at-biopharma-consulting-jad-group"
   },
   {
    "company": "Haiilo",
@@ -955,32 +956,11 @@
    "url": "https://jobs.workable.com/view/5YzWSqPD1i5jt7y8KHdTba/1239-%7C-senior-data-qa-%2F-etl-qa-engineer-(short-term)-in-budapest-at-intetics"
   },
   {
-   "company": "Public Group",
-   "reason": "Senior / lead level",
-   "source": "Workable job marketplace",
-   "title": "Senior QA Automation Engineer",
-   "url": "https://jobs.workable.com/view/cEP8ML2tAGUspdBdr3ybNv/hybrid-senior-qa-automation-engineer-in-kifisia-at-public-group"
-  },
-  {
-   "company": "Qiddiya Investment Company",
-   "reason": "Senior / lead level",
-   "source": "Workable job marketplace",
-   "title": "Senior Manager - QA & Site Co-ordination - AA9",
-   "url": "https://jobs.workable.com/view/6vpNEoZZ4TpVATimGBfxo6/senior-manager---qa-%26-site-co-ordination---aa9-in-qiddiya-city-at-qiddiya-investment-company"
-  },
-  {
-   "company": "TERNA ENERGY",
-   "reason": "Not software QA (manufacturing, pharma, construction…)",
-   "source": "Workable job marketplace",
-   "title": "QA Engineer",
-   "url": "https://jobs.workable.com/view/vyRRKasu3qrWfsW6hEegDA/hybrid-qa-engineer-in-athens-at-terna-energy"
-  },
-  {
-   "company": "Quandela",
-   "reason": "Hardware / embedded testing",
-   "source": "Workable job marketplace",
-   "title": "Software & Hardware Integration QA Engineer",
-   "url": "https://jobs.workable.com/view/7t1zhRZ5jPvP3WA2vFiWet/hybrid-software-%26-hardware-integration-qa-engineer-in-massy-at-quandela"
+   "company": "YallaPlay",
+   "reason": "Asks for 5+ years",
+   "source": "Himalayas",
+   "title": "Mobile Games QA",
+   "url": "https://himalayas.app/companies/yallaplay/jobs/mobile-games-qa?utm_source=api"
   },
   {
    "company": "Revvity",
@@ -1051,13 +1031,6 @@
    "source": "Himalayas",
    "title": "AI QA Trainer – LLM Evaluation",
    "url": "https://himalayas.app/companies/inv/jobs/ai-qa-trainer-llm-evaluation?utm_source=api"
-  },
-  {
-   "company": "Sutherland",
-   "reason": "Senior / lead level",
-   "source": "Himalayas",
-   "title": "Tech Lead - QA - Performance Testing",
-   "url": "https://himalayas.app/companies/sutherland/jobs/tech-lead-qa-performance-testing?utm_source=api"
   },
   {
    "company": "PradeepIT Consulting Services Pvt Ltd",
@@ -1242,6 +1215,20 @@
    "url": "https://himalayas.app/companies/steer-health/jobs/senior-qa-engineer?utm_source=api"
   },
   {
+   "company": "Mercor",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "Arabic CX Agent Tester - Remote | Upto $18/hr",
+   "url": "https://himalayas.app/companies/mercor/jobs/arabic-cx-agent-tester-remote-upto-18-hr?utm_source=api"
+  },
+  {
+   "company": "Mercor",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "Arabic Language Expert - QA Specialist",
+   "url": "https://himalayas.app/companies/mercor/jobs/arabic-language-expert-qa-specialist?utm_source=api"
+  },
+  {
    "company": "Madello Consulting",
    "reason": "Senior / lead level",
    "source": "Himalayas",
@@ -1254,6 +1241,13 @@
    "source": "Himalayas",
    "title": "Senior QA Engineer- India",
    "url": "https://himalayas.app/companies/nurdsoft/jobs/senior-qa-engineer-india?utm_source=api"
+  },
+  {
+   "company": "Mercor",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Himalayas",
+   "title": "Mechanical Engineering QA Specialist - AI Trainer",
+   "url": "https://himalayas.app/companies/mercor/jobs/mechanical-engineering-qa-specialist-ai-trainer?utm_source=api"
   },
   {
    "company": "Akamai Technologies",
@@ -1429,39 +1423,46 @@
    "source": "Himalayas",
    "title": "Associate Technical Lead, QA",
    "url": "https://himalayas.app/companies/integrate/jobs/associate-technical-lead-qa?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "Automation QA Engineer",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/automation-qa-engineer?utm_source=api"
   }
  ],
- "finished_at": "2026-11-28T19:55:56Z",
+ "finished_at": "2026-12-01T10:18:47Z",
  "fx": {
-  "as_of": "Sat, 28 Nov 2026 00:02:31 +0000",
+  "as_of": "Tue, 01 Dec 2026 00:02:31 +0000",
   "source": "https://open.er-api.com/v6/latest/USD (ExchangeRate-API open access)",
-  "usd_inr": 92.976116
+  "usd_inr": 92.384846
  },
- "id": "20261128T195422Z",
+ "id": "20261201T101643Z",
  "india_checks": {
-  "companies": 256,
-  "roles_clarified": 2,
+  "companies": 261,
+  "roles_clarified": 1,
   "verdicts": {
-   "likely": 3,
-   "unclear": 30,
-   "yes": 223
+   "likely": 4,
+   "unclear": 17,
+   "yes": 240
   },
   "web_checked": 0
  },
- "kept": 199,
+ "kept": 194,
  "new_count": 0,
  "pipeline_version": "1.0.0",
- "raw_count": 753,
+ "raw_count": 794,
  "source_status": {
   "ashby": {
    "boards": 11,
    "errors": 0,
-   "fetched": 9,
+   "fetched": 8,
    "ok": true
   },
   "cutshort": {
    "fetched": 45,
-   "ms": 41136,
+   "ms": 51472,
    "ok": true
   },
   "greenhouse": {
@@ -1470,43 +1471,43 @@
     "thoughtworks: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/thoughtworks/jobs: b''"
    ],
    "errors": 1,
-   "fetched": 49,
+   "fetched": 48,
    "ok": true
   },
   "himalayas": {
-   "fetched": 167,
-   "ms": 38488,
+   "fetched": 220,
+   "ms": 17210,
    "ok": true
   },
   "hn": {
    "fetched": 2,
-   "ms": 5727,
+   "ms": 5859,
    "ok": true
   },
   "jobicy": {
-   "fetched": 8,
-   "ms": 3255,
+   "fetched": 9,
+   "ms": 3048,
    "ok": true
   },
   "lever": {
    "boards": 16,
    "errors": 0,
-   "fetched": 54,
+   "fetched": 53,
    "ok": true
   },
   "remoteok": {
    "fetched": 2,
-   "ms": 6382,
+   "ms": 5479,
    "ok": true
   },
   "remotive": {
    "fetched": 0,
-   "ms": 2393,
+   "ms": 2302,
    "ok": true
   },
   "shine": {
-   "fetched": 142,
-   "ms": 45968,
+   "fetched": 139,
+   "ms": 18044,
    "ok": true
   },
   "smartrecruiters": {
@@ -1516,15 +1517,15 @@
    "ok": true
   },
   "workable": {
-   "fetched": 145,
-   "ms": 42337,
+   "fetched": 140,
+   "ms": 39108,
    "ok": true
   },
   "workingnomads": {
    "fetched": 5,
-   "ms": 395,
+   "ms": 124,
    "ok": true
   }
  },
- "started_at": "2026-11-28T19:54:22Z"
+ "started_at": "2026-12-01T10:16:43Z"
 }
