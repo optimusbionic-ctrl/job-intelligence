@@ -1,0 +1,89 @@
+{
+ "aliases": [
+  "Meesho"
+ ],
+ "ats": {
+  "slug": "meesho",
+  "type": "lever"
+ },
+ "careers": "https://jobs.lever.co/meesho",
+ "category": "Consumer tech",
+ "classification": "Motion Intelligence registry (curated)",
+ "domain": "meesho.com",
+ "facts_note": "HQ and maturity from public company information; funding not verified",
+ "hq": "Bengaluru, IN",
+ "india_hiring": {
+  "board": {
+   "apac": 0,
+   "countries": [
+    "India"
+   ],
+   "india": 62,
+   "india_samples": [
+    {
+     "location": "Bangalore, Karnataka",
+     "title": "AM/ Manager - Risk & Decision Science",
+     "url": "https://jobs.lever.co/meesho/7d9af9b5-c1c7-48ec-bbb5-9b25e49f6596"
+    },
+    {
+     "location": "Bangalore, Karnataka",
+     "title": "AM/M - Risk Analytics - User Lending",
+     "url": "https://jobs.lever.co/meesho/1969c4c1-fbcc-455a-850b-092d1d83eb2b"
+    },
+    {
+     "location": "Bangalore, Karnataka",
+     "title": "Assistant Manager - Business Finance | CA pass -out 2026",
+     "url": "https://jobs.lever.co/meesho/22c4a7a0-43be-439e-9473-2f8074b3e8d5"
+    },
+    {
+     "location": "Bangalore, Karnataka",
+     "title": "Assistant Manager - Performance Marketing (Kirana Club)",
+     "url": "https://jobs.lever.co/meesho/7fe37a31-7f4e-4c35-a79f-456142583666"
+    }
+   ],
+   "open_samples": [],
+   "remote": 0,
+   "restricted_remote": 0,
+   "restricted_samples": [],
+   "slug": "meesho",
+   "total": 62,
+   "type": "lever",
+   "url": "https://jobs.lever.co/meesho",
+   "worldwide": 0
+  },
+  "changed_at": "2026-12-01T07:23:26Z",
+  "evidence": [
+   {
+    "detail": "AM/ Manager - Risk & Decision Science (Bangalore, Karnataka); AM/M - Risk Analytics - User Lending (Bangalore, Karnataka); Assistant Manager - Business Finance | CA pass -out 2026 (Bangalore, Karnataka)",
+    "kind": "board",
+    "label": "62 of 62 open roles are located in India",
+    "url": "https://jobs.lever.co/meesho",
+    "weight": 5
+   },
+   {
+    "detail": "Senior Visual Designer — Bangalore, Karnataka",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://jobs.lever.co/meesho/7c026d69-35b8-47f9-81c6-0c548cd0c962",
+    "weight": 5
+   },
+   {
+    "detail": "Bengaluru, IN",
+    "kind": "registry",
+    "label": "Headquartered in India",
+    "url": "https://jobs.lever.co/meesho",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-01T07:23:26Z",
+  "india_based": true,
+  "method": "Careers board, posting text",
+  "sig": "d8cdd42d64",
+  "summary": "Meesho is headquartered in India.",
+  "verdict": "yes"
+ },
+ "maturity": "Public",
+ "name": "Meesho",
+ "slug": "meesho",
+ "tier": 1
+}

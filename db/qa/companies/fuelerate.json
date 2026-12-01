@@ -1,0 +1,31 @@
+{
+ "category": "Product / SaaS",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-01T07:21:39Z",
+  "evidence": [
+   {
+    "detail": "QA Specialist — Worldwide",
+    "kind": "posting",
+    "label": "A current posting is open worldwide",
+    "url": "https://himalayas.app/companies/fuelerate/jobs/qa-specialist?utm_source=api",
+    "weight": 3
+   }
+  ],
+  "first_checked_at": "2026-12-01T07:21:39Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "1d1019061b",
+  "summary": "No India-located roles found, but a current posting is open worldwide.",
+  "verdict": "likely"
+ },
+ "inferred": true,
+ "logo": "https://cdn-images.himalayas.app/iyxcrfxzyhq1cch57p1a863dobba",
+ "name": "Fuelerate",
+ "slug": "fuelerate",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}
