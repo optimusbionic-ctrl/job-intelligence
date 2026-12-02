@@ -1,0 +1,28 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-02T13:33:56Z",
+  "evidence": [
+   {
+    "detail": "Motion Designer 1 — Noida, Uttar Pradesh, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://jobs.workable.com/view/qM8VMgFewB71ih1QbUbUVK/motion-designer-1-in-noida-at-innovaccer-analytics",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-02T13:33:56Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "dfa73a7ba1",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/695144/logo",
+ "name": "Innovaccer Analytics",
+ "slug": "innovaccer-analytics",
+ "tier": 1
+}
