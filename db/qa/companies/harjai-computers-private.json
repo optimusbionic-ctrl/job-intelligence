@@ -1,0 +1,31 @@
+{
+ "category": "Fintech",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-02T11:17:29Z",
+  "evidence": [
+   {
+    "detail": "QA Tester - QA Testing, Payment Gateways, Payments (Mumbai) — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-tester-qa-testing-payment-gateways-payments-mumbai/harjai-computers-private/20180187",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-02T11:17:29Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "e9ece78d74",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://staticrect.shine.com/r/m/images/job_logo/7c4a21f5d8e84382a7ca9d468b4859d2.webp",
+ "name": "HARJAI COMPUTERS PRIVATE",
+ "slug": "harjai-computers-private",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}

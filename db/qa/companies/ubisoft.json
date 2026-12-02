@@ -3,22 +3,14 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-01T00:28:59Z",
-  "evidence": [
-   {
-    "detail": "Junior Game Tester — India",
-    "kind": "posting",
-    "label": "A current posting lists India as a location",
-    "url": "https://hitmarker.net/jobs/ubisoft-junior-game-tester-1666962",
-    "weight": 5
-   }
-  ],
+  "changed_at": "2026-12-02T11:17:29Z",
+  "evidence": [],
   "first_checked_at": "2026-10-19T15:45:44Z",
   "india_based": false,
   "method": "Careers board, posting text, web search",
-  "sig": "50c59021e9",
-  "summary": "A current posting lists India as a location.",
-  "verdict": "yes",
+  "sig": "54391d7cdf",
+  "summary": "No public evidence yet about hiring from India.",
+  "verdict": "unclear",
   "web": {
    "checked_at": "2026-10-19T16:45:07Z",
    "query": "\"Ubisoft\" careers (India OR \"work from anywhere\" OR countries OR \"employer of record\" OR \"remote\")",

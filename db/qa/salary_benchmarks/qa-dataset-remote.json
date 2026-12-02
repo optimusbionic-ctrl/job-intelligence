@@ -2,12 +2,12 @@
  "avg": 4166695,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 5185221,
+ "high": 5555594,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
  "low": 3240763,
  "market": "Remote (global)",
- "n": 8,
+ "n": 9,
  "retrieved_at": "2026-12-02",
  "samples": [
   {
@@ -72,6 +72,15 @@
    "min": 60000,
    "title": "Image Quality Analyst - Expert",
    "url": "https://himalayas.app/companies/mercor/jobs/image-quality-analyst-expert?utm_source=api"
+  },
+  {
+   "company": "ICF",
+   "currency": "USD",
+   "location": "United States",
+   "max": 114503,
+   "min": 67355,
+   "title": "ServiceNow Test Engineer",
+   "url": "https://himalayas.app/companies/icf/jobs/servicenow-test-engineer?utm_source=api"
   },
   {
    "company": "ICF",

@@ -18,12 +18,12 @@
  },
  "last_run": {
   "alerts_count": 0,
-  "closed_count": 19,
-  "finished_at": "2026-12-02T09:11:54Z",
-  "id": "20261202T091005Z",
-  "kept": 101,
+  "closed_count": 28,
+  "finished_at": "2026-12-02T11:21:09Z",
+  "id": "20261202T111929Z",
+  "kept": 100,
   "new_count": 0,
-  "raw_count": 870
+  "raw_count": 902
  },
  "monitor": {
   "cadence": "every 3 hours",
@@ -37,5 +37,5 @@
   "trigger_id": "trig_01AcYzMU7L1j3u73f9kfZhgY"
  },
  "pipeline_version": "2.1.0",
- "updated_at": "2026-12-02T09:11:54Z"
+ "updated_at": "2026-12-02T11:21:09Z"
 }
