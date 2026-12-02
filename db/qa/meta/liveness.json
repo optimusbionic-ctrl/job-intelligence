@@ -84,6 +84,10 @@
    "at": "2026-11-18T22:26:36Z",
    "ats": null
   },
+  "appsassociates": {
+   "at": "2026-12-02T15:47:41Z",
+   "ats": null
+  },
   "aqm": {
    "at": "2026-11-18T21:27:04Z",
    "ats": null
@@ -1177,10 +1181,10 @@
   }
  },
  "counts": {
-  "closed": 7,
-  "keep": 23,
-  "live": 202,
-  "stale": 113
+  "closed": 10,
+  "keep": 20,
+  "live": 200,
+  "stale": 116
  },
- "updated_at": "2026-12-02T13:33:56Z"
+ "updated_at": "2026-12-02T15:49:47Z"
 }

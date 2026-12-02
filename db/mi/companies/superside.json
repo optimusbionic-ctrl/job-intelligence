@@ -16,21 +16,26 @@
   "board": {
    "apac": 0,
    "countries": [
-    "Argentina",
     "Colombia",
-    "Canada",
-    "Spain"
+    "Argentina",
+    "Spain",
+    "Canada"
    ],
    "india": 0,
    "india_samples": [],
    "open_samples": [],
-   "remote": 13,
-   "restricted_remote": 13,
+   "remote": 15,
+   "restricted_remote": 15,
    "restricted_samples": [
     {
      "location": "EMEA",
      "title": "AI Creative Technologist",
      "url": "https://jobs.lever.co/superside/2e3f7ff5-8b1e-45e3-bbdc-65ab16c291e1"
+    },
+    {
+     "location": "EMEA",
+     "title": "AI Enablement and Learning Specialist",
+     "url": "https://jobs.lever.co/superside/1c1c63a1-164b-42ef-9fc1-2ae12257d730"
     },
     {
      "location": "Toronto",
@@ -41,25 +46,20 @@
      "location": "Global",
      "title": "Account Director",
      "url": "https://jobs.lever.co/superside/164e09f2-41db-469a-ac65-c9036247a3a3"
-    },
-    {
-     "location": "LATAM",
-     "title": "Creative (Graphic Designer)",
-     "url": "https://jobs.lever.co/superside/f3d3064a-6df5-4a65-af08-132eeaf3688c"
     }
    ],
    "slug": "superside",
-   "total": 14,
+   "total": 16,
    "type": "lever",
    "url": "https://jobs.lever.co/superside",
    "worldwide": 0
   },
-  "changed_at": "2026-12-01T21:36:16Z",
+  "changed_at": "2026-12-02T15:49:50Z",
   "evidence": [
    {
-    "detail": "None are located in India or open worldwide; 13 remote roles are limited to named countries",
+    "detail": "None are located in India or open worldwide; 15 remote roles are limited to named countries",
     "kind": "board",
-    "label": "All 14 open roles are in Argentina, Colombia, Canada and Spain",
+    "label": "All 16 open roles are in Colombia, Argentina, Spain and Canada",
     "url": "https://jobs.lever.co/superside",
     "weight": -3
    }
@@ -67,8 +67,8 @@
   "first_checked_at": "2026-10-22T09:28:02Z",
   "india_based": false,
   "method": "Careers board, posting text, web search",
-  "sig": "7e96e1aa0b",
-  "summary": "All 14 open roles are in Argentina, Colombia, Canada and Spain. None are located in India or open worldwide; 13 remote roles are limited to named countries.",
+  "sig": "353e054db0",
+  "summary": "All 16 open roles are in Colombia, Argentina, Spain and Canada. None are located in India or open worldwide; 15 remote roles are limited to named countries.",
   "verdict": "no",
   "web": {
    "checked_at": "2026-10-22T10:28:53Z",
