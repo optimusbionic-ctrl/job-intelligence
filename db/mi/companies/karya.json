@@ -13,7 +13,7 @@
     "Kenya",
     "Nigeria"
    ],
-   "india": 29,
+   "india": 30,
    "india_samples": [
     {
      "location": "Bangalore",
@@ -41,17 +41,17 @@
    "restricted_remote": 0,
    "restricted_samples": [],
    "slug": "karya",
-   "total": 31,
+   "total": 32,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/karya",
    "worldwide": 0
   },
-  "changed_at": "2026-12-02T06:09:37Z",
+  "changed_at": "2026-12-02T09:10:05Z",
   "evidence": [
    {
     "detail": "AI Engineer (Bangalore); Associate - Founder's Office (Bengaluru ); Associate Product Manager (Bangalore Office)",
     "kind": "board",
-    "label": "29 of 31 open roles are located in India",
+    "label": "30 of 32 open roles are located in India",
     "url": "https://boards.greenhouse.io/karya",
     "weight": 5
    }
@@ -59,8 +59,8 @@
   "first_checked_at": "2026-11-10T21:34:53Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "d55721286c",
-  "summary": "29 of 31 open roles are located in India.",
+  "sig": "56ccef6d9f",
+  "summary": "30 of 32 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,

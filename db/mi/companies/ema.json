@@ -15,7 +15,7 @@
     "Canada",
     "UAE"
    ],
-   "india": 15,
+   "india": 13,
    "india_samples": [
     {
      "location": "Bengaluru office",
@@ -64,17 +64,17 @@
     }
    ],
    "slug": "ema",
-   "total": 39,
+   "total": 37,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/ema",
    "worldwide": 0
   },
-  "changed_at": "2026-12-01T00:31:08Z",
+  "changed_at": "2026-12-02T09:10:05Z",
   "evidence": [
    {
     "detail": " Devops Engineer (Bengaluru office); Customer Engagement Manager (India - Bengaluru); Engineering Leader (India - Bengaluru)",
     "kind": "board",
-    "label": "15 of 39 open roles are located in India",
+    "label": "13 of 37 open roles are located in India",
     "url": "https://jobs.ashbyhq.com/ema",
     "weight": 5
    }
@@ -82,8 +82,8 @@
   "first_checked_at": "2026-11-10T21:34:53Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "ef03e5e77c",
-  "summary": "15 of 39 open roles are located in India.",
+  "sig": "acc661c40a",
+  "summary": "13 of 37 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,
