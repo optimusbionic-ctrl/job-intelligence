@@ -1,0 +1,27 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-02T19:58:26Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphic Designer & Video Editor — Hyderabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphic-designer-video-editor/monkyvision-creative-solutions/20144529",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-02T19:58:26Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "6dbb9f991a",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Monkyvision Creative Solutions",
+ "slug": "monkyvision-creative-solutions",
+ "tier": 1
+}

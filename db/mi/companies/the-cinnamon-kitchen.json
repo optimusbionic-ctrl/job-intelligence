@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-02T19:58:26Z",
+  "evidence": [
+   {
+    "detail": "Senior Graphic Designer/ Motion Graphic Designer — Noida, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-graphic-designer-motion-graphic-designer/the-cinnamon-kitchen/20174410",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-02T19:58:26Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "e268cc82d9",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "The Cinnamon Kitchen",
+ "slug": "the-cinnamon-kitchen",
+ "tier": 3
+}

@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-02T19:58:26Z",
+  "evidence": [
+   {
+    "detail": "UI/UX & Motion Graphic Designer — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/ui-ux-motion-graphic-designer/babvip-creations-pvt-ltd/20177577",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-02T19:58:26Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "ffa891aa1a",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Babvip Creations Pvt. Ltd.",
+ "slug": "babvip-creations-pvt-ltd",
+ "tier": 3
+}

@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-02T19:58:26Z",
+  "evidence": [
+   {
+    "detail": "Video Editor & Motion Graphics Designer - Mumbai - GO/JC/5125/2026 (Navi Mumbai) — Navi Mumbai, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/video-editor-motion-graphics-designer-mumbai-go-jc-navi-mumbai/golden-opportunities/20182899",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-02T19:58:26Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "ba4aee3bf0",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Golden Opportunities",
+ "slug": "golden-opportunities",
+ "tier": 3
+}

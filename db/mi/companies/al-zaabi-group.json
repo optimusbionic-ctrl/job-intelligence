@@ -1,0 +1,27 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-02T19:58:26Z",
+  "evidence": [
+   {
+    "detail": "Senior AI Video Creator& Motion Graphics Designer — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-ai-video-creator-motion-graphics-designer/al-zaabi-group/20170031",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-02T19:58:26Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "cac86c5a86",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "AL ZAABI GROUP",
+ "slug": "al-zaabi-group",
+ "tier": 1
+}
