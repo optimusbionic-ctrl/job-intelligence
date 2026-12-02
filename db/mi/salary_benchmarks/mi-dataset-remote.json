@@ -2,12 +2,12 @@
  "avg": 12638975,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 17361230,
+ "high": 16296408,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 9259322,
+ "low": 8888950,
  "market": "Remote (global)",
- "n": 15,
+ "n": 12,
  "retrieved_at": "2026-12-02",
  "samples": [
   {
@@ -65,15 +65,6 @@
    "url": "https://jobs.ashbyhq.com/joinpogo/982d8b87-316d-437c-92f3-6ae4bf7740b9"
   },
   {
-   "company": "Pinterest",
-   "currency": "USD",
-   "location": "San Francisco, CA, US; Remote, US",
-   "max": 168660,
-   "min": 81921,
-   "title": "Motion Designer, PPM SMB",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268342"
-  },
-  {
    "company": "Luma AI",
    "currency": "USD",
    "location": "Los Angeles, CA (United States)",
@@ -99,24 +90,6 @@
    "min": 158000,
    "title": "Brand Designer",
    "url": "https://jobs.ashbyhq.com/render/e95722d4-2c08-42d7-840c-3f718cb515fd"
-  },
-  {
-   "company": "Perplexity",
-   "currency": "USD",
-   "location": "San Francisco • New York City (United States)",
-   "max": 225000,
-   "min": 150000,
-   "title": "Brand Designer, Growth",
-   "url": "https://jobs.ashbyhq.com/Perplexity/04d73be4-8a69-4e62-9b0d-e9b7968cf860"
-  },
-  {
-   "company": "Perplexity",
-   "currency": "USD",
-   "location": "New York City • Remote (United States) • San Francisco",
-   "max": 210000,
-   "min": 180000,
-   "title": "Motion Designer",
-   "url": "https://jobs.ashbyhq.com/Perplexity/39d520eb-6b81-4b61-8b23-5efcdac4cad9"
   },
   {
    "company": "ServiceNow",

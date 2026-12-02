@@ -1,22 +1,22 @@
 {
- "category": "Other",
+ "category": "Agency / studio",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-30T14:49:47Z",
+  "changed_at": "2026-12-02T17:57:45Z",
   "evidence": [
    {
-    "detail": "Senior Motion Designer — Bengaluru, Karnataka, India",
+    "detail": "Senior Motion Artist / Video Editor — Gurugram, Haryana, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://jobs.workable.com/view/rQys3VSKPUAgRSDTysdDgs/senior-motion-designer-in-bengaluru-at-weekday-ai",
+    "url": "https://jobs.workable.com/view/oR58mHhoAX8LCQkCLjKxMD/senior-motion-artist-%2F-video-editor-in-gurugram-at-weekday-ai",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-17T12:43:13Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "a03a27e0de",
+  "sig": "7762e36cac",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
@@ -24,5 +24,5 @@
  "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/691818/logo",
  "name": "Weekday AI",
  "slug": "weekday-ai",
- "tier": 3
+ "tier": 2
 }

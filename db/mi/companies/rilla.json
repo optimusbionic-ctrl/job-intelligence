@@ -15,9 +15,14 @@
    "india": 0,
    "india_samples": [],
    "open_samples": [],
-   "remote": 1,
-   "restricted_remote": 1,
+   "remote": 2,
+   "restricted_remote": 2,
    "restricted_samples": [
+    {
+     "location": "New York City",
+     "title": "Creator in Residence",
+     "url": "https://jobs.ashbyhq.com/rilla/79c9caf4-d757-41bd-a0d6-c3aec4a7554f"
+    },
     {
      "location": "New York City",
      "title": "Rive Motion Designer and Animator (Contract-to-Hire)",
@@ -25,17 +30,17 @@
     }
    ],
    "slug": "rilla",
-   "total": 23,
+   "total": 24,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/rilla",
    "worldwide": 0
   },
-  "changed_at": "2026-12-02T15:49:50Z",
+  "changed_at": "2026-12-02T17:57:45Z",
   "evidence": [
    {
-    "detail": "None are located in India or open worldwide; 1 remote role is limited to named countries",
+    "detail": "None are located in India or open worldwide; 2 remote roles are limited to named countries",
     "kind": "board",
-    "label": "All 23 open roles are in United States and United Kingdom",
+    "label": "All 24 open roles are in United States and United Kingdom",
     "url": "https://jobs.ashbyhq.com/rilla",
     "weight": -3
    }
@@ -43,8 +48,8 @@
   "first_checked_at": "2026-10-18T15:28:43Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "68c5dfff2a",
-  "summary": "All 23 open roles are in United States and United Kingdom. None are located in India or open worldwide; 1 remote role is limited to named countries.",
+  "sig": "74a30973c3",
+  "summary": "All 24 open roles are in United States and United Kingdom. None are located in India or open worldwide; 2 remote roles are limited to named countries.",
   "verdict": "no"
  },
  "inferred": true,

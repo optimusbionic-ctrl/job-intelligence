@@ -1,13 +1,13 @@
 {
- "avg": 5185221,
+ "avg": 4166695,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 6033282,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 3240763,
+ "low": 1305564,
  "market": "Remote (global)",
- "n": 15,
+ "n": 11,
  "retrieved_at": "2026-12-02",
  "samples": [
   {
@@ -50,15 +50,6 @@
    "company": "Mercor",
    "currency": "USD",
    "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-   "max": 40000,
-   "min": 30000,
-   "title": "Audio Quality Analyst - Fully Remote | Upto $20/hr",
-   "url": "https://himalayas.app/companies/mercor/jobs/audio-quality-analyst-fully-remote-upto-20-hr-1410517820?utm_source=api"
-  },
-  {
-   "company": "Mercor",
-   "currency": "USD",
-   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
    "max": 36000,
    "min": 36000,
    "title": "Linguistic QA Expert - Fully Remote | Upto $18/hr",
@@ -72,15 +63,6 @@
    "min": 40000,
    "title": "Audiobook QA Specialist - English",
    "url": "https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-english?utm_source=api"
-  },
-  {
-   "company": "micro1",
-   "currency": "USD",
-   "location": "United States",
-   "max": 70000,
-   "min": 42000,
-   "title": "AI Product Tester (Consumer Safety & Security)",
-   "url": "https://himalayas.app/companies/micro1/jobs/ai-product-tester-consumer-safety-security?utm_source=api"
   },
   {
    "company": "Mercor",
@@ -108,24 +90,6 @@
    "min": 62818,
    "title": "Junior Tester",
    "url": "https://himalayas.app/companies/9th-way-insignia/jobs/junior-tester?utm_source=api"
-  },
-  {
-   "company": "ICF",
-   "currency": "USD",
-   "location": "United States",
-   "max": 114503,
-   "min": 67355,
-   "title": "ServiceNow Test Engineer",
-   "url": "https://himalayas.app/companies/icf/jobs/servicenow-test-engineer?utm_source=api"
-  },
-  {
-   "company": "ICF",
-   "currency": "USD",
-   "location": "United States",
-   "max": 114503,
-   "min": 67355,
-   "title": "Quality Assurance Analyst",
-   "url": "https://himalayas.app/companies/icf/jobs/quality-assurance-analyst?utm_source=api"
   },
   {
    "company": "OpenDataJobs",
