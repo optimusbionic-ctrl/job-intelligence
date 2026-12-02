@@ -6,19 +6,19 @@
  "company": "Keywords Studios",
  "company_slug": "keywords-studios",
  "concerns": [
+  "Employer has not confirmed hiring from India",
   "Entry-level role — pay may be at the lower end",
-  "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
   "Game services / QA company (client projects)",
   "Full description not available from this source"
  ],
  "contacts_count": 1,
- "content_hash": "e64c9ec053c0",
+ "content_hash": "6035e6fcbfc5",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-10-19T15:45:44Z",
- "fit": 81,
+ "fit": 74,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -27,13 +27,13 @@
  "india": {
   "cities": [],
   "company": "yes",
-  "reason": "Location lists India",
-  "status": "confirmed",
+  "reason": "Location not stated",
+  "status": "unconfirmed",
   "visa": false
  },
  "kind": "game-tester",
- "last_verified": "2026-11-30T01:14:23Z",
- "location": "India",
+ "last_verified": "2026-12-02T01:13:42Z",
+ "location": "",
  "logo": null,
  "needs_review": false,
  "official": true,
@@ -48,21 +48,21 @@
   "ai": 55,
   "comp": 60,
   "company": 96,
-  "location": 80,
+  "location": 36,
   "seniority": 86,
   "skill": 86
  },
  "seniority": "junior",
  "snippet": "",
- "source_primary": "Workable",
+ "source_primary": "Workable (official board)",
  "sources": [
   {
    "id": "workable",
    "job_id": "https://apply.workable.com/keywords-intl1/jobs/view/9E7B5F0B6B.md",
    "kind": "search",
-   "name": "Workable",
+   "name": "Workable (official board)",
    "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
+   "seen_at": "2026-12-02T01:13:42Z",
    "url": "https://apply.workable.com/keywords-intl1/jobs/view/9E7B5F0B6B.md"
   },
   {
@@ -71,17 +71,8 @@
    "kind": "search",
    "name": "Workable (via search index)",
    "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
+   "seen_at": "2026-12-02T01:13:42Z",
    "url": "https://apply.workable.com/keywords-intl1/jobs/view/9E7B5F0B6B"
-  },
-  {
-   "id": "web",
-   "job_id": "https://jobs.weekday.works/keywords-studios-(player-support)-game-tester---fresher",
-   "kind": "search",
-   "name": "Web (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
-   "url": "https://jobs.weekday.works/keywords-studios-(player-support)-game-tester---fresher"
   },
   {
    "id": "web",
@@ -89,8 +80,17 @@
    "kind": "search",
    "name": "Web (via search index)",
    "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
+   "seen_at": "2026-12-02T01:13:42Z",
    "url": "https://outscal.com/us/job/game-tester-fresher-at-keywords-studios-in-gurugram-haryana-india-1"
+  },
+  {
+   "id": "web",
+   "job_id": "https://jobs.weekday.works/keywords-studios-(player-support)-game-tester---fresher",
+   "kind": "search",
+   "name": "Job listing (via search index)",
+   "posted_at": null,
+   "seen_at": "2026-12-02T01:13:42Z",
+   "url": "https://jobs.weekday.works/keywords-studios-(player-support)-game-tester---fresher"
   },
   {
    "id": "web",
@@ -98,7 +98,7 @@
    "kind": "search",
    "name": "Job listing (via search index)",
    "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
+   "seen_at": "2026-12-02T01:13:42Z",
    "url": "https://swooped.co/job-postings/game-tester-fresher-gurgaon-keywords-studios-a400b"
   }
  ],
@@ -112,9 +112,9 @@
  "url": "https://apply.workable.com/keywords-intl1/jobs/view/9E7B5F0B6B.md",
  "why": [
   "Game tester role — matches your game QA work at Webmobril and Golden Horde",
-  "Location lists India"
+  "Keywords Studios already hires people in India"
  ],
- "work_mode": "onsite",
+ "work_mode": "unspecified",
  "years_max": null,
  "years_min": null
 }

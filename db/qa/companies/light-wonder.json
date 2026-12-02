@@ -3,22 +3,14 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-30T01:14:23Z",
-  "evidence": [
-   {
-    "detail": "Advanced QA Engineer, Software — India",
-    "kind": "posting",
-    "label": "A current posting lists India as a location",
-    "url": "https://jobs.weekday.works/advanced-qa-engineer-software-at-light-wonder-4389757037",
-    "weight": 5
-   }
-  ],
+  "changed_at": "2026-12-02T01:13:42Z",
+  "evidence": [],
   "first_checked_at": "2026-11-04T03:45:48Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "5841774889",
-  "summary": "A current posting lists India as a location.",
-  "verdict": "yes"
+  "sig": "54391d7cdf",
+  "summary": "No public evidence yet about hiring from India.",
+  "verdict": "unclear"
  },
  "inferred": true,
  "name": "Light & Wonder",

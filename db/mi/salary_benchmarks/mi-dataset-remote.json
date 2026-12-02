@@ -1,14 +1,14 @@
 {
- "avg": 16259733,
+ "avg": 13888984,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 18015045,
+ "high": 18055679,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 11574944,
+ "low": 11111187,
  "market": "Remote (global)",
- "n": 12,
- "retrieved_at": "2026-12-01",
+ "n": 13,
+ "retrieved_at": "2026-12-02",
  "samples": [
   {
    "company": "Anyone AI",
@@ -18,6 +18,15 @@
    "min": 60000,
    "title": "Animation Expert",
    "url": "https://himalayas.app/companies/anyone-ai/jobs/animation-expert?utm_source=api"
+  },
+  {
+   "company": "College Board",
+   "currency": "USD",
+   "location": "United States",
+   "max": 120000,
+   "min": 72000,
+   "title": "Senior Visual Designer",
+   "url": "https://himalayas.app/companies/college-board/jobs/senior-visual-designer?utm_source=api"
   },
   {
    "company": "Silverback Strategies",
@@ -103,11 +112,11 @@
   {
    "company": "Pinterest",
    "currency": "USD",
-   "location": "San Francisco, CA, US; Remote, US",
+   "location": "United States",
    "max": 326870,
    "min": 158765,
    "title": "Staff Motion Designer, Design Innovation",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8302281"
+   "url": "https://himalayas.app/companies/pinterestcareers/jobs/staff-motion-designer-design-innovation-4550058863?utm_source=api"
   },
   {
    "company": "Render",

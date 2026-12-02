@@ -6,17 +6,17 @@
  "company": "Ajna Lens",
  "company_slug": "ajna-lens",
  "concerns": [
-  "Office outside Mumbai — relocation within India",
+  "Employer has not confirmed hiring from India",
   "Pay not disclosed — ask for the range early",
   "Full description not available from this source"
  ],
  "contacts_count": 0,
- "content_hash": "0e18d765c43f",
+ "content_hash": "43f1c3895c39",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-11-03T18:50:05Z",
- "fit": 76,
+ "fit": 69,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -24,14 +24,14 @@
  "include_reason": "Game tester title",
  "india": {
   "cities": [],
-  "company": "yes",
-  "reason": "Location lists India",
-  "status": "confirmed",
+  "company": "unclear",
+  "reason": "Location not stated",
+  "status": "unconfirmed",
   "visa": false
  },
  "kind": "game-tester",
- "last_verified": "2026-12-01T00:28:59Z",
- "location": "India",
+ "last_verified": "2026-12-02T01:13:42Z",
+ "location": "",
  "logo": null,
  "needs_review": false,
  "official": false,
@@ -46,7 +46,7 @@
   "ai": 55,
   "comp": 60,
   "company": 66,
-  "location": 80,
+  "location": 36,
   "seniority": 84,
   "skill": 86
  },
@@ -60,7 +60,7 @@
    "kind": "search",
    "name": "Hirist (via search index)",
    "posted_at": null,
-   "seen_at": "2026-12-01T00:28:59Z",
+   "seen_at": "2026-12-02T01:13:42Z",
    "url": "https://www.hirist.tech/j/ajna-lens-game-tester-unity-unreal-engine-1623134"
   }
  ],
@@ -75,10 +75,9 @@
  "updated_at": null,
  "url": "https://www.hirist.tech/j/ajna-lens-game-tester-unity-unreal-engine-1623134",
  "why": [
-  "Game tester role — matches your game QA work at Webmobril and Golden Horde",
-  "Location lists India"
+  "Game tester role — matches your game QA work at Webmobril and Golden Horde"
  ],
- "work_mode": "onsite",
+ "work_mode": "unspecified",
  "years_max": null,
  "years_min": null
 }

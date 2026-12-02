@@ -3,22 +3,14 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-30T01:14:23Z",
-  "evidence": [
-   {
-    "detail": "Game Tester — India",
-    "kind": "posting",
-    "label": "A current posting lists India as a location",
-    "url": "https://jobs.weekday.works/game-tester-at-kombat-india-4417546564",
-    "weight": 5
-   }
-  ],
+  "changed_at": "2026-12-02T01:13:42Z",
+  "evidence": [],
   "first_checked_at": "2026-10-19T15:45:44Z",
   "india_based": false,
   "method": "Careers board, posting text, web search",
-  "sig": "527a796616",
-  "summary": "A current posting lists India as a location.",
-  "verdict": "yes",
+  "sig": "54391d7cdf",
+  "summary": "No public evidence yet about hiring from India.",
+  "verdict": "unclear",
   "web": {
    "checked_at": "2026-10-20T01:43:41Z",
    "query": "\"Kombat India\" careers (India OR \"work from anywhere\" OR countries OR \"employer of record\" OR \"remote\")",
