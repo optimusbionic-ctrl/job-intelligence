@@ -13,7 +13,7 @@
     "Kenya",
     "Nigeria"
    ],
-   "india": 26,
+   "india": 29,
    "india_samples": [
     {
      "location": "Bangalore",
@@ -26,14 +26,14 @@
      "url": "https://job-boards.greenhouse.io/karya/jobs/5464495008"
     },
     {
-     "location": "Bengaluru, India",
-     "title": "Associate Project Manager ",
-     "url": "https://job-boards.greenhouse.io/karya/jobs/5498217008"
+     "location": "Bangalore Office",
+     "title": "Associate Product Manager",
+     "url": "https://job-boards.greenhouse.io/karya/jobs/5205891008"
     },
     {
-     "location": "Bengaluru, Karnataka, India, Delhi, India",
-     "title": "Community Coordinator - Work Management",
-     "url": "https://job-boards.greenhouse.io/karya/jobs/5314843008"
+     "location": "Bengaluru ",
+     "title": "Associate Product Manager, Learn",
+     "url": "https://job-boards.greenhouse.io/karya/jobs/5498605008"
     }
    ],
    "open_samples": [],
@@ -41,17 +41,17 @@
    "restricted_remote": 0,
    "restricted_samples": [],
    "slug": "karya",
-   "total": 28,
+   "total": 31,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/karya",
    "worldwide": 0
   },
-  "changed_at": "2026-12-01T23:20:19Z",
+  "changed_at": "2026-12-02T06:09:37Z",
   "evidence": [
    {
-    "detail": "AI Engineer (Bangalore); Associate - Founder's Office (Bengaluru ); Associate Project Manager  (Bengaluru, India)",
+    "detail": "AI Engineer (Bangalore); Associate - Founder's Office (Bengaluru ); Associate Product Manager (Bangalore Office)",
     "kind": "board",
-    "label": "26 of 28 open roles are located in India",
+    "label": "29 of 31 open roles are located in India",
     "url": "https://boards.greenhouse.io/karya",
     "weight": 5
    }
@@ -59,8 +59,8 @@
   "first_checked_at": "2026-11-10T21:34:53Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "9323ed0955",
-  "summary": "26 of 28 open roles are located in India.",
+  "sig": "d55721286c",
+  "summary": "29 of 31 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,

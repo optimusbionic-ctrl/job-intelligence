@@ -1,0 +1,113 @@
+{
+ "apply_url": null,
+ "board_apply": "https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-english?utm_source=api",
+ "category": "Product / SaaS",
+ "comp_potential": "listed_global",
+ "company": "Mercor",
+ "company_slug": "mercor",
+ "concerns": [
+  "Also asks for: Localization",
+  "Listed range is for another country",
+  "Contract role"
+ ],
+ "contacts_count": 0,
+ "content_hash": "b0043c4f2a55",
+ "date_quality": "exact",
+ "deadline": "2027-01-31T03:32:40Z",
+ "employment": "contract",
+ "first_seen": "2026-12-02T06:08:12Z",
+ "fit": 74,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "14e730d41b5ab4",
+ "include_reason": "QA / test engineer title",
+ "india": {
+  "cities": [],
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
+  "visa": false
+ },
+ "kind": "qa-engineer",
+ "last_verified": "2026-12-02T06:08:12Z",
+ "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+ "logo": "https://cdn-images.himalayas.app/6jo5q9nua35jgtdfm41nq6b7ocqf",
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2026-12-02T03:32:41Z",
+ "repost": false,
+ "requirements": [
+  "Native or near-native fluency in English (US / North American English).",
+  "Experience as an active audiobook listener with opinions on quality.",
+  "Working English proficiency for clear reporting and team communication.",
+  "Experience in annotation, labeling, transcription, proofreading, or linguistics.",
+  "Availability for 20 hours/week on a part-time basis."
+ ],
+ "responsibilities": [
+  "Evaluate AI-narrated audiobooks in English for naturalness, accuracy, and enjoyment.",
+  "Identify and log errors in synthesized speech, including skipped, added, or mispronounced words.",
+  "Categorize issues and mark the exact span using our review tooling.",
+  "Report on listener satisfaction and highlight where narration feels natural or breaks the experience.",
+  "Work consistently across many hours of audio, maintaining attention to detail."
+ ],
+ "salary": {
+  "applies_india": false,
+  "basis": "listed",
+  "currency": "USD",
+  "fx_at": "Wed, 02 Dec 2026 00:02:32 +0000",
+  "fx_rate": 92.5932,
+  "inr_max": 4629661,
+  "inr_min": 3703729,
+  "max": 50000,
+  "min": 40000,
+  "note": "Range listed for a non-India location",
+  "original_period": "hourly",
+  "period": "annual",
+  "source_name": "Himalayas",
+  "source_url": "https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-english?utm_source=api",
+  "state": "verified",
+  "verified_at": "2026-12-02T06:08:12Z"
+ },
+ "scores": {
+  "ai": 58,
+  "comp": 96,
+  "company": 95,
+  "location": 100,
+  "seniority": 84,
+  "skill": 43
+ },
+ "seniority": "unspecified",
+ "snippet": "About the job\n Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey .\n Position: Audiobook QA Expert — English (US)\n Type: Contract \n Compensation: $20–$25/hour \n Location: Remote \n Commitment: 20 hours/week \n Role Responsibilities\n\n• Evaluate",
+ "source_primary": "Himalayas",
+ "sources": [
+  {
+   "id": "himalayas",
+   "job_id": "https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-english",
+   "kind": "board",
+   "name": "Himalayas",
+   "posted_at": "2026-12-02T03:32:41Z",
+   "seen_at": "2026-12-02T06:08:12Z",
+   "url": "https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-english?utm_source=api"
+  }
+ ],
+ "specializations": [],
+ "status": "active",
+ "tier": 1,
+ "title": "Audiobook QA Specialist - English",
+ "tools": [
+  "Localization"
+ ],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-english?utm_source=api",
+ "why": [
+  "QA / test engineer role",
+  "Product / SaaS company",
+  "Pay is listed in the posting",
+  "Location lists India"
+ ],
+ "work_mode": "remote",
+ "years_max": null,
+ "years_min": null
+}
