@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-03T10:16:35Z",
+  "evidence": [
+   {
+    "detail": "TEST ENGINEER (India) — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/test-engineer-india/cerebrumx/20185051",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-03T10:16:35Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "33635fbc53",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "CEREBRUMX",
+ "slug": "cerebrumx",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

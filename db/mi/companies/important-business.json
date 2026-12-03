@@ -1,0 +1,27 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-03T10:18:42Z",
+  "evidence": [
+   {
+    "detail": "Senior Graphic Designer (AI + Motion Exp) (India) — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-graphic-designer-ai-motion-exp-india/important-business/20174159",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-03T10:18:42Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "771d65a23b",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Important Business",
+ "slug": "important-business",
+ "tier": 1
+}

@@ -1,0 +1,30 @@
+{
+ "category": "Recruiter (client not named)",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-03T10:16:35Z",
+  "evidence": [
+   {
+    "detail": "Software Qa Engineer Automation Pune (India) — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-qa-engineer-automation-pune-india/symbiosis-management-consultants/20177478",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-03T10:16:35Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "48e1a8c00a",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Symbiosis Management Consultants",
+ "slug": "symbiosis-management-consultants",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

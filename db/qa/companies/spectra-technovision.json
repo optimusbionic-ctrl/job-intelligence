@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-03T10:16:35Z",
+  "evidence": [
+   {
+    "detail": "Jr. QA Engineer (India) — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/jr-qa-engineer-india/spectra-technovision/20180400",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-03T10:16:35Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "a9d7dfccca",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Spectra Technovision",
+ "slug": "spectra-technovision",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
