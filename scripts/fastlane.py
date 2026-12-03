@@ -60,12 +60,14 @@ def main():
     if new:
         log = json.load(open(log_p)) if os.path.exists(log_p) else []
         for r in new:
-            posted = r.get("posted_at")
-            lag = None
+            posted, lag = r.get("posted_at"), None
             try:
-                lag = round((NOW - dt.datetime.fromisoformat(posted.replace("Z", "+00:00"))).total_seconds() / 60) if posted else None
+                if isinstance(posted, str): posted = dt.datetime.fromisoformat(posted.replace("Z", "+00:00"))
+                if posted and posted.tzinfo is None: posted = posted.replace(tzinfo=dt.timezone.utc)
+                lag = round((NOW - posted).total_seconds() / 60) if posted else None
+                posted = posted.isoformat(timespec="seconds") if posted else None
             except Exception:
-                pass
+                posted = str(posted) if posted else None
             if not first:
                 log.append(dict(id=r["source_job_id"], title=r.get("title"), company=r.get("company"), url=r.get("url"), posted_at=posted,
                                 detected_at=NOW.isoformat(timespec="seconds"), minutes_after_posting=lag))
