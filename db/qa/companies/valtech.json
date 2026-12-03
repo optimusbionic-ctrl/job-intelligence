@@ -1,105 +1,29 @@
 {
- "ats": {
-  "slug": "valtech",
-  "type": "greenhouse"
- },
- "category": "Other",
+ "category": "Product / SaaS",
  "classification": "Inferred from job description",
  "india_hiring": {
-  "board": {
-   "apac": 0,
-   "countries": [
-    "India",
-    "Canada",
-    "France",
-    "United Kingdom",
-    "United States",
-    "Germany",
-    "Portugal",
-    "Bulgaria"
-   ],
-   "india": 28,
-   "india_samples": [
-    {
-     "location": "Bengaluru",
-     "title": " Akeneo PIM & SFCC L2 Support",
-     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/4958966101"
-    },
-    {
-     "location": "Bengaluru",
-     "title": "AEM - Developer / Senior Developer",
-     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5001679101"
-    },
-    {
-     "location": "Bengaluru",
-     "title": "AI Tech Lead",
-     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/4947666101"
-    },
-    {
-     "location": "Bengaluru",
-     "title": "AI-Technical Lead",
-     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/4948275101"
-    }
-   ],
-   "open_samples": [],
-   "remote": 46,
-   "restricted_remote": 35,
-   "restricted_samples": [
-    {
-     "location": "Brazil - Remote",
-     "title": " CRM & Marketing Automation Consultant (Temporária)",
-     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5015276101"
-    },
-    {
-     "location": "United States - Remote",
-     "title": "Client Partner (IMDA) - Grand Rapids",
-     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5021067101"
-    },
-    {
-     "location": "Canada - Remote",
-     "title": "Cloud Engineer",
-     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5048802101"
-    },
-    {
-     "location": "Canada - Remote",
-     "title": "Commerce digital Consultant Bloomreach CRM",
-     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5042574101"
-    }
-   ],
-   "slug": "valtech",
-   "total": 126,
-   "type": "greenhouse",
-   "url": "https://boards.greenhouse.io/valtech",
-   "worldwide": 0
-  },
-  "changed_at": "2026-12-02T13:32:26Z",
+  "board": null,
+  "changed_at": "2026-12-03T15:29:39Z",
   "evidence": [
    {
-    "detail": " Akeneo PIM & SFCC L2 Support (Bengaluru); AEM - Developer / Senior Developer (Bengaluru); AI Tech Lead (Bengaluru)",
-    "kind": "board",
-    "label": "28 of 126 open roles are located in India",
-    "url": "https://boards.greenhouse.io/valtech",
-    "weight": 5
-   },
-   {
-    "detail": "QA Automation Engineer — India",
+    "detail": "Software Test Engineer — India - Remote",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5017425101",
+    "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5025604101",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-13T15:44:28Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "813258ebca",
-  "summary": "28 of 126 open roles are located in India.",
+  "sig": "b642e62d1f",
+  "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "Valtech",
  "slug": "valtech",
- "tier": 3,
+ "tier": 1,
  "tracks": [
   "software"
  ]

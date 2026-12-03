@@ -10,8 +10,8 @@
    "apac": 0,
    "countries": [
     "India",
-    "Netherlands",
-    "United States"
+    "United States",
+    "Netherlands"
    ],
    "india": 7,
    "india_samples": [
@@ -31,9 +31,9 @@
      "url": "https://www.contentstack.com/company/careers/8012786003?gh_jid=8012786003"
     },
     {
-     "location": "Chennai",
+     "location": "Pune",
      "title": "Senior Engineer I - QA",
-     "url": "https://www.contentstack.com/company/careers/8032566003?gh_jid=8032566003"
+     "url": "https://www.contentstack.com/company/careers/8045927003?gh_jid=8045927003"
     }
    ],
    "open_samples": [],
@@ -57,17 +57,17 @@
     }
    ],
    "slug": "contentstack",
-   "total": 12,
+   "total": 11,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/contentstack",
    "worldwide": 0
   },
-  "changed_at": "2026-12-02T01:15:07Z",
+  "changed_at": "2026-12-03T15:32:35Z",
   "evidence": [
    {
     "detail": "AI-Native Software Engineer (Chennai); Data Architect - Business Intelligence  (Bangalore (Hybrid)); Principal Engineer - DevOps (India - Pune)",
     "kind": "board",
-    "label": "7 of 12 open roles are located in India",
+    "label": "7 of 11 open roles are located in India",
     "url": "https://boards.greenhouse.io/contentstack",
     "weight": 5
    }
@@ -75,8 +75,8 @@
   "first_checked_at": "2026-11-03T18:34:57Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "ff059d2de1",
-  "summary": "7 of 12 open roles are located in India.",
+  "sig": "dc473b29c3",
+  "summary": "7 of 11 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,

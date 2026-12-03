@@ -1,5 +1,5 @@
 {
- "avg": 12705514,
+ "avg": 11169683,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 16382201,
@@ -7,18 +7,9 @@
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
  "low": 8935746,
  "market": "Remote (global)",
- "n": 12,
+ "n": 10,
  "retrieved_at": "2026-12-03",
  "samples": [
-  {
-   "company": "Affirm",
-   "currency": "CAD",
-   "location": "Canada",
-   "max": 151000,
-   "min": 101000,
-   "title": "Visual Designer II",
-   "url": "https://himalayas.app/companies/affirm/jobs/visual-designer-ii?utm_source=api"
-  },
   {
    "company": "Anyone AI",
    "currency": "USD",
@@ -90,15 +81,6 @@
    "min": 158000,
    "title": "Brand Designer",
    "url": "https://jobs.ashbyhq.com/render/e95722d4-2c08-42d7-840c-3f718cb515fd"
-  },
-  {
-   "company": "ServiceNow",
-   "currency": "USD",
-   "location": "Denver, COLORADO, United States (Remote)",
-   "max": 300800,
-   "min": 171900,
-   "title": "Sr. Staff Product & Visual Designer, Technology Workflows",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000151901141-sr-staff-product-visual-designer-technology-workflows"
   },
   {
    "company": "Pinterest",
