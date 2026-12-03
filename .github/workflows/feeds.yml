@@ -3,7 +3,12 @@ name: Job feeds (every 30 minutes)
 on:
   schedule:
     - cron: "7,37 * * * *"    # every 30 minutes (GitHub may start scheduled runs a few minutes late)
-  workflow_dispatch:           # "Run workflow" button for a manual refresh
+  workflow_dispatch:           # "Run workflow" button, and the fast lane when it finds a new posting
+    inputs:
+      fast:
+        description: "Set to mi to refresh only Motion Intelligence (used by the fast lane)"
+        required: false
+        default: ""
   push:
     branches: [main]
     paths: ["web/**", "scripts/**", "feeds/**", "inbox/**"]
@@ -32,18 +37,24 @@ jobs:
           python-version: "3.12"
 
       - name: Hiring trends (Naukri JobSpeak, Indeed Hiring Lab, Hacker News; heavy sources refresh daily)
+        if: github.event.inputs.fast != 'mi'
         run: |
           command -v pdftotext >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils >/dev/null)
           python3 scripts/trends.py qa || echo "trends qa failed; keeping the last saved figures"
           python3 scripts/trends.py mi || echo "trends mi failed; keeping the last saved figures"
 
       - name: QA Intelligence feed
+        if: github.event.inputs.fast != 'mi'
         run: python3 scripts/run_feed.py qa
         env:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+
+      - name: QA Intelligence site from saved data (fast-lane runs skip the QA fetch)
+        if: github.event.inputs.fast == 'mi'
+        run: python3 scripts/run_feed.py qa --site-only
 
       - name: Motion Intelligence feed
         run: python3 scripts/run_feed.py mi
@@ -52,6 +63,20 @@ jobs:
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+
+      - name: Score every role (100 points) and send phone alerts
+        run: |
+          python3 scripts/opportunity.py mi
+          python3 scripts/run_feed.py mi --site-only
+          python3 scripts/notify.py mi || echo "alerts failed; the feed itself is fine"
+        env:
+          WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
+          WHATSAPP_PHONE_ID: ${{ secrets.WHATSAPP_PHONE_ID }}
+          WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
+          WHATSAPP_TEMPLATE: ${{ secrets.WHATSAPP_TEMPLATE }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
 
       - name: Build pages
         run: python3 scripts/build_pages.py

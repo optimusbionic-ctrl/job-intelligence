@@ -1,0 +1,16 @@
+{
+  "_about": "Settings for the career agent. Change a value here and the next run uses it.",
+  "target_pay_inr": 4500000,
+  "weights": {"skills": 25, "pay": 25, "loc": 15, "co": 10, "growth": 10, "fresh": 10, "access": 5},
+  "bands": {"exceptional": 90, "recommended": 80, "review": 65},
+  "alerts": {
+    "min_score": 80,
+    "interrupt_score": 90,
+    "max_per_day": 10,
+    "fresh_hours": 72,
+    "timezone": "Asia/Kolkata",
+    "quiet_hours": ["23:00", "07:30"],
+    "digest_at": "09:00"
+  },
+  "fast_lane": {"max_boards_per_run": 400}
+}

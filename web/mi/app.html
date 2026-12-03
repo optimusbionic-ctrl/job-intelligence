@@ -365,7 +365,7 @@ table.jobs.dense td{padding-block:8px}
 .hbar .n{text-align:right;font-family:var(--f-mono);font-size:11.5px;color:var(--mute)}
 .scores{display:flex;flex-direction:column;gap:9px}
 .srow{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) 34px 48px;gap:12px;align-items:center;font-size:12.5px}
-.srow .lbl{color:var(--fg-2)}
+.srow .lbl{color:var(--fg-2)}.srow .lbl .why-s{display:block;font-size:11.5px;color:var(--mute);line-height:1.35;margin-top:2px}.srow{align-items:start}.srow .track{margin-top:7px}.paycard.payview{margin-bottom:14px}
 .srow .track{height:6px;border-radius:999px;background:var(--ring-track);overflow:hidden}
 .srow .track i{display:block;height:100%;background:var(--accent-grad);border-radius:999px}
 .srow .v{font-family:var(--f-mono);text-align:right}
@@ -888,13 +888,19 @@ const STAGES = [
 ];
 const STAGE_LABEL = Object.fromEntries(STAGES.map(s => [s.id, s.label]));
 const WEIGHT_DEFS = [
-  { k: 'skill', label: 'Product motion & core skills', def: 30 },
-  { k: 'company', label: 'Company type & quality', def: 20 },
-  { k: 'seniority', label: 'Seniority & experience', def: 15 },
-  { k: 'ai', label: 'AI / interaction / creative tech', def: 10 },
-  { k: 'comp', label: 'Compensation potential', def: 15 },
-  { k: 'location', label: 'Location & work arrangement', def: 10 },
+  { k: 'skills', label: 'Skills and experience match', def: 25 },
+  { k: 'pay', label: 'Pay potential', def: 25 },
+  { k: 'loc', label: 'Remote and location fit', def: 15 },
+  { k: 'co', label: 'Company quality', def: 10 },
+  { k: 'growth', label: 'Career growth', def: 10 },
+  { k: 'fresh', label: 'Freshness', def: 10 },
+  { k: 'access', label: 'Access to a decision-maker', def: 5 },
 ];
+const SCORE_BANDS = [[90, 'Exceptional opportunity'], [80, 'Highly recommended'], [65, 'Worth reviewing'], [0, 'Low priority']];
+const scoreBand = n => SCORE_BANDS.find(b => n >= b[0])[1];
+const oppOf = j => S.meta?.opportunity?.map?.[j.id] || null;
+const PAY_LIKE = { likely: ['Likely to meet your target', 'good'], possible: ['Could meet your target', 'info'], unlikely: ['Unlikely to meet your target', 'warn'], unknown: ['Not enough data to judge', 'plain'] };
+const PAY_LABEL = { stated: 'Stated in the posting', estimated: 'Estimated from employee-reported pay', speculative: 'Speculative: company type only' };
 const DEFAULT_WEIGHTS = Object.fromEntries(WEIGHT_DEFS.map(w => [w.k, w.def]));
 const BANDS = { '35-45': [3.5e6, 4.5e6], '45-60': [4.5e6, 6e6], '60-80': [6e6, 8e6], '80+': [8e6, 1e12] };
 const BAND_LABEL = { '35-45': '₹35–45 LPA', '45-60': '₹45–60 LPA', '60-80': '₹60–80 LPA', '80+': '₹80 LPA+' };
@@ -1078,7 +1084,16 @@ function skillScore(j) {
   if (!tools.length && !specs.length && !j.snippet) return Math.round(.8 * k);
   return Math.round(.55 * k + .25 * Math.min(1, to) * 100 + .2 * Math.min(1, so) * 100);
 }
-function subScores(j) { const sc = { ...(j.scores || {}), skill: skillScore(j) }; sc.comp = compFromPay(j, sc.comp ?? 60); return sc; }
+function subScores(j) {
+  const sc = { ...(j.scores || {}), skill: skillScore(j) }; sc.comp = compFromPay(j, sc.comp ?? 60);
+  const o = oppOf(j);
+  if (o) return { ...sc, ...o.parts };
+  // no engine score for this role yet: derive the seven parts from what the role carries
+  const age = (NOW() - (ts(j.posted_at) || ts(j.first_seen) || 0)) / DAY;
+  return { ...sc, skills: Math.round(.7 * sc.skill + .3 * (sc.seniority ?? 60)), pay: sc.comp, loc: sc.location ?? 40, co: sc.company ?? 40, growth: sc.ai ?? 45,
+    fresh: age <= 1 ? 100 : age <= 3 ? 90 : age <= 7 ? 75 : age <= 14 ? 55 : age <= 30 ? 35 : 15,
+    access: j.has_hiring_manager ? 100 : j.has_named_contact ? 85 : j.has_public_email ? 70 : j.contacts_count ? 60 : 25 };
+}
 function fitOf(j, w = weights()) {
   const sc = subScores(j); let tot = 0, sum = 0;
   for (const k of Object.keys(DEFAULT_WEIGHTS)) { const wk = +w[k] || 0; tot += wk; sum += (sc[k] ?? 50) * wk; }
@@ -1226,6 +1241,7 @@ function subscribeShared(db) {
   db.collection('jobs').onSnapshot(snap => {
     const first = !S.loaded.jobs; S.jobsRaw = new Map(snap.docs.map(d => [d.id, d.data()]));
     overlay(); S.loaded.jobs = true; buildIndex(); scheduleRender();
+    if (S.pendingJob) { const pj = S.pendingJob; S.pendingJob = null; if (S.jobs.has(pj)) setTimeout(() => openDrawer(pj), 60); else toast('That role is no longer listed.'); }
   }, err('jobs'));
   db.collection('companies').onSnapshot(snap => { S.companies = new Map(snap.docs.map(d => [d.id, d.data()])); overlay(); buildIndex(); scheduleRender(); }, err('companies'));
   db.collection('india_checks').onSnapshot(snap => { S.checks = new Map(snap.docs.map(d => [d.id, d.data()])); overlay(); scheduleRender(); }, err('india_checks'));
@@ -1333,7 +1349,7 @@ const VIEWS = [
   ['overview', 'Overview', 'i-home', 'Discover'], ['trends', 'Hiring trends', 'i-trend', 'Discover'], ['explorer', 'Roles', 'i-jobs', 'Discover'], ['companies', 'Companies', 'i-co', 'Discover'],
   ['people', 'People', 'i-people', 'Discover'], ['tracker', 'Tracker', 'i-track', 'Pipeline'], ['monitor', 'Monitor & alerts', 'i-radar', 'Pipeline'], ['profile', 'Profile & matching', 'i-user', 'You'],
 ];
-function route() { const h = (location.hash || '').slice(1); S.view = VIEWS.some(v => v[0] === h) ? h : 'overview'; }
+function route() { const h = (location.hash || '').slice(1); const jm = h.match(/^job=([\w-]+)/); if (jm) { S.pendingJob = jm[1]; S.view = 'explorer'; return; } S.view = VIEWS.some(v => v[0] === h) ? h : 'overview'; }
 addEventListener('hashchange', () => { route(); S.pop = null; S.filtersOpen = false; closeDrawer(true); render(); window.scrollTo({ top: 0 }); });
 let rq = 0;
 function scheduleRender() { if (rq) return; rq = requestAnimationFrame(() => { rq = 0; render(); }); }
@@ -1519,7 +1535,7 @@ function viewOverview() {
   const open = all.filter(j => matchFilters(j, lens));
   const fit = new Map(open.map(j => [j.id, fitOf(j)]));
   const wk = open.filter(isNewThisWeek);
-  const high = open.filter(j => fit.get(j.id) >= 75);
+  const high = open.filter(j => fit.get(j.id) >= 65);
   const v35 = open.filter(j => j.comp_potential === 'verified35');
   const undisclosedStrong = open.filter(j => j.salary?.state !== 'verified' && j.tier === 1 && fit.get(j.id) >= 68);
   const named = [...S.contacts.values()].filter(c => c.named);
@@ -1529,7 +1545,7 @@ function viewOverview() {
   const last = S.logs[0]; const sys = S.meta.system || {};
   const kpi = (label, val, sub, act) => `<button class="kpi" data-act="${act[0]}" data-v="${act[1] || ''}"><span class="k">${label}</span><span class="v">${val}</span><span class="s">${sub}</span></button>`;
   const weeks = []; for (let i = 11; i >= 0; i--) weeks.push({ start: NOW() - (i + 1) * 7 * DAY, end: NOW() - i * 7 * DAY, n: 0, hi: 0 });
-  for (const j of all) { const t = ts(j.posted_at || j.first_seen); if (t == null) continue; const w = weeks.find(w => t > w.start && t <= w.end); if (w) { w.n++; if (fitOf(j) >= 75) w.hi++; } }
+  for (const j of all) { const t = ts(j.posted_at || j.first_seen); if (t == null) continue; const w = weeks.find(w => t > w.start && t <= w.end); if (w) { w.n++; if (fitOf(j) >= 65) w.hi++; } }
   const maxW = Math.max(1, ...weeks.map(w => w.n));
   const bars = weeks.map((w, i) => `<div class="b" title="${w.n} roles · ${w.hi} high-fit"><em>${w.n || ''}</em><i style="height:${(w.n / maxW * 100).toFixed(0)}%" class="${i === 11 ? '' : 'dim'}"></i><span>${new Date(w.end).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}</span></div>`).join('');
   const cat = groupCount(open, j => j.category); const arr = groupCount(open, j => `${INDIA_META[j.india?.status]?.label || '—'} · ${({ remote: 'Remote', hybrid: 'Hybrid', onsite: 'On-site', unspecified: 'Not stated' })[j.work_mode] || j.work_mode}`);
@@ -1544,7 +1560,7 @@ function viewOverview() {
   ${trendsBanner()}
   <div class="kpis">
     ${kpi('New this week', wk.length, 'Posted in the last 7 days', ['go-filter', 'days7'])}
-    ${kpi('High fit', high.length, 'Fit score 75 or higher', ['go-filter', 'fit75'])}
+    ${kpi('Worth a look', high.length, 'Score 65 or higher of 100', ['go-filter', 'fit75'])}
     ${kpi('₹35 LPA+ listed', v35.length, 'Pay stated in the posting', ['go-filter', 'v35'])}
     ${kpi('Pay not shown', undisclosedStrong.length, 'Tier 1, fit 68+ · ask early', ['go-filter', 'undisc'])}
     ${kpi('Hiring contacts', named.length, `${S.contacts.size - named.length} official channels`, ['go', 'people'])}
@@ -2041,8 +2057,9 @@ function tabMatch(j) {
   const p = profile(); const pt = new Set(p.tools || []);
   const yours = (j.tools || []).filter(t => pt.has(t)), gaps = (j.tools || []).filter(t => !pt.has(t));
   const an = S.ws.analyses.get(j.id);
-  return `<div class="sec" style="flex-direction:row;gap:16px;align-items:center">${fitRing(fitOf(j), true)}<div><b style="font-size:15px">Fit ${fitOf(j)} of 100</b><p class="muted">Weighted from six criteria. Change the weights in Profile & matching.</p></div></div>
-  <div class="sec"><h3>Score breakdown</h3><div class="scores">${WEIGHT_DEFS.map(d => `<div class="srow"><span class="lbl">${d.label}</span><span class="track"><i style="width:${sc[d.k] ?? 0}%"></i></span><span class="v">${sc[d.k] ?? '—'}</span><span class="w">×${Math.round((+w[d.k] || 0) / tot * 100)}%</span></div>`).join('')}</div></div>
+  return `<div class="sec" style="flex-direction:row;gap:16px;align-items:center">${fitRing(fitOf(j), true)}<div><b style="font-size:15px">${fitOf(j)} of 100 · ${scoreBand(fitOf(j))}</b><p class="muted">Seven parts, weighted. The points each part can add are shown on the right. Change the weights in Profile & matching.</p></div></div>
+  ${oppOf(j)?.blockers?.length ? `<div class="callout warn"><b>Not sent as an alert</b><span>${oppOf(j).blockers.map(esc).join(' · ')}</span></div>` : ''}
+  <div class="sec"><h3>Score breakdown</h3><div class="scores">${WEIGHT_DEFS.map(d => `<div class="srow"><span class="lbl">${d.label}${oppOf(j)?.reasons?.[d.k] ? `<small class="why-s">${esc(oppOf(j).reasons[d.k])}</small>` : ''}</span><span class="track"><i style="width:${sc[d.k] ?? 0}%"></i></span><span class="v">${sc[d.k] ?? '—'}</span><span class="w">${Math.round((sc[d.k] ?? 0) * (+w[d.k] || 0) / tot)}/${Math.round((+w[d.k] || 0) / tot * 100)}</span></div>`).join('')}</div></div>
   <div class="two" style="gap:18px"><div class="sec"><h3>Why this role matches</h3><ul class="list why">${(j.why || []).map(x => `<li>${esc(x)}</li>`).join('') || '<li>No strong signals found.</li>'}</ul></div>
   <div class="sec"><h3>Potential concerns</h3><ul class="list con">${(j.concerns || []).map(x => `<li>${esc(x)}</li>`).join('') || '<li>None flagged.</li>'}</ul></div></div>
   <div class="sec"><h3>Tools</h3><p style="font-size:13px">${yours.length ? `You use: ${yours.map(t => `<span class="pill good">${esc(t)}</span>`).join(' ')}` : 'No tool overlap detected in the posting text.'}${gaps.length ? `<br><span class="muted">Also mentioned:</span> ${gaps.map(t => `<span class="tag">${esc(t)}</span>`).join(' ')}` : ''}</p></div>
@@ -2078,7 +2095,14 @@ function tabPay(j) {
   }
   const cb = companyBench(j.company_slug); const mb = marketBench();
   const fnd = S.ws.finds.get(`salary-${j.company_slug}`); const busy = S.findBusy === `salary-${j.company_slug}`;
-  return `${top}
+  const pv = oppOf(j)?.pay; const tgt = S.meta?.opportunity?.target_pay_inr;
+  const view = pv ? `<div class="paycard payview"><div class="pc-h"><span class="pill ${PAY_LIKE[pv.likelihood][1]}">${PAY_LIKE[pv.likelihood][0]}</span><span class="pill plain">${PAY_LABEL[pv.label]}</span><span class="pill outline">${esc(pv.confidence)} confidence</span></div>
+    <div class="pc-s"><b>Can ${esc(j.company)} meet ${tgt ? lpa(tgt) : 'your target'}?</b></div>
+    ${pv.low && pv.high ? `<div class="pc-v num">${lpa(pv.low)} – ${lpa(pv.high)}</div>` : ''}
+    <div class="pc-s">${esc(pv.reason)}</div>
+    ${(pv.sources || []).filter(x => safeUrl(x.url)).length ? `<div class="pc-s muted">Sources: ${pv.sources.filter(x => safeUrl(x.url)).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name || 'source')}</a>${x.date ? ` (${esc(x.date)})` : ''}`).join(' · ')}</div>` : ''}
+    ${pv.label === 'speculative' ? '<div class="pc-s muted">No figure is shown because none was found. Ask for the range early.</div>' : ''}</div>` : '';
+  return `${view}${top}
   <div class="sec"><h3>What ${esc(j.company)} pays designers</h3>
     ${cb.length ? `<div class="blist">${cb.map(benchLine).join('')}</div>` : `<p class="muted">No published salary figures for designers at ${esc(j.company)} yet.</p>`}
     ${fnd?.items?.length ? `<div class="blist">${fnd.items.map(benchLine).join('')}</div>` : fnd ? `<p class="muted small">Your last search (${ago(fnd.checked_at)}) found no designer salary figures for ${esc(j.company)}.</p>` : ''}
@@ -3140,7 +3164,7 @@ document.addEventListener('click', async e => {
     case 'guide': openGuide(0); break;
     case 'guide-step': openGuide(+v); break;
     case 'guide-go': $('#modalRoot').innerHTML = ''; if (location.hash === '#' + v) render(); else location.hash = v; break;
-    case 'go-filter': { const f = DEFAULT_FILTERS(); if (v === 'days7') f.days = 7; if (v === 'fit75') f.minFit = 75; if (v === 'v35') { f.compState = ['verified']; f.potential35 = true; } if (v === 'undisc') { f.compState = ['unavailable']; f.tiers = ['1']; f.minFit = 65; } S.filters = f; S.nl = null; S.sort = v === 'days7' ? 'newest' : 'best'; location.hash = 'explorer'; render(); break; }
+    case 'go-filter': { const f = DEFAULT_FILTERS(); if (v === 'days7') f.days = 7; if (v === 'fit75') f.minFit = 65; if (v === 'v35') { f.compState = ['verified']; f.potential35 = true; } if (v === 'undisc') { f.compState = ['unavailable']; f.tiers = ['1']; f.minFit = 65; } S.filters = f; S.nl = null; S.sort = v === 'days7' ? 'newest' : 'best'; location.hash = 'explorer'; render(); break; }
     case 'hbar': { const f = DEFAULT_FILTERS(); if (el.dataset.kind === 'cat') f.cats = [v]; if (el.dataset.kind === 'company') f.kw = [v]; S.filters = f; S.nl = null; location.hash = 'explorer'; render(); break; }
     case 'people-tab': S.peopleTab = v; render(); break;
     case 'notif-toggle': e.preventDefault(); S.notif = !S.notif; renderNav(); if (S.notif) setTimeout(() => $('.npanel .nitem, .npanel button')?.focus({ preventScroll: true }), 30); break;

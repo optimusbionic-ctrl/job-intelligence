@@ -11,6 +11,20 @@ A GitHub Action runs every 30 minutes, with no Claude subscription or credits. C
 
 Everything runs on GitHub's free plan. Public repositories get unlimited Actions minutes and free Pages hosting.
 
+## Career agent (Motion Intelligence)
+
+- **Fast lane:** `.github/workflows/fastlane.yml` checks every watched employer board in about 10 seconds and starts a full refresh when a new motion posting appears. `cloud/worker.js` starts it on time; see `cloud/README.md`.
+- **100-point score and pay view:** `scripts/opportunity.py`, settings in `feeds/mi/agent.json`.
+- **Phone alerts:** `scripts/notify.py`. Add any one set of secrets under **Settings → Secrets and variables → Actions**:
+
+| Channel | Secrets |
+|---|---|
+| Telegram | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` |
+| WhatsApp (official Cloud API) | `WHATSAPP_TOKEN`, `WHATSAPP_PHONE_ID`, `WHATSAPP_TO`, optional `WHATSAPP_TEMPLATE` |
+| ntfy push | `NTFY_TOPIC` |
+
+Plan, limits and what is not possible: `docs/AGENT.md`.
+
 ## Extra free sources (optional keys)
 
 Every run also reads `scripts/extra_sources.py`:
