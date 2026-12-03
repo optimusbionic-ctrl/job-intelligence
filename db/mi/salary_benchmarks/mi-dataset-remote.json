@@ -1,24 +1,15 @@
 {
- "avg": 12705514,
+ "avg": 13962104,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 21999621,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 9308069,
+ "low": 11169683,
  "market": "Remote (global)",
- "n": 10,
+ "n": 9,
  "retrieved_at": "2026-12-03",
  "samples": [
-  {
-   "company": "Affirm",
-   "currency": "CAD",
-   "location": "Canada",
-   "max": 151000,
-   "min": 101000,
-   "title": "Visual Designer II",
-   "url": "https://himalayas.app/companies/affirm/jobs/visual-designer-ii?utm_source=api"
-  },
   {
    "company": "Anyone AI",
    "currency": "USD",
