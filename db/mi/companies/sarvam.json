@@ -11,12 +11,17 @@
    "countries": [
     "India"
    ],
-   "india": 46,
+   "india": 47,
    "india_samples": [
     {
      "location": "Bengaluru",
      "title": "Agent Solutions Lead",
      "url": "https://jobs.ashbyhq.com/sarvam/de6cc1ef-2adb-4629-b100-1a78cdf4e6ea"
+    },
+    {
+     "location": "Bengaluru",
+     "title": "Backend Engineer - API Team",
+     "url": "https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b"
     },
     {
      "location": "Mumbai",
@@ -27,11 +32,6 @@
      "location": "Bengaluru",
      "title": "Data Scientist - Evaluations, Chanakya",
      "url": "https://jobs.ashbyhq.com/sarvam/7c42207a-bb56-413c-839f-9ad692df840e"
-    },
-    {
-     "location": "Bengaluru • Delhi",
-     "title": "Deployment Engineer",
-     "url": "https://jobs.ashbyhq.com/sarvam/d2d593e6-be5a-4431-b1fa-86f18d1c7edf"
     }
    ],
    "open_samples": [],
@@ -39,17 +39,17 @@
    "restricted_remote": 0,
    "restricted_samples": [],
    "slug": "sarvam",
-   "total": 46,
+   "total": 47,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/sarvam",
    "worldwide": 0
   },
-  "changed_at": "2026-12-03T10:18:42Z",
+  "changed_at": "2026-12-03T12:55:37Z",
   "evidence": [
    {
-    "detail": "Agent Solutions Lead (Bengaluru); Client Representative - BFSI (Mumbai); Data Scientist - Evaluations, Chanakya (Bengaluru)",
+    "detail": "Agent Solutions Lead (Bengaluru); Backend Engineer - API Team (Bengaluru); Client Representative - BFSI (Mumbai)",
     "kind": "board",
-    "label": "46 of 46 open roles are located in India",
+    "label": "47 of 47 open roles are located in India",
     "url": "https://jobs.ashbyhq.com/sarvam",
     "weight": 5
    },
@@ -64,8 +64,8 @@
   "first_checked_at": "2026-11-10T21:34:53Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "1bc9380b3e",
-  "summary": "46 of 46 open roles are located in India.",
+  "sig": "2ef4de32c9",
+  "summary": "47 of 47 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,
