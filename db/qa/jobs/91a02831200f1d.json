@@ -1,37 +1,39 @@
 {
  "apply_url": null,
- "board_apply": "https://remotive.com/remote/jobs/qa/qa-tester-4900950",
+ "board_apply": "https://joinsaarthi.com/jobs/deca-games/qa-tester-mfd-pune/128c7ed6-c2a0-4aea-896b-c18d6613ac26",
  "category": "Game studio",
  "comp_potential": "unknown",
  "company": "DECA Games",
  "company_slug": "deca-games",
  "concerns": [
-  "Employer has not confirmed hiring from India",
+  "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
   "Full description not available from this source"
  ],
  "contacts_count": 0,
- "content_hash": "aff1bf205a20",
+ "content_hash": "9b4a1c8cf165",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-10-19T15:45:44Z",
- "fit": 74,
+ "fit": 80,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
  "id": "91a02831200f1d",
  "include_reason": "Manual / functional QA title",
  "india": {
-  "cities": [],
-  "company": "unclear",
-  "reason": "Remote, region not stated",
-  "status": "unconfirmed",
+  "cities": [
+   "Pune"
+  ],
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
   "visa": false
  },
  "kind": "manual-qa",
- "last_verified": "2026-12-02T01:13:42Z",
- "location": "Remote",
+ "last_verified": "2026-12-03T02:19:11Z",
+ "location": "Pune",
  "logo": null,
  "needs_review": false,
  "official": false,
@@ -40,14 +42,13 @@
  "requirements": [],
  "responsibilities": [],
  "salary": {
-  "context_benchmark": "qa-dataset-remote",
   "state": "unavailable"
  },
  "scores": {
   "ai": 55,
   "comp": 60,
   "company": 95,
-  "location": 36,
+  "location": 78,
   "seniority": 84,
   "skill": 86
  },
@@ -57,36 +58,37 @@
  "sources": [
   {
    "id": "web",
-   "job_id": "https://remotive.com/remote/jobs/qa/qa-tester-4900950",
-   "kind": "search",
-   "name": "Web (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-12-02T01:13:42Z",
-   "url": "https://remotive.com/remote/jobs/qa/qa-tester-4900950"
-  },
-  {
-   "id": "web",
    "job_id": "https://joinsaarthi.com/jobs/deca-games/qa-tester-mfd-pune/128c7ed6-c2a0-4aea-896b-c18d6613ac26",
    "kind": "search",
    "name": "Web (via search index)",
    "posted_at": null,
-   "seen_at": "2026-12-02T01:13:42Z",
+   "seen_at": "2026-12-03T02:19:11Z",
    "url": "https://joinsaarthi.com/jobs/deca-games/qa-tester-mfd-pune/128c7ed6-c2a0-4aea-896b-c18d6613ac26"
+  },
+  {
+   "id": "web",
+   "job_id": "https://remotive.com/remote/jobs/qa/qa-tester-4900950",
+   "kind": "search",
+   "name": "Web (via search index)",
+   "posted_at": null,
+   "seen_at": "2026-12-03T02:19:11Z",
+   "url": "https://remotive.com/remote/jobs/qa/qa-tester-4900950"
   }
  ],
  "specializations": [],
  "status": "lead",
  "tier": 1,
- "title": "QA Tester",
+ "title": "QA Tester (m/f/d)",
  "tools": [],
  "track": "software",
  "updated_at": null,
- "url": "https://remotive.com/remote/jobs/qa/qa-tester-4900950",
+ "url": "https://joinsaarthi.com/jobs/deca-games/qa-tester-mfd-pune/128c7ed6-c2a0-4aea-896b-c18d6613ac26",
  "why": [
   "Manual / functional QA — the core of your resume",
-  "Game studio company"
+  "Game studio company",
+  "Location lists India"
  ],
- "work_mode": "remote",
+ "work_mode": "onsite",
  "years_max": null,
  "years_min": null
 }
