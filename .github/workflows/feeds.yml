@@ -31,6 +31,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # the branch tip now, not the commit this run was queued on
 
       - uses: actions/setup-python@v5
         with:
@@ -90,8 +92,13 @@ jobs:
             echo "No changes"
           else
             git commit -q -m "Feeds update $(date -u +%Y-%m-%dT%H:%MZ)"
-            git pull -q --rebase origin "${GITHUB_REF_NAME}" || true
-            git push -q
+            # if another run saved first and the two clash, drop this save: the next run redoes it from fresh data
+            if git pull -q --rebase origin "${GITHUB_REF_NAME}"; then
+              git push -q || echo "Push refused; the next run will save"
+            else
+              git rebase --abort || true
+              echo "Another run saved at the same time; skipping this save"
+            fi
           fi
 
       - uses: actions/configure-pages@v5

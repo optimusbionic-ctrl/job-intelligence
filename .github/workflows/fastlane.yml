@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # the branch tip now, not the commit this run was queued on
 
       - uses: actions/setup-python@v5
         with:
