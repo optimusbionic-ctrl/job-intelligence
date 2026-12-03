@@ -1,0 +1,103 @@
+{
+ "ats": {
+  "slug": "okx",
+  "type": "greenhouse"
+ },
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": {
+   "apac": 17,
+   "countries": [
+    "Singapore",
+    "Hong Kong",
+    "United States",
+    "Malta",
+    "Malaysia",
+    "Australia",
+    "Brazil",
+    "Taiwan"
+   ],
+   "india": 0,
+   "india_samples": [],
+   "open_samples": [
+    {
+     "location": "Northeast Asia (Remote) ",
+     "title": "Affiliate Business Development Manager, Northeast Asia",
+     "url": "https://job-boards.greenhouse.io/okx/jobs/7778808003"
+    },
+    {
+     "location": "South Asia (Remote)",
+     "title": "Affiliate Manager",
+     "url": "https://job-boards.greenhouse.io/okx/jobs/7827692003"
+    },
+    {
+     "location": "APAC; EMEA; Remote Roles - EMEA",
+     "title": "Compliance Analyst / Senior Compliance Analyst (Special Investigations)",
+     "url": "https://job-boards.greenhouse.io/okx/jobs/8012599003"
+    },
+    {
+     "location": "APAC",
+     "title": "Data Engineering Director ",
+     "url": "https://job-boards.greenhouse.io/okx/jobs/7693151003"
+    }
+   ],
+   "remote": 35,
+   "restricted_remote": 22,
+   "restricted_samples": [
+    {
+     "location": "LATAM; Mexico (Remote); Remote Roles - LATAM",
+     "title": "(Senior) Product Director, Local Growth",
+     "url": "https://job-boards.greenhouse.io/okx/jobs/7655633003"
+    },
+    {
+     "location": "Brazil; LATAM; Remote Roles - LATAM; São Paulo, Brazil",
+     "title": "(Senior) Product Director, Local Growth",
+     "url": "https://job-boards.greenhouse.io/okx/jobs/7655632003"
+    },
+    {
+     "location": "Taiwan (Remote)",
+     "title": "Affiliate BD Manager (Taiwan)",
+     "url": "https://job-boards.greenhouse.io/okx/jobs/7621585003"
+    },
+    {
+     "location": "Dubai, United Arab Emirates; Remote Roles - EMEA",
+     "title": "Affiliate Business Development Manager - MENA",
+     "url": "https://job-boards.greenhouse.io/okx/jobs/7736833003"
+    }
+   ],
+   "slug": "okx",
+   "total": 401,
+   "type": "greenhouse",
+   "url": "https://boards.greenhouse.io/okx",
+   "worldwide": 0
+  },
+  "changed_at": "2026-12-03T19:28:37Z",
+  "evidence": [
+   {
+    "detail": "Affiliate Business Development Manager, Northeast Asia (Northeast Asia (Remote) ); Affiliate Manager (South Asia (Remote)); Compliance Analyst / Senior Compliance Analyst (Special Investigations) (APAC; EMEA; Remote Role",
+    "kind": "board",
+    "label": "17 open roles are open worldwide or to APAC",
+    "url": "https://boards.greenhouse.io/okx",
+    "weight": 3
+   },
+   {
+    "detail": "Social & Motion Brand Designer — Anywhere in the World",
+    "kind": "posting",
+    "label": "A current posting is open worldwide",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/8223101003",
+    "weight": 3
+   }
+  ],
+  "first_checked_at": "2026-12-03T19:28:37Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "bf15a59ec6",
+  "summary": "No India-located roles found, but 17 open roles are open worldwide or to APAC.",
+  "verdict": "likely"
+ },
+ "inferred": true,
+ "name": "OKX",
+ "slug": "okx",
+ "tier": 1
+}

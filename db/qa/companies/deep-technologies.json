@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-03T19:26:41Z",
+  "evidence": [
+   {
+    "detail": "Quality Assurance Tester | Surat — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/quality-assurance-tester-surat/deep-technologies/20177441",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-03T19:26:41Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "b5ec376fe7",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Deep Technologies",
+ "slug": "deep-technologies",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
