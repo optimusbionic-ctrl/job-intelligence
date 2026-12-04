@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-10-29T03:44:17Z",
+  "changed_at": "2026-12-04T17:53:06Z",
   "evidence": [
    {
-    "detail": "QA Auditor — Pune, India",
+    "detail": "Quality Assurance Analyst - QA — Hyderabad, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-auditor/izee-manpower-consultancy-pvt-ltd/19718719",
+    "url": "https://www.shine.com/jobs/quality-assurance-analyst-qa/izee-manpower-consultancy-pvt-ltd/20175827",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "db7be888c5",
+  "sig": "cbb990e0fb",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

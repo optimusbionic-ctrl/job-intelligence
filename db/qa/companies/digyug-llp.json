@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-04T17:53:06Z",
+  "evidence": [
+   {
+    "detail": "Quality Assurance Engineer - Cables, QA, Quality Control — Alwar, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/quality-assurance-engineer-cables-qa-quality-control/digyug-llp/20187428",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-04T17:53:06Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "9d7580c57e",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "DIGYUG LLP",
+ "slug": "digyug-llp",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

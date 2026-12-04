@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-04T17:53:06Z",
+  "evidence": [
+   {
+    "detail": "Quality Assurance Engineer  In Australia-Singapore-Finland-Luxembourg — Luxembourg, Netherlands, Denmark, Malta, Finland, Sweden, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/quality-assurance-engineer-in-australia-singapore-finland-luxembourg/insight-expert-llp/20162425",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-04T17:53:06Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "96fae00c50",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "INSIGHT EXPERT LLP",
+ "slug": "insight-expert-llp",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

@@ -24,7 +24,7 @@
    "india": 0,
    "india_samples": [],
    "open_samples": [],
-   "remote": 9,
+   "remote": 10,
    "restricted_remote": 8,
    "restricted_samples": [
     {
@@ -49,17 +49,17 @@
     }
    ],
    "slug": "posthog",
-   "total": 9,
+   "total": 10,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/posthog",
    "worldwide": 0
   },
-  "changed_at": "2026-11-29T21:51:13Z",
+  "changed_at": "2026-12-04T17:55:22Z",
   "evidence": [
    {
     "detail": "None are located in India or open worldwide; 8 remote roles are limited to named countries",
     "kind": "board",
-    "label": "All 9 open roles are in US | EU, United States, European Union and United Kingdom",
+    "label": "All 10 open roles are in US | EU, United States, European Union and United Kingdom",
     "url": "https://jobs.ashbyhq.com/posthog",
     "weight": -3
    }
@@ -67,8 +67,8 @@
   "first_checked_at": "2026-11-29T21:51:13Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "6d49efcf3a",
-  "summary": "All 9 open roles are in US | EU, United States, European Union and United Kingdom. None are located in India or open worldwide; 8 remote roles are limited to named countries.",
+  "sig": "e849b2e383",
+  "summary": "All 10 open roles are in US | EU, United States, European Union and United Kingdom. None are located in India or open worldwide; 8 remote roles are limited to named countries.",
   "verdict": "no"
  },
  "logo": "https://cdn.dribbble.com/userupload/49776930/file/1dc5aee9e654650f71d95ab592b413eb.png?resize=24x24",

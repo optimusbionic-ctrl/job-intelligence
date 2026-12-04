@@ -1,0 +1,30 @@
+{
+ "category": "Product / SaaS",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-04T17:53:06Z",
+  "evidence": [
+   {
+    "detail": "Qa Engineer( QNXT, Facets ) (Bengaluru) — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-engineer-qnxt-facets-bengaluru/ascendion-engineering/20179879",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-04T17:53:06Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "b5c6644cdc",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Ascendion Engineering",
+ "slug": "ascendion-engineering",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}

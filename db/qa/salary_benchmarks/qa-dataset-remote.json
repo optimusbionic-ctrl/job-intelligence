@@ -1,13 +1,13 @@
 {
- "avg": 4188929,
+ "avg": 3351143,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 6065476,
+ "high": 4188929,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 1312531,
+ "low": 1284605,
  "market": "Remote (global)",
- "n": 13,
+ "n": 8,
  "retrieved_at": "2026-12-04",
  "samples": [
   {
@@ -36,15 +36,6 @@
    "min": 13800,
    "title": "ANALISTA DE PRUEBA QA",
    "url": "https://himalayas.app/companies/grupo-syntepro/jobs/analista-de-prueba-qa?utm_source=api"
-  },
-  {
-   "company": "AIDA Recruitment",
-   "currency": "USD",
-   "location": "Ukraine",
-   "max": 17400,
-   "min": 10800,
-   "title": "Manual QA Engineer",
-   "url": "https://himalayas.app/companies/aida-recruitment/jobs/manual-qa-engineer?utm_source=api"
   },
   {
    "company": "Syd Life AI",
@@ -83,24 +74,6 @@
    "url": "https://himalayas.app/companies/mercor/jobs/image-quality-analyst-expert?utm_source=api"
   },
   {
-   "company": "Lavendo",
-   "currency": "USD",
-   "location": "United States",
-   "max": 70000,
-   "min": 50000,
-   "title": "QA Tester, Data Privacy Platform (DC)",
-   "url": "https://himalayas.app/companies/lavendo/jobs/qa-tester-data-privacy-platform-dc?utm_source=api"
-  },
-  {
-   "company": "9th Way Insignia",
-   "currency": "USD",
-   "location": "United States",
-   "max": 67500,
-   "min": 62818,
-   "title": "Junior Tester",
-   "url": "https://himalayas.app/companies/9th-way-insignia/jobs/junior-tester?utm_source=api"
-  },
-  {
    "company": "ICF",
    "currency": "USD",
    "location": "United States",
@@ -108,24 +81,6 @@
    "min": 67355,
    "title": "ServiceNow Test Engineer",
    "url": "https://himalayas.app/companies/icf/jobs/servicenow-test-engineer?utm_source=api"
-  },
-  {
-   "company": "OpenDataJobs",
-   "currency": "USD",
-   "location": "United States",
-   "max": 140000,
-   "min": 100000,
-   "title": "QA Tester",
-   "url": "https://himalayas.app/companies/opendatajobs/jobs/qa-tester?utm_source=api"
-  },
-  {
-   "company": "Xperteez Technology",
-   "currency": "USD",
-   "location": "United States",
-   "max": 140000,
-   "min": 100000,
-   "title": "QA Engineer",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/qa-engineer?utm_source=api"
   }
  ],
  "source_name": "QA Intelligence dataset",
