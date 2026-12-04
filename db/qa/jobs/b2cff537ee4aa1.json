@@ -1,0 +1,118 @@
+{
+ "apply_url": null,
+ "board_apply": "https://himalayas.app/companies/epic/jobs/qa-engineer?utm_source=api",
+ "category": "Product / SaaS",
+ "comp_potential": "unknown",
+ "company": "Epic",
+ "company_slug": "epic",
+ "concerns": [
+  "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
+  "Also asks for: Test management (TestRail/Zephyr), API testing, SQL / databases",
+  "Pay not disclosed — ask for the range early"
+ ],
+ "contacts_count": 0,
+ "content_hash": "de6319937ea8",
+ "date_quality": "exact",
+ "deadline": "2027-02-01T11:10:42Z",
+ "employment": "full-time",
+ "first_seen": "2026-12-04T08:49:06Z",
+ "fit": 81,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "b2cff537ee4aa1",
+ "include_reason": "Automation-heavy QA (SDET)",
+ "india": {
+  "cities": [],
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
+  "visa": false
+ },
+ "kind": "automation",
+ "last_verified": "2026-12-04T08:49:06Z",
+ "location": "India",
+ "logo": null,
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2026-12-03T11:10:43Z",
+ "repost": false,
+ "requirements": [
+  "Perform functional, regression, integration, exploratory, and end-to-end testing.",
+  "Test web and mobile applications across different devices, browsers, and platforms.",
+  "Execute test cases and document test results clearly.",
+  "Identify, reproduce, and report defects with clear steps, expected/actual results, screenshots, logs, and other relevant details.",
+  "Perform regression testing after bug fixes and feature changes.",
+  "Verify fixes and ensure identified issues are properly closed before release.",
+  "Participate in release validation and production verification when required."
+ ],
+ "responsibilities": [
+  "We are looking for a QA Engineer who is detail-oriented, curious, and passionate about delivering high-quality software. The ideal candidate will work closely with Developers, Product Managers, and other QA engineers to understand requirements, execute testing, identify defects, and ensure a smooth release process.",
+  "Understand product requirements, user stories, acceptance criteria, and business workflows.",
+  "Participate in requirement and feature walkthroughs with Product and Development teams.",
+  "Create and maintain test scenarios, test cases, and test data based on requirements.",
+  "Perform functional, regression, integration, exploratory, and end-to-end testing.",
+  "Test web and mobile applications across different devices, browsers, and platforms.",
+  "Execute test cases and document test results clearly."
+ ],
+ "salary": {
+  "state": "unavailable"
+ },
+ "scores": {
+  "ai": 84,
+  "comp": 60,
+  "company": 95,
+  "location": 100,
+  "seniority": 100,
+  "skill": 59
+ },
+ "seniority": "unspecified",
+ "snippet": "About Epic \n\n Epic is the leading digital reading platform for kids, providing access to thousands of high-quality books, audiobooks, and educational resources. Our mission is to inspire a lifelong love of reading and learning by making books accessible, engaging, and fun for children everywhere.\n About the Role\n We are looking for a QA Engineer who is detail-oriented, curious, and passionate about delivering high-qu",
+ "source_primary": "Himalayas",
+ "sources": [
+  {
+   "id": "himalayas",
+   "job_id": "https://himalayas.app/companies/epic/jobs/qa-engineer",
+   "kind": "board",
+   "name": "Himalayas",
+   "posted_at": "2026-12-03T11:10:43Z",
+   "seen_at": "2026-12-04T08:49:06Z",
+   "url": "https://himalayas.app/companies/epic/jobs/qa-engineer?utm_source=api"
+  }
+ ],
+ "specializations": [
+  "Android",
+  "iOS",
+  "Mobile apps",
+  "Web apps"
+ ],
+ "status": "active",
+ "tier": 1,
+ "title": "QA Engineer",
+ "tools": [
+  "Regression testing",
+  "Exploratory testing",
+  "Test cases & scenarios",
+  "Bug reporting",
+  "Jira",
+  "Test management (TestRail/Zephyr)",
+  "API testing",
+  "SQL / databases",
+  "Test automation",
+  "Agile / Scrum",
+  "Device logs (ADB/Charles)"
+ ],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://himalayas.app/companies/epic/jobs/qa-engineer?utm_source=api",
+ "why": [
+  "Already on your resume: Regression testing, Exploratory testing, Test cases & scenarios, Bug reporting, Jira",
+  "Platforms you test on: Android, iOS, Mobile apps",
+  "Product / SaaS company",
+  "Asks for 1–3 years — you have about 2.5",
+  "Location lists India"
+ ],
+ "work_mode": "remote",
+ "years_max": 3,
+ "years_min": 1
+}

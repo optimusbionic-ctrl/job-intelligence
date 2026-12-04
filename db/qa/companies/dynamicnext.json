@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-04T08:49:06Z",
+  "evidence": [
+   {
+    "detail": "Game QA — Ernakulam, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.foundit.in/job/game-qa-dynamicnext-ernakulam-69397719",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-04T08:49:06Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "38b41b3b45",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "DynamicNext",
+ "slug": "dynamicnext",
+ "tier": 3,
+ "tracks": [
+  "game"
+ ]
+}

@@ -11,7 +11,7 @@
   "Full description not available from this source"
  ],
  "contacts_count": 0,
- "content_hash": "816fdd7892f0",
+ "content_hash": "fe66a6ded4e7",
  "date_quality": "unknown",
  "deadline": null,
  "employment": "full-time",
@@ -31,7 +31,7 @@
   "visa": false
  },
  "kind": "automation",
- "last_verified": "2026-12-02T17:55:51Z",
+ "last_verified": "2026-12-04T08:49:06Z",
  "location": "Remote",
  "logo": null,
  "needs_review": false,
@@ -54,22 +54,31 @@
  },
  "seniority": "unspecified",
  "snippet": "",
- "source_primary": "Web (via search index)",
+ "source_primary": "QA Jobs Board (via search index)",
  "sources": [
   {
    "id": "web",
    "job_id": "https://qajobsboard.jobboardly.com/jobs/qa-engineer-manual-focus-with-automation-ambition-remote-a450bf9e",
    "kind": "search",
-   "name": "Web (via search index)",
+   "name": "QA Jobs Board (via search index)",
    "posted_at": null,
-   "seen_at": "2026-12-02T17:55:51Z",
+   "seen_at": "2026-12-04T08:49:06Z",
    "url": "https://qajobsboard.jobboardly.com/jobs/qa-engineer-manual-focus-with-automation-ambition-remote-a450bf9e"
+  },
+  {
+   "id": "web",
+   "job_id": "https://qajobsboard.jobboardly.com/jobs/qa-engineer-manual-focus-with-automation-ambition-remote-18c0cda8",
+   "kind": "search",
+   "name": "QA Jobs Board (via search index)",
+   "posted_at": null,
+   "seen_at": "2026-12-04T08:49:06Z",
+   "url": "https://qajobsboard.jobboardly.com/jobs/qa-engineer-manual-focus-with-automation-ambition-remote-18c0cda8"
   }
  ],
  "specializations": [],
  "status": "lead",
  "tier": 3,
- "title": "QA Engineer (Manual Focus with Automation Ambition) - Remote",
+ "title": "QA Engineer (Manual focus with automation ambition) - Remote",
  "tools": [],
  "track": "software",
  "updated_at": null,

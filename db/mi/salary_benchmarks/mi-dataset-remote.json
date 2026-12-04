@@ -1,15 +1,24 @@
 {
- "avg": 11169683,
+ "avg": 11170477,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 16382201,
+ "high": 16383366,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 8842666,
+ "low": 8377858,
  "market": "Remote (global)",
  "n": 11,
- "retrieved_at": "2026-12-03",
+ "retrieved_at": "2026-12-04",
  "samples": [
+  {
+   "company": "GoFasti",
+   "currency": "USD",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+   "max": 45600,
+   "min": 33600,
+   "title": "1212 - Motion Graphics Designer",
+   "url": "https://himalayas.app/companies/gofasti/jobs/1212-motion-graphics-designer?utm_source=api"
+  },
   {
    "company": "Affirm",
    "currency": "CAD",
@@ -27,15 +36,6 @@
    "min": 60000,
    "title": "Animation Expert",
    "url": "https://himalayas.app/companies/anyone-ai/jobs/animation-expert?utm_source=api"
-  },
-  {
-   "company": "Wolf Games",
-   "currency": "USD",
-   "location": "United States",
-   "max": 110000,
-   "min": 80000,
-   "title": "Senior Video Editor & AI Motion Designer",
-   "url": "https://himalayas.app/companies/wolf-games/jobs/senior-video-editor-ai-motion-designer?utm_source=api"
   },
   {
    "company": "College Board",

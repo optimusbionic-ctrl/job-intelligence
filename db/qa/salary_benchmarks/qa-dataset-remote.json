@@ -1,14 +1,14 @@
 {
- "avg": 5584841,
+ "avg": 4188929,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8463734,
+ "high": 6065476,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 2792421,
+ "low": 1312531,
  "market": "Remote (global)",
  "n": 13,
- "retrieved_at": "2026-12-03",
+ "retrieved_at": "2026-12-04",
  "samples": [
   {
    "company": "Fuelerate",
@@ -27,6 +27,15 @@
    "min": 600000,
    "title": "QA Analyst (WFH, Full-Time)",
    "url": "https://himalayas.app/companies/kwanii/jobs/qa-analyst-wfh-full-time?utm_source=api"
+  },
+  {
+   "company": "Grupo Syntepro",
+   "currency": "USD",
+   "location": "Costa Rica",
+   "max": 13800,
+   "min": 13800,
+   "title": "ANALISTA DE PRUEBA QA",
+   "url": "https://himalayas.app/companies/grupo-syntepro/jobs/analista-de-prueba-qa?utm_source=api"
   },
   {
    "company": "AIDA Recruitment",
@@ -50,19 +59,19 @@
    "company": "Mercor",
    "currency": "USD",
    "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+   "max": 36000,
+   "min": 36000,
+   "title": "Linguistic QA Expert - Fully Remote | Upto $18/hr",
+   "url": "https://himalayas.app/companies/mercor/jobs/linguistic-qa-expert-fully-remote-upto-18-hr?utm_source=api"
+  },
+  {
+   "company": "Mercor",
+   "currency": "USD",
+   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
    "max": 50000,
    "min": 40000,
    "title": "Audiobook QA Specialist - English",
    "url": "https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-english?utm_source=api"
-  },
-  {
-   "company": "micro1",
-   "currency": "USD",
-   "location": "United States",
-   "max": 70000,
-   "min": 42000,
-   "title": "AI Product Tester (Consumer Safety & Security)",
-   "url": "https://himalayas.app/companies/micro1/jobs/ai-product-tester-consumer-safety-security?utm_source=api"
   },
   {
    "company": "Mercor",
@@ -99,15 +108,6 @@
    "min": 67355,
    "title": "ServiceNow Test Engineer",
    "url": "https://himalayas.app/companies/icf/jobs/servicenow-test-engineer?utm_source=api"
-  },
-  {
-   "company": "ICF",
-   "currency": "USD",
-   "location": "United States",
-   "max": 114503,
-   "min": 67355,
-   "title": "Quality Assurance Analyst",
-   "url": "https://himalayas.app/companies/icf/jobs/quality-assurance-analyst?utm_source=api"
   },
   {
    "company": "OpenDataJobs",

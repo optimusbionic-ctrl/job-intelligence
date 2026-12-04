@@ -37,8 +37,8 @@
     }
    ],
    "open_samples": [],
-   "remote": 4,
-   "restricted_remote": 3,
+   "remote": 5,
+   "restricted_remote": 4,
    "restricted_samples": [
     {
      "location": "Remote - Netherlands or Portgual",
@@ -54,29 +54,41 @@
      "location": "Remote - US",
      "title": "Sr. Partner Relationship Manager, Agencies",
      "url": "https://www.contentstack.com/company/careers/8010026003?gh_jid=8010026003"
+    },
+    {
+     "location": "Remote - US",
+     "title": "Sr. Solutions Architect ",
+     "url": "https://www.contentstack.com/company/careers/8222895003?gh_jid=8222895003"
     }
    ],
    "slug": "contentstack",
-   "total": 11,
+   "total": 12,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/contentstack",
    "worldwide": 0
   },
-  "changed_at": "2026-12-03T15:32:35Z",
+  "changed_at": "2026-12-04T08:51:35Z",
   "evidence": [
    {
     "detail": "AI-Native Software Engineer (Chennai); Data Architect - Business Intelligence  (Bangalore (Hybrid)); Principal Engineer - DevOps (India - Pune)",
     "kind": "board",
-    "label": "7 of 11 open roles are located in India",
+    "label": "7 of 12 open roles are located in India",
     "url": "https://boards.greenhouse.io/contentstack",
+    "weight": 5
+   },
+   {
+    "detail": "Senior Motion Designer II — Bengaluru",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://builtinbengaluru.in/job/senior-motion-designer-ii/4261448",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-03T18:34:57Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "dc473b29c3",
-  "summary": "7 of 11 open roles are located in India.",
+  "sig": "d0989a6686",
+  "summary": "7 of 12 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,

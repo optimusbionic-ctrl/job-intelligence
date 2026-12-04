@@ -1,0 +1,53 @@
+{
+ "ats": {
+  "slug": "lindawernerassociates",
+  "type": "greenhouse"
+ },
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": {
+   "apac": 0,
+   "countries": [
+    "United States"
+   ],
+   "india": 0,
+   "india_samples": [],
+   "open_samples": [],
+   "remote": 2,
+   "restricted_remote": 1,
+   "restricted_samples": [
+    {
+     "location": "United States - Remote - (Onsite = Menlo Park 3 days preferred)",
+     "title": "Senior Marketing Analytics & Audience Segmentation Specialist",
+     "url": "https://job-boards.greenhouse.io/lindawernerassociates/jobs/5494897008"
+    }
+   ],
+   "slug": "lindawernerassociates",
+   "total": 23,
+   "type": "greenhouse",
+   "url": "https://boards.greenhouse.io/lindawernerassociates",
+   "worldwide": 0
+  },
+  "changed_at": "2026-12-04T08:51:35Z",
+  "evidence": [
+   {
+    "detail": "None are located in India or open worldwide; 1 remote role is limited to named countries",
+    "kind": "board",
+    "label": "All 23 open roles are in United States",
+    "url": "https://boards.greenhouse.io/lindawernerassociates",
+    "weight": -3
+   }
+  ],
+  "first_checked_at": "2026-12-04T08:51:35Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "69e4b3e7ce",
+  "summary": "All 23 open roles are in United States. None are located in India or open worldwide; 1 remote role is limited to named countries.",
+  "verdict": "no"
+ },
+ "inferred": true,
+ "name": "Linda Werner & Associates",
+ "slug": "linda-werner-associates",
+ "tier": 3
+}
