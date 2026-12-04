@@ -5,9 +5,9 @@
  "high": 16383366,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 8936381,
+ "low": 8377858,
  "market": "Remote (global)",
- "n": 10,
+ "n": 11,
  "retrieved_at": "2026-12-04",
  "samples": [
   {
@@ -18,6 +18,15 @@
    "min": 33600,
    "title": "1212 - Motion Graphics Designer",
    "url": "https://himalayas.app/companies/gofasti/jobs/1212-motion-graphics-designer?utm_source=api"
+  },
+  {
+   "company": "Affirm",
+   "currency": "CAD",
+   "location": "Canada",
+   "max": 151000,
+   "min": 101000,
+   "title": "Visual Designer II",
+   "url": "https://himalayas.app/companies/affirm/jobs/visual-designer-ii?utm_source=api"
   },
   {
    "company": "Anyone AI",
