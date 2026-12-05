@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-05T17:54:01Z",
+  "evidence": [
+   {
+    "detail": "Test Engineer  ID 428444 — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/test-engineer-job-id/coreflex-solutions-inc/20186457",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-05T17:54:01Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "fd9f474554",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "CoreFlex Solutions Inc.",
+ "slug": "coreflex-solutions-inc",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

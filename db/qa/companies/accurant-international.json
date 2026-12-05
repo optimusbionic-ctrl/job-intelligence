@@ -1,23 +1,22 @@
 {
  "category": "Product / SaaS",
  "classification": "Inferred from job description",
- "domain": "accurantllc.com",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-02T15:47:41Z",
+  "changed_at": "2026-12-05T17:54:01Z",
   "evidence": [
    {
-    "detail": "QA Engineer — India (Remote)",
+    "detail": "QA Engineer — India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://jobs.workable.com/view/6eqerJzKu2J66fRXfqb15y/remote-qa-engineer-in-india-at-accurant-international",
+    "url": "https://himalayas.app/companies/accurant-international/jobs/qa-engineer?utm_source=api",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-02T15:47:41Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "1965e16c28",
+  "sig": "9aa3c54026",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
