@@ -1,18 +1,19 @@
 {
  "apply_url": null,
- "board_apply": "https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa-1644003973?utm_source=api",
+ "board_apply": "https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa?utm_source=api",
  "category": "Product / SaaS",
  "comp_potential": "unknown",
  "company": "Scopic",
  "company_slug": "scopic",
  "concerns": [
   "Pay not disclosed — ask for the range early",
-  "Part-time role"
+  "Part-time role",
+  "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "25a01fcf25eb",
+ "content_hash": "33fa51e808c3",
  "date_quality": "exact",
- "deadline": "2027-01-28T01:17:50Z",
+ "deadline": "2027-02-03T01:27:31Z",
  "employment": "part-time",
  "first_seen": "2026-11-29T02:17:00Z",
  "fit": 85,
@@ -29,16 +30,17 @@
   "visa": false
  },
  "kind": "qa-engineer",
- "last_verified": "2026-11-29T02:17:00Z",
+ "last_verified": "2026-12-05T08:59:10Z",
  "location": "Worldwide",
  "logo": "https://cdn-images.himalayas.app/0gc5br5geegpn5lx2l95biup8tww",
  "needs_review": false,
  "official": false,
- "posted_at": "2026-11-29T01:17:51Z",
- "repost": false,
+ "posted_at": "2026-12-05T01:27:31Z",
+ "repost": true,
  "requirements": [],
  "responsibilities": [],
  "salary": {
+  "context_benchmark": "qa-dataset-remote",
   "state": "unavailable"
  },
  "scores": {
@@ -55,12 +57,12 @@
  "sources": [
   {
    "id": "himalayas",
-   "job_id": "https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa-1644003973",
+   "job_id": "https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa",
    "kind": "board",
    "name": "Himalayas",
-   "posted_at": "2026-11-29T01:17:51Z",
-   "seen_at": "2026-11-29T02:17:00Z",
-   "url": "https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa-1644003973?utm_source=api"
+   "posted_at": "2026-12-05T01:27:31Z",
+   "seen_at": "2026-12-05T08:59:10Z",
+   "url": "https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa?utm_source=api"
   }
  ],
  "specializations": [
@@ -78,7 +80,7 @@
  ],
  "track": "software",
  "updated_at": null,
- "url": "https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa-1644003973?utm_source=api",
+ "url": "https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa?utm_source=api",
  "why": [
   "QA / test engineer role",
   "Already on your resume: Regression testing, Compatibility testing, Exploratory testing, Usability testing, Bug reporting",
