@@ -1,84 +1,29 @@
 {
- "ats": {
-  "slug": "capco",
-  "type": "greenhouse"
- },
- "category": "IT services",
+ "category": "Other",
  "classification": "Inferred from job description",
  "india_hiring": {
-  "board": {
-   "apac": 0,
-   "countries": [
-    "India",
-    "Brazil",
-    "United Kingdom",
-    "Poland",
-    "Germany",
-    "Canada",
-    "United States",
-    "Slovakia"
-   ],
-   "india": 137,
-   "india_samples": [
-    {
-     "location": "India - Pune",
-     "title": " Full Stack Engineer",
-     "url": "https://job-boards.greenhouse.io/capco/jobs/8432528"
-    },
-    {
-     "location": "India - Bengaluru",
-     "title": ".NET - Fullstack",
-     "url": "https://job-boards.greenhouse.io/capco/jobs/8317891"
-    },
-    {
-     "location": "India",
-     "title": "AI Business Analyst",
-     "url": "https://job-boards.greenhouse.io/capco/jobs/8312246"
-    },
-    {
-     "location": "India",
-     "title": "AI Business Analyst",
-     "url": "https://job-boards.greenhouse.io/capco/jobs/8349241"
-    }
-   ],
-   "open_samples": [],
-   "remote": 0,
-   "restricted_remote": 0,
-   "restricted_samples": [],
-   "slug": "capco",
-   "total": 701,
-   "type": "greenhouse",
-   "url": "https://boards.greenhouse.io/capco",
-   "worldwide": 0
-  },
-  "changed_at": "2026-12-04T17:53:06Z",
+  "board": null,
+  "changed_at": "2026-12-05T00:51:36Z",
   "evidence": [
    {
-    "detail": " Full Stack Engineer (India - Pune); .NET - Fullstack (India - Bengaluru); AI Business Analyst (India)",
-    "kind": "board",
-    "label": "137 of 701 open roles are located in India",
-    "url": "https://boards.greenhouse.io/capco",
-    "weight": 5
-   },
-   {
-    "detail": "QA Testing & Automation — Hyderabad, India",
+    "detail": "QA - ATP — India - Bengaluru",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8428892",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8401483",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-04T17:53:06Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "4414bdd690",
-  "summary": "137 of 701 open roles are located in India.",
+  "sig": "0928d42a46",
+  "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "Capco",
  "slug": "capco",
- "tier": 2,
+ "tier": 3,
  "tracks": [
   "software"
  ]

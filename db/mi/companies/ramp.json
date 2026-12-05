@@ -1,0 +1,78 @@
+{
+ "aliases": [
+  "Ramp"
+ ],
+ "ats": {
+  "slug": "ramp",
+  "type": "ashby"
+ },
+ "careers": "https://jobs.ashbyhq.com/ramp",
+ "category": "Fintech",
+ "classification": "Motion Intelligence registry (curated)",
+ "domain": "ramp.com",
+ "facts_note": "HQ and maturity from public company information; funding not verified",
+ "hq": "New York, US",
+ "india_hiring": {
+  "board": {
+   "apac": 0,
+   "countries": [
+    "United States",
+    "Canada",
+    "United Kingdom",
+    "Sweden"
+   ],
+   "india": 0,
+   "india_samples": [],
+   "open_samples": [],
+   "remote": 171,
+   "restricted_remote": 171,
+   "restricted_samples": [
+    {
+     "location": "New York, NY (HQ) • San Francisco, CA • Remote (US)",
+     "title": " Account Executive | Mid-Market",
+     "url": "https://jobs.ashbyhq.com/ramp/f7c4de3c-1d64-42e9-8111-f38e265327d8"
+    },
+    {
+     "location": "New York, NY (HQ) • San Francisco, CA",
+     "title": " Senior Manager, Account Manager, Enterprise",
+     "url": "https://jobs.ashbyhq.com/ramp/96250bac-465c-4524-bc7c-ba0f0b05310f"
+    },
+    {
+     "location": "New York, NY (HQ) • Remote (Canada) • Remote (US) • Miami, FL",
+     "title": " Software Engineer, Security, Cloud",
+     "url": "https://jobs.ashbyhq.com/ramp/34413f8d-26bf-4bbc-8ade-eb309a0e2245"
+    },
+    {
+     "location": "New York, NY (HQ) • San Francisco, CA • Boston, MA • Chicago, IL • Denver, CO • ",
+     "title": "AI Solutions Engineer",
+     "url": "https://jobs.ashbyhq.com/ramp/8efd3a0a-fc66-46e2-9415-bffba10e2919"
+    }
+   ],
+   "slug": "ramp",
+   "total": 185,
+   "type": "ashby",
+   "url": "https://jobs.ashbyhq.com/ramp",
+   "worldwide": 0
+  },
+  "changed_at": "2026-12-05T00:53:51Z",
+  "evidence": [
+   {
+    "detail": "None are located in India or open worldwide; 171 remote roles are limited to named countries",
+    "kind": "board",
+    "label": "All 185 open roles are in United States, Canada, United Kingdom and Sweden",
+    "url": "https://jobs.ashbyhq.com/ramp",
+    "weight": -3
+   }
+  ],
+  "first_checked_at": "2026-12-05T00:53:51Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "f4beaacd3e",
+  "summary": "All 185 open roles are in United States, Canada, United Kingdom and Sweden. None are located in India or open worldwide; 171 remote roles are limited to named countries.",
+  "verdict": "no"
+ },
+ "maturity": "Late-stage private",
+ "name": "Ramp",
+ "slug": "ramp",
+ "tier": 1
+}

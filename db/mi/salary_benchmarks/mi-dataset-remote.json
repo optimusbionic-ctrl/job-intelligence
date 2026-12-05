@@ -1,14 +1,14 @@
 {
- "avg": 11170477,
+ "avg": 11168167,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 16383366,
+ "high": 16379979,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 8377858,
+ "low": 8841466,
  "market": "Remote (global)",
- "n": 11,
- "retrieved_at": "2026-12-04",
+ "n": 13,
+ "retrieved_at": "2026-12-05",
  "samples": [
   {
    "company": "GoFasti",
@@ -36,6 +36,15 @@
    "min": 60000,
    "title": "Animation Expert",
    "url": "https://himalayas.app/companies/anyone-ai/jobs/animation-expert?utm_source=api"
+  },
+  {
+   "company": "Wolf Games",
+   "currency": "USD",
+   "location": "United States",
+   "max": 110000,
+   "min": 80000,
+   "title": "Senior Video Editor & AI Motion Designer",
+   "url": "https://himalayas.app/companies/wolf-games/jobs/senior-video-editor-ai-motion-designer?utm_source=api"
   },
   {
    "company": "College Board",
@@ -90,6 +99,15 @@
    "min": 158000,
    "title": "Brand Designer",
    "url": "https://jobs.ashbyhq.com/render/e95722d4-2c08-42d7-840c-3f718cb515fd"
+  },
+  {
+   "company": "Ramp",
+   "currency": "USD",
+   "location": "San Francisco, CA (USA)",
+   "max": 223000,
+   "min": 162000,
+   "title": "Staff Motion Designer, Growth",
+   "url": "https://jobs.ashbyhq.com/ramp/182baee3-b452-4ec2-a73b-7d626a0b6d55"
   },
   {
    "company": "Pinterest",
