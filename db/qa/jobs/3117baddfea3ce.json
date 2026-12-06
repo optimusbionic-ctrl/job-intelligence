@@ -1,0 +1,125 @@
+{
+ "apply_url": null,
+ "board_apply": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api",
+ "category": "Product / SaaS",
+ "comp_potential": "listed_global",
+ "company": "SupplyHouse.com",
+ "company_slug": "supplyhouse-com",
+ "concerns": [
+  "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
+  "Also asks for: API testing, SQL / databases, Programming",
+  "Listed range is for another country"
+ ],
+ "contacts_count": 0,
+ "content_hash": "cd574f2f9b00",
+ "date_quality": "exact",
+ "deadline": "2027-02-04T22:26:44Z",
+ "employment": "full-time",
+ "first_seen": "2026-12-06T22:54:37Z",
+ "fit": 80,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "3117baddfea3ce",
+ "include_reason": "Automation-heavy QA (SDET)",
+ "india": {
+  "cities": [],
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
+  "visa": false
+ },
+ "kind": "automation",
+ "last_verified": "2026-12-06T22:54:37Z",
+ "location": "India",
+ "logo": "https://cdn-images.himalayas.app/fn3rszwns8bgskrk7vzw3oyiulb8",
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2026-12-06T22:26:44Z",
+ "repost": false,
+ "requirements": [
+  "Bachelor’s degree in Computer Science or related field with 3+ years of QA engineering experience or no degree with 6+ years of equivalent experience",
+  "3+ years of programming experience in Java, JavaScript, and SQL",
+  "2+ years of web automation experience utilizing page object modeling (POM) including proficiency with Cypress",
+  "Experience in API testing, both automated and manual, for web, backend, and mobile applications using REST/RestAssured and Micro services",
+  "Familiarity with test automation tools such as MySQL, Postman, and Eclipse IDE",
+  "High-level proficiency of written and verbal communication in English",
+  "Experience working in an e-commerce environment"
+ ],
+ "responsibilities": [
+  "Develop, verify, and validate system test cases for web-based and mobile applications",
+  "Create and execute test plans, set up test environments, and understand + execute test scripts for database execution",
+  "Validate end-to-end functionality and enhancement requests",
+  "Resolve technical and business issues using strong analytical, troubleshooting, and debugging skills",
+  "Collaborate with leadership to implement effective testing solutions",
+  "Build cross-functional partnerships and collaborate with Developers, Project Managers, and UX Designers to solve complex challenges to maximize the customer experience"
+ ],
+ "salary": {
+  "applies_india": false,
+  "basis": "listed",
+  "currency": "USD",
+  "fx_at": "Sun, 06 Dec 2026 00:02:31 +0000",
+  "fx_rate": 93.0982,
+  "inr_max": 2580963,
+  "inr_min": 1720642,
+  "max": 27723,
+  "min": 18482,
+  "note": "Range listed for a non-India location",
+  "original_period": "annual",
+  "period": "annual",
+  "source_name": "Himalayas",
+  "source_url": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api",
+  "state": "verified",
+  "verified_at": "2026-12-06T22:54:37Z"
+ },
+ "scores": {
+  "ai": 74,
+  "comp": 96,
+  "company": 95,
+  "location": 100,
+  "seniority": 94,
+  "skill": 49
+ },
+ "seniority": "unspecified",
+ "snippet": "Real people. Real service.\n At SupplyHouse.com , we value every individual team member and cultivate a community where people come first. Led by our core values of G enerosity, R espect, I nnovation, T eamwork, and GRIT, we’re dedicated to maintaining a supportive work environment that celebrates diversity and empowers everyone to reach their full potential. As an industry-leading e-commerce company specializing in H",
+ "source_primary": "Himalayas",
+ "sources": [
+  {
+   "id": "himalayas",
+   "job_id": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer",
+   "kind": "board",
+   "name": "Himalayas",
+   "posted_at": "2026-12-06T22:26:44Z",
+   "seen_at": "2026-12-06T22:54:37Z",
+   "url": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api"
+  }
+ ],
+ "specializations": [
+  "Mobile apps"
+ ],
+ "status": "active",
+ "tier": 1,
+ "title": "QA Engineer",
+ "tools": [
+  "Test cases & scenarios",
+  "Google Sheets / Excel",
+  "API testing",
+  "SQL / databases",
+  "Test automation",
+  "Programming"
+ ],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api",
+ "why": [
+  "Already on your resume: Test cases & scenarios, Google Sheets / Excel",
+  "Platforms you test on: Mobile apps",
+  "Product / SaaS company",
+  "Asks for 3+ years — you have about 2.5",
+  "Location lists India",
+  "Pay is listed in the posting"
+ ],
+ "work_mode": "remote",
+ "years_max": null,
+ "years_min": 3
+}

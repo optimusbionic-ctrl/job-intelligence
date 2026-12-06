@@ -1,13 +1,13 @@
 {
- "avg": 11171790,
+ "avg": 12707911,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 17921412,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 8937432,
+ "low": 9309825,
  "market": "Remote (global)",
- "n": 11,
+ "n": 12,
  "retrieved_at": "2026-12-06",
  "samples": [
   {
@@ -90,6 +90,15 @@
    "min": 162000,
    "title": "Staff Motion Designer, Growth",
    "url": "https://jobs.ashbyhq.com/ramp/182baee3-b452-4ec2-a73b-7d626a0b6d55"
+  },
+  {
+   "company": "HighLevel",
+   "currency": "USD",
+   "location": "Spain, United Kingdom, United States",
+   "max": 240000,
+   "min": 190000,
+   "title": "Staff Product Designer, Graphics & Motion",
+   "url": "https://himalayas.app/companies/highlevel/jobs/staff-product-designer-graphics-motion?utm_source=api"
   },
   {
    "company": "Pinterest",

@@ -1,8 +1,8 @@
 {
- "avg": 5585895,
+ "avg": 3351537,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8465330,
+ "high": 6066189,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
  "low": 1312685,
@@ -56,6 +56,15 @@
    "url": "https://himalayas.app/companies/aida-recruitment/jobs/manual-qa-engineer?utm_source=api"
   },
   {
+   "company": "SupplyHouse.com",
+   "currency": "USD",
+   "location": "India",
+   "max": 27723,
+   "min": 18482,
+   "title": "QA Engineer",
+   "url": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api"
+  },
+  {
    "company": "Syd Life AI",
    "currency": "USD",
    "location": "Worldwide",
@@ -99,15 +108,6 @@
    "min": 62818,
    "title": "Junior Tester",
    "url": "https://himalayas.app/companies/9th-way-insignia/jobs/junior-tester?utm_source=api"
-  },
-  {
-   "company": "ICF",
-   "currency": "USD",
-   "location": "United States",
-   "max": 114503,
-   "min": 67355,
-   "title": "ServiceNow Test Engineer",
-   "url": "https://himalayas.app/companies/icf/jobs/servicenow-test-engineer?utm_source=api"
   },
   {
    "company": "Guidehouse",
