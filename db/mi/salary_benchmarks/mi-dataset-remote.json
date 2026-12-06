@@ -1,15 +1,24 @@
 {
- "avg": 11168167,
+ "avg": 11171790,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 17915602,
+ "high": 17921412,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 9306806,
+ "low": 8937432,
  "market": "Remote (global)",
- "n": 10,
- "retrieved_at": "2026-12-05",
+ "n": 11,
+ "retrieved_at": "2026-12-06",
  "samples": [
+  {
+   "company": "Anyone AI",
+   "currency": "USD",
+   "location": "Argentina, Brazil, Colombia, Denmark, Ecuador, France, Germany, Italy, Mexico, Netherlands, Poland, Spain, Sweden, United Kingdom, Uruguay",
+   "max": 120000,
+   "min": 60000,
+   "title": "Animation Expert",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/animation-expert?utm_source=api"
+  },
   {
    "company": "Wolf Games",
    "currency": "USD",

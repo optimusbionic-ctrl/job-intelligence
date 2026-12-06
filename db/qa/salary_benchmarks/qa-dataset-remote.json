@@ -1,14 +1,14 @@
 {
- "avg": 2792042,
+ "avg": 3351537,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 5584084,
+ "high": 5585895,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 871341,
+ "low": 2792947,
  "market": "Remote (global)",
- "n": 9,
- "retrieved_at": "2026-12-05",
+ "n": 7,
+ "retrieved_at": "2026-12-06",
  "samples": [
   {
    "company": "GSB Solutions",
@@ -27,24 +27,6 @@
    "min": 7200,
    "title": "QA Specialist",
    "url": "https://himalayas.app/companies/fuelerate/jobs/qa-specialist?utm_source=api"
-  },
-  {
-   "company": "Kwanii",
-   "currency": "PHP",
-   "location": "Philippines",
-   "max": 600000,
-   "min": 600000,
-   "title": "QA Analyst (WFH, Full-Time)",
-   "url": "https://himalayas.app/companies/kwanii/jobs/qa-analyst-wfh-full-time?utm_source=api"
-  },
-  {
-   "company": "Grupo Syntepro",
-   "currency": "USD",
-   "location": "Costa Rica",
-   "max": 13800,
-   "min": 13800,
-   "title": "ANALISTA DE PRUEBA QA",
-   "url": "https://himalayas.app/companies/grupo-syntepro/jobs/analista-de-prueba-qa?utm_source=api"
   },
   {
    "company": "Syd Life AI",
@@ -74,13 +56,13 @@
    "url": "https://himalayas.app/companies/mercor/jobs/image-quality-analyst-expert?utm_source=api"
   },
   {
-   "company": "ICF",
+   "company": "Guidehouse",
    "currency": "USD",
    "location": "United States",
-   "max": 114503,
-   "min": 67355,
-   "title": "ServiceNow Test Engineer",
-   "url": "https://himalayas.app/companies/icf/jobs/servicenow-test-engineer?utm_source=api"
+   "max": 124000,
+   "min": 74000,
+   "title": "Salesforce Quality Assurance, Tester",
+   "url": "https://himalayas.app/companies/guidehouse/jobs/salesforce-quality-assurance-tester?utm_source=api"
   },
   {
    "company": "Peraton",
