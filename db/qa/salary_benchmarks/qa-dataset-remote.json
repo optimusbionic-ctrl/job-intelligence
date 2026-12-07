@@ -1,14 +1,14 @@
 {
- "avg": 3351537,
+ "avg": 3353591,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 6066189,
+ "high": 6069906,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 1312685,
+ "low": 1313490,
  "market": "Remote (global)",
  "n": 15,
- "retrieved_at": "2026-12-06",
+ "retrieved_at": "2026-12-07",
  "samples": [
   {
    "company": "GSB Solutions",

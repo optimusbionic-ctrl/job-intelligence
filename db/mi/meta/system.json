@@ -1,29 +1,29 @@
 {
  "first_run_at": "2026-10-15T15:27:11Z",
  "fx": {
-  "as_of": "Sun, 06 Dec 2026 00:02:31 +0000",
+  "as_of": "Mon, 07 Dec 2026 00:02:31 +0000",
   "source": "https://open.er-api.com/v6/latest/USD (ExchangeRate-API open access)",
-  "usd_inr": 93.098246
+  "usd_inr": 93.155299
  },
  "india_checks": {
-  "companies": 87,
+  "companies": 88,
   "roles_clarified": 0,
   "verdicts": {
    "likely": 1,
    "no": 2,
    "unclear": 6,
-   "yes": 78
+   "yes": 79
   },
   "web_checked": 0
  },
  "last_run": {
   "alerts_count": 0,
   "closed_count": 0,
-  "finished_at": "2026-12-06T22:56:56Z",
-  "id": "20261206T225548Z",
-  "kept": 40,
+  "finished_at": "2026-12-07T04:16:02Z",
+  "id": "20261207T041429Z",
+  "kept": 41,
   "new_count": 0,
-  "raw_count": 882
+  "raw_count": 874
  },
  "monitor": {
   "cadence": "every 3 hours",
@@ -37,5 +37,5 @@
   "trigger_id": "trig_01AcYzMU7L1j3u73f9kfZhgY"
  },
  "pipeline_version": "2.1.0",
- "updated_at": "2026-12-06T22:56:56Z"
+ "updated_at": "2026-12-07T04:16:02Z"
 }
