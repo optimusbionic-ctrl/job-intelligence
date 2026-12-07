@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-07T16:07:24Z",
+  "evidence": [
+   {
+    "detail": "Graphic and Motion Designer — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/graphic-and-motion-designer/onjob-group/20191447",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-07T16:07:24Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "78e35a3ba6",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "ONJOB GROUP",
+ "slug": "onjob-group",
+ "tier": 3
+}

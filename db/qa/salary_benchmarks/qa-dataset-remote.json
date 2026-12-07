@@ -1,13 +1,13 @@
 {
- "avg": 3353591,
+ "avg": 4098833,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 6069906,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 1313490,
+ "low": 2152120,
  "market": "Remote (global)",
- "n": 15,
+ "n": 16,
  "retrieved_at": "2026-12-07",
  "samples": [
   {
@@ -47,15 +47,6 @@
    "url": "https://himalayas.app/companies/grupo-syntepro/jobs/analista-de-prueba-qa?utm_source=api"
   },
   {
-   "company": "AIDA Recruitment",
-   "currency": "USD",
-   "location": "Ukraine",
-   "max": 17400,
-   "min": 10800,
-   "title": "Manual QA Engineer",
-   "url": "https://himalayas.app/companies/aida-recruitment/jobs/manual-qa-engineer?utm_source=api"
-  },
-  {
    "company": "SupplyHouse.com",
    "currency": "USD",
    "location": "India",
@@ -63,6 +54,15 @@
    "min": 18482,
    "title": "QA Engineer",
    "url": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api"
+  },
+  {
+   "company": "Global App Testing",
+   "currency": "USD",
+   "location": "Qatar",
+   "max": 40000,
+   "min": 16000,
+   "title": "QA Tester: Test Real Apps, Flexible Hours",
+   "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-1920692389?utm_source=api"
   },
   {
    "company": "Syd Life AI",
@@ -81,6 +81,15 @@
    "min": 36000,
    "title": "Linguistic QA Expert - Fully Remote | Upto $18/hr",
    "url": "https://himalayas.app/companies/mercor/jobs/linguistic-qa-expert-fully-remote-upto-18-hr?utm_source=api"
+  },
+  {
+   "company": "Global App Testing",
+   "currency": "USD",
+   "location": "United States",
+   "max": 56000,
+   "min": 32000,
+   "title": "App & Website Tester (Remote, Hawaii) | Test Real Apps | Flexible Hours",
+   "url": "https://himalayas.app/companies/global-app-testing/jobs/app-website-tester-remote-hawaii-test-real-apps-flexible-hours?utm_source=api"
   },
   {
    "company": "Mercor",

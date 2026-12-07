@@ -1,0 +1,32 @@
+{
+ "category": "Fintech",
+ "classification": "Inferred from job description",
+ "domain": "you.co",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-07T16:05:51Z",
+  "evidence": [
+   {
+    "detail": "SDET/Automation Engineer II — Bengaluru, Karnataka, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://jobs.workable.com/view/m7QCZ4hKofQCgLXLNS4b7n/hybrid-sdet%2Fautomation-engineer-ii-in-bengaluru-at-youtrip",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-07T16:05:51Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "f23dcd9644",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/696540/logo",
+ "name": "YouTrip",
+ "slug": "youtrip",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}

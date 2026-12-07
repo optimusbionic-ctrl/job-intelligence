@@ -1,29 +1,29 @@
 {
- "category": "Other",
+ "category": "IT services",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-05T00:51:36Z",
+  "changed_at": "2026-12-07T16:05:51Z",
   "evidence": [
    {
-    "detail": "QA - ATP — India - Bengaluru",
+    "detail": "Mid QA Testing & Automation - Test Engineer — India - Bengaluru",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8401483",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8455592",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-04T17:53:06Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "0928d42a46",
+  "sig": "f8a20f1038",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "Capco",
  "slug": "capco",
- "tier": 3,
+ "tier": 2,
  "tracks": [
   "software"
  ]
