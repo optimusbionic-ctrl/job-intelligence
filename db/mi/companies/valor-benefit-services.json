@@ -1,0 +1,27 @@
+{
+ "category": "SaaS",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-08T16:06:48Z",
+  "evidence": [
+   {
+    "detail": "Graphics Designer (Motion + AI Product Focus) — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/graphics-designer-motion-ai-product-focus/valor-benefit-services/20197712",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-08T16:06:48Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "ebf19d08dc",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Valor Benefit Services",
+ "slug": "valor-benefit-services",
+ "tier": 1
+}

@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-08T16:06:48Z",
+  "evidence": [
+   {
+    "detail": "Visual Lead - Graphic & Motion Design (Bengaluru) — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/visual-lead-graphic-motion-design-bengaluru/chalk-and-chini/20051063",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-08T16:06:48Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "f46312096c",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Chalk and Chini",
+ "slug": "chalk-and-chini",
+ "tier": 3
+}

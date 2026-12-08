@@ -1,0 +1,27 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-08T16:06:48Z",
+  "evidence": [
+   {
+    "detail": "Generative AI & Motion Graphics Artist — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/generative-ai-motion-graphics-artist/vivi5-studios/20199152",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-08T16:06:48Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "ea3ee543dd",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Vivi5 Studios",
+ "slug": "vivi5-studios",
+ "tier": 1
+}
