@@ -1,14 +1,14 @@
 {
- "avg": 4098833,
+ "avg": 4083938,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 6069906,
+ "high": 5569006,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 2152120,
+ "low": 2144299,
  "market": "Remote (global)",
- "n": 16,
- "retrieved_at": "2026-12-07",
+ "n": 15,
+ "retrieved_at": "2026-12-08",
  "samples": [
   {
    "company": "GSB Solutions",
@@ -56,15 +56,6 @@
    "url": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api"
   },
   {
-   "company": "Global App Testing",
-   "currency": "USD",
-   "location": "Qatar",
-   "max": 40000,
-   "min": 16000,
-   "title": "QA Tester: Test Real Apps, Flexible Hours",
-   "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-1920692389?utm_source=api"
-  },
-  {
    "company": "Syd Life AI",
    "currency": "USD",
    "location": "Worldwide",
@@ -90,6 +81,15 @@
    "min": 32000,
    "title": "App & Website Tester (Remote, Hawaii) | Test Real Apps | Flexible Hours",
    "url": "https://himalayas.app/companies/global-app-testing/jobs/app-website-tester-remote-hawaii-test-real-apps-flexible-hours?utm_source=api"
+  },
+  {
+   "company": "Global App Testing",
+   "currency": "USD",
+   "location": "Hong Kong",
+   "max": 72000,
+   "min": 36000,
+   "title": "QA Tester: Test Real Apps, Flexible Hours",
+   "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-6333562312?utm_source=api"
   },
   {
    "company": "Mercor",
@@ -144,15 +144,6 @@
    "min": 100000,
    "title": "QA Tester",
    "url": "https://himalayas.app/companies/opendatajobs/jobs/qa-tester?utm_source=api"
-  },
-  {
-   "company": "Xperteez Technology",
-   "currency": "USD",
-   "location": "United States",
-   "max": 140000,
-   "min": 100000,
-   "title": "QA Engineer",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/qa-engineer?utm_source=api"
   }
  ],
  "source_name": "QA Intelligence dataset",

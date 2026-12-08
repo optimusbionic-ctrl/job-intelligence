@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-08T05:02:59Z",
+  "evidence": [
+   {
+    "detail": "Manual Tester / Quality Analyst — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/manual-tester-quality-analyst/ayekart-fintech-pvt-ltd/20193449",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-08T05:02:59Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "8e5704be0a",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Ayekart Fintech Pvt. Ltd.",
+ "slug": "ayekart-fintech-pvt-ltd",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

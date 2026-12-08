@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-08T05:02:59Z",
+  "evidence": [
+   {
+    "detail": "Software Tester(Male candidates only) — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-testermale-candidates-only/define-labs/20196687",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-08T05:02:59Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "9f2c161509",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Define Labs",
+ "slug": "define-labs",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "category": "Recruiter (client not named)",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-08T05:02:59Z",
+  "evidence": [
+   {
+    "detail": "Automation Tester - Selenium, Java, TestNG — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/automation-tester-selenium-java-testng/supreme-consulting/20194762",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-08T05:02:59Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "4458d20e31",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Supreme Consulting",
+ "slug": "supreme-consulting",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

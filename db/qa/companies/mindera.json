@@ -1,0 +1,32 @@
+{
+ "category": "Fintech",
+ "classification": "Inferred from job description",
+ "domain": "mindera.com",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-08T05:02:59Z",
+  "evidence": [
+   {
+    "detail": "Junior QA Engineer - Digital Commerce — Bengaluru, Karnataka, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://jobs.workable.com/view/biPGm6BCZSQD793DT3iQ83/junior-qa-engineer---digital-commerce-in-bengaluru-at-mindera",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-08T05:02:59Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "00fa4fb1bf",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/108453/logo",
+ "name": "Mindera",
+ "slug": "mindera",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}
