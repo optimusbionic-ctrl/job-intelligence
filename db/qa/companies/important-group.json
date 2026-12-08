@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-08T16:35:08Z",
+  "evidence": [
+   {
+    "detail": "Opening For Qa Engineer In Customsoft, Pune (India) — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/opening-for-qa-engineer-in-customsoft-pune-india/important-group/20194900",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-08T16:35:08Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "54d0940839",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Important Group",
+ "slug": "important-group",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

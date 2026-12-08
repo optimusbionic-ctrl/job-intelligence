@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-08T16:35:08Z",
+  "evidence": [
+   {
+    "detail": "Quality Engineer — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/quality-engineer/kolhapur-oxygen-and-acetylene-pvt-ltd/20197264",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-08T16:35:08Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "7ed38f87a2",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Kolhapur Oxygen and Acetylene Pvt Ltd",
+ "slug": "kolhapur-oxygen-and-acetylene-pvt-ltd",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

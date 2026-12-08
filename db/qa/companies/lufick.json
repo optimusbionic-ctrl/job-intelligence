@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-08T16:35:08Z",
+  "evidence": [
+   {
+    "detail": "Mobile Application QA Engineer (Android & iOS) (Mumbai) — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/mobile-application-qa-engineer-android-ios-mumbai/lufick/20195094",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-08T16:35:08Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "0c1f652e28",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Lufick",
+ "slug": "lufick",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

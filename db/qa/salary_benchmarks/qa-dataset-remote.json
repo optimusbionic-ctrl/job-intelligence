@@ -1,13 +1,13 @@
 {
- "avg": 4083938,
+ "avg": 3341404,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 5569006,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 2144299,
+ "low": 2082063,
  "market": "Remote (global)",
- "n": 15,
+ "n": 16,
  "retrieved_at": "2026-12-08",
  "samples": [
   {
@@ -47,6 +47,15 @@
    "url": "https://himalayas.app/companies/grupo-syntepro/jobs/analista-de-prueba-qa?utm_source=api"
   },
   {
+   "company": "Foundry for Good",
+   "currency": "PHP",
+   "location": "Philippines",
+   "max": 1440000,
+   "min": 1440000,
+   "title": "QA Automation & DevOps Specialist",
+   "url": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist"
+  },
+  {
    "company": "SupplyHouse.com",
    "currency": "USD",
    "location": "India",
@@ -54,6 +63,15 @@
    "min": 18482,
    "title": "QA Engineer",
    "url": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api"
+  },
+  {
+   "company": "Global App Testing",
+   "currency": "USD",
+   "location": "Slovenia",
+   "max": 40000,
+   "min": 16000,
+   "title": "QA Tester: Test Real Apps, Flexible Hours",
+   "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-5552369642?utm_source=api"
   },
   {
    "company": "Syd Life AI",
@@ -79,17 +97,17 @@
    "location": "United States",
    "max": 56000,
    "min": 32000,
-   "title": "App & Website Tester (Remote, Hawaii) | Test Real Apps | Flexible Hours",
-   "url": "https://himalayas.app/companies/global-app-testing/jobs/app-website-tester-remote-hawaii-test-real-apps-flexible-hours?utm_source=api"
+   "title": "App & Website Tester (Remote, Arkansas) | Test Real Apps | Flexible Hours",
+   "url": "https://himalayas.app/companies/global-app-testing/jobs/app-website-tester-remote-arkansas-test-real-apps-flexible-hours?utm_source=api"
   },
   {
    "company": "Global App Testing",
    "currency": "USD",
-   "location": "Hong Kong",
-   "max": 72000,
-   "min": 36000,
-   "title": "QA Tester: Test Real Apps, Flexible Hours",
-   "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-6333562312?utm_source=api"
+   "location": "United States",
+   "max": 56000,
+   "min": 32000,
+   "title": "App & Website Tester (Remote, Hawaii) | Test Real Apps | Flexible Hours",
+   "url": "https://himalayas.app/companies/global-app-testing/jobs/app-website-tester-remote-hawaii-test-real-apps-flexible-hours?utm_source=api"
   },
   {
    "company": "Mercor",
@@ -110,15 +128,6 @@
    "url": "https://himalayas.app/companies/lavendo/jobs/qa-tester-data-privacy-platform-dc?utm_source=api"
   },
   {
-   "company": "9th Way Insignia",
-   "currency": "USD",
-   "location": "United States",
-   "max": 67500,
-   "min": 62818,
-   "title": "Junior Tester",
-   "url": "https://himalayas.app/companies/9th-way-insignia/jobs/junior-tester?utm_source=api"
-  },
-  {
    "company": "Guidehouse",
    "currency": "USD",
    "location": "United States",
@@ -128,15 +137,6 @@
    "url": "https://himalayas.app/companies/guidehouse/jobs/salesforce-quality-assurance-tester?utm_source=api"
   },
   {
-   "company": "Peraton",
-   "currency": "USD",
-   "location": "United States",
-   "max": 138000,
-   "min": 86000,
-   "title": "SAP S/4HANA Tester (TOSCA)",
-   "url": "https://himalayas.app/companies/peraton/jobs/sap-s-4hana-tester-tosca-8849885764?utm_source=api"
-  },
-  {
    "company": "OpenDataJobs",
    "currency": "USD",
    "location": "United States",
@@ -144,6 +144,15 @@
    "min": 100000,
    "title": "QA Tester",
    "url": "https://himalayas.app/companies/opendatajobs/jobs/qa-tester?utm_source=api"
+  },
+  {
+   "company": "Xperteez Technology",
+   "currency": "USD",
+   "location": "United States",
+   "max": 140000,
+   "min": 100000,
+   "title": "QA Engineer",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/qa-engineer?utm_source=api"
   }
  ],
  "source_name": "QA Intelligence dataset",

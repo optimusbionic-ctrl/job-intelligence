@@ -1,0 +1,30 @@
+{
+ "category": "Product / SaaS",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-08T16:35:08Z",
+  "evidence": [
+   {
+    "detail": "QA Tester (Manual & Automation) — Noida, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-tester-manual-automation/instaastro/20195234",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-08T16:35:08Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "df04c20984",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "InstaAstro",
+ "slug": "instaastro",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}
