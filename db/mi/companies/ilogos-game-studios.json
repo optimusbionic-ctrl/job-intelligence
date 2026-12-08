@@ -1,0 +1,28 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-08T04:50:58Z",
+  "evidence": [
+   {
+    "detail": "2D UI Motion Designer / Spine Animator — Worldwide",
+    "kind": "posting",
+    "label": "A current posting is open worldwide",
+    "url": "https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-spine-animator?utm_source=api",
+    "weight": 3
+   }
+  ],
+  "first_checked_at": "2026-12-08T04:50:58Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "05c167313f",
+  "summary": "No India-located roles found, but a current posting is open worldwide.",
+  "verdict": "likely"
+ },
+ "inferred": true,
+ "logo": "https://cdn-images.himalayas.app/a2h12d2uwghdrsw96ohte7r3ukbm",
+ "name": "iLogos Game Studios",
+ "slug": "ilogos-game-studios",
+ "tier": 1
+}
