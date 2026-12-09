@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-09T02:12:25Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphics & User Experience Developer — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphics-user-experience-developer/ait-global-inc/20195199",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-09T02:12:25Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "a1735ce7e8",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "AIT Global Inc.",
+ "slug": "ait-global-inc",
+ "tier": 3
+}

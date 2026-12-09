@@ -1,0 +1,95 @@
+{
+ "aliases": [
+  "Pinterest"
+ ],
+ "ats": {
+  "slug": "pinterest",
+  "type": "greenhouse"
+ },
+ "careers": "https://boards.greenhouse.io/pinterest",
+ "category": "Consumer tech",
+ "classification": "Motion Intelligence registry (curated)",
+ "domain": "pinterest.com",
+ "facts_note": "HQ and maturity from public company information; funding not verified",
+ "hq": "San Francisco, US",
+ "india_hiring": {
+  "board": {
+   "apac": 0,
+   "countries": [
+    "United States",
+    "Canada",
+    "Singapore",
+    "Ireland",
+    "Japan",
+    "United Kingdom",
+    "Switzerland"
+   ],
+   "india": 0,
+   "india_samples": [],
+   "open_samples": [],
+   "remote": 65,
+   "restricted_remote": 65,
+   "restricted_samples": [
+    {
+     "location": "San Francisco, CA, US; Remote, US",
+     "title": " Data Analytics Engineer II",
+     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988"
+    },
+    {
+     "location": "San Francisco, CA, US; Remote, US",
+     "title": " Staff Software, Engineering – Analytics Engineering, Core Data Science",
+     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015346"
+    },
+    {
+     "location": "San Francisco, CA, US; Remote, US",
+     "title": "Business Development, AI Product Partnerships",
+     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8319154"
+    },
+    {
+     "location": "San Francisco, CA, US; Remote, US",
+     "title": "Compliance Lead",
+     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414366"
+    }
+   ],
+   "slug": "pinterest",
+   "total": 138,
+   "type": "greenhouse",
+   "url": "https://boards.greenhouse.io/pinterest",
+   "worldwide": 0
+  },
+  "changed_at": "2026-12-09T02:12:25Z",
+  "evidence": [
+   {
+    "detail": "None are located in India or open worldwide; 65 remote roles are limited to named countries",
+    "kind": "board",
+    "label": "All 138 open roles are in United States, Canada, Singapore, Ireland and 3 more",
+    "url": "https://boards.greenhouse.io/pinterest",
+    "weight": -3
+   },
+   {
+    "detail": "Staff Motion Designer, Design Innovation — Anywhere in the World",
+    "kind": "posting",
+    "label": "A current posting is open worldwide",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8302281",
+    "weight": 3
+   },
+   {
+    "detail": "…: San Francisco, CA, US; Remote, US   About Pinterest:    Millions of people around the world come to our platform to find creative ideas, dream about new possibil…",
+    "kind": "posting",
+    "label": "Posting describes hiring across countries",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8302281",
+    "weight": 3
+   }
+  ],
+  "first_checked_at": "2026-12-09T02:12:25Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "44eee5b9e5",
+  "summary": "No India-located roles found, but a current posting is open worldwide.",
+  "verdict": "likely"
+ },
+ "maturity": "Public",
+ "name": "Pinterest",
+ "slug": "pinterest",
+ "tier": 1
+}

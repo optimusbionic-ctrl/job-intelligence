@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-09T02:12:25Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphic Designer — Kolhapur, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphic-designer/cocpit/20199159",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-09T02:12:25Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "7844d02b40",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Cocpit",
+ "slug": "cocpit",
+ "tier": 3
+}

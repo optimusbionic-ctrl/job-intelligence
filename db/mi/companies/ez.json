@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-09T02:12:25Z",
+  "evidence": [
+   {
+    "detail": "2 D Animator & Vedio editor, (2 - 4 years) — Gurugram, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/2-d-animator-vedio-editor-2-4-years/ez/20199192",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-09T02:12:25Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "cab11f754a",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "EZ",
+ "slug": "ez",
+ "tier": 3
+}
