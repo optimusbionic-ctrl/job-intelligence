@@ -1,0 +1,31 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-09T14:45:13Z",
+  "evidence": [
+   {
+    "detail": "Mobile QA Tester – AI Agent Evaluation (Freelance) — Worldwide",
+    "kind": "posting",
+    "label": "A current posting is open worldwide",
+    "url": "https://himalayas.app/companies/deccan-ai/jobs/mobile-qa-tester-ai-agent-evaluation-freelance?utm_source=api",
+    "weight": 3
+   }
+  ],
+  "first_checked_at": "2026-12-09T14:45:13Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "6ccd8b5347",
+  "summary": "No India-located roles found, but a current posting is open worldwide.",
+  "verdict": "likely"
+ },
+ "inferred": true,
+ "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
+ "name": "Deccan AI",
+ "slug": "deccan-ai",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

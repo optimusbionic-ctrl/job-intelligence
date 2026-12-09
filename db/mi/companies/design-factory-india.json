@@ -1,0 +1,27 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-09T14:48:47Z",
+  "evidence": [
+   {
+    "detail": "Animator (Museum Films) — Noida, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/animator-museum-films/design-factory-india/20204912",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-09T14:48:47Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "f7f0ee8f11",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Design factory India",
+ "slug": "design-factory-india",
+ "tier": 1
+}

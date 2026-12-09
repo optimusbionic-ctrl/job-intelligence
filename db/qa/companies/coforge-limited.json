@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-09T14:45:13Z",
+  "evidence": [
+   {
+    "detail": "Hiring | AI QA Automation Engineer | Playwright | Agentic AI | 4+ Yrs — Hyderabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/hiring-ai-qa-automation-engineer-playwright-agentic-ai-4-yrs/coforge-limited/20193043",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-09T14:45:13Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "2b6dfe3e0c",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Coforge Limited",
+ "slug": "coforge-limited",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

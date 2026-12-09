@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-19T20:04:01Z",
+  "changed_at": "2026-12-09T14:45:13Z",
   "evidence": [
    {
-    "detail": "Quality Assurance Engineer — Mumbai City, Thane, Mira Bhayandar, Vasai, India",
+    "detail": "Quality Assurance Incharge - QC, QA, Quality Check — Thane, Vasai, Navi Mumbai, Kalyan, Bhiwandi, Panvel, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/quality-assurance-engineer/acme-services-private-limited/20028419",
+    "url": "https://www.shine.com/jobs/quality-assurance-incharge-qc-qa-quality-check/acme-services-private-limited/20210095",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-19T20:04:01Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "2ffb395c70",
+  "sig": "3ea2d5f673",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

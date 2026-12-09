@@ -1,0 +1,111 @@
+{
+ "apply_url": null,
+ "board_apply": "https://jobs.workable.com/view/okE76uxpdF64mpBPnSLHyb/remote-qa-automation-engineer-in-bengaluru-at-jove",
+ "category": "Product / SaaS",
+ "comp_potential": "unknown",
+ "company": "JoVE",
+ "company_slug": "jove",
+ "concerns": [
+  "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
+  "Also asks for: API testing, Programming",
+  "Pay not disclosed — ask for the range early"
+ ],
+ "contacts_count": 0,
+ "content_hash": "41b4dd69297b",
+ "date_quality": "exact",
+ "deadline": null,
+ "employment": "full-time",
+ "first_seen": "2026-12-09T14:45:13Z",
+ "fit": 74,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "bed7af098ee0eb",
+ "include_reason": "Automation-heavy QA (SDET)",
+ "india": {
+  "cities": [
+   "Bengaluru"
+  ],
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
+  "visa": false
+ },
+ "kind": "automation",
+ "last_verified": "2026-12-09T14:45:13Z",
+ "location": "Bengaluru, Karnataka, India (Remote)",
+ "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/736049/logo",
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2026-12-09T10:23:44Z",
+ "repost": false,
+ "requirements": [],
+ "responsibilities": [
+  "Lead & Execute the testing of our client-facing applications, internal tools, and backend APIs to identify deficiencies to ensure quality expectations are met.",
+  "Utilize and promote formal testing methodologies to contribute to a process focused on high-quality output",
+  "Build reusable workflows that use AI to propose API, contract, and browser tests from OpenAPI specifications, acceptance criteria, and code changes.",
+  "Validate generated tests against expected behavior, including failure paths and permission boundaries. Make the tests repeatable in CI with reliable assertions and controlled test data.",
+  "Build API contract tests that catch changes that could break downstream services before merge.",
+  "Give developers the fixtures, test data, and examples they need to add and maintain tests alongside their code.",
+  "Maintain critical Playwright smoke and regression suites. Diagnose flaky tests and improve CI runtime and failure reporting."
+ ],
+ "salary": {
+  "state": "unavailable"
+ },
+ "scores": {
+  "ai": 62,
+  "comp": 60,
+  "company": 95,
+  "location": 100,
+  "seniority": 94,
+  "skill": 47
+ },
+ "seniority": "unspecified",
+ "snippet": "JoVE is the world-leading video platform for scientific research and education. Millions of scientists, educators and students worldwide use JoVE for their research, teaching and learning. Our institutional clients comprise over 1,000 universities, colleges, and biopharma companies, including leaders such as Harvard, MIT, and Stanford. As a rapidly growing company, with offices in the USA, UK, Australia, and India se",
+ "source_primary": "Workable job marketplace",
+ "sources": [
+  {
+   "id": "workable",
+   "job_id": "b4e7aa4d-2eec-4163-9808-9102bc258c6e",
+   "kind": "board",
+   "name": "Workable job marketplace",
+   "posted_at": "2026-12-09T10:23:44Z",
+   "seen_at": "2026-12-09T14:45:13Z",
+   "url": "https://jobs.workable.com/view/okE76uxpdF64mpBPnSLHyb/remote-qa-automation-engineer-in-bengaluru-at-jove"
+  },
+  {
+   "id": "workable",
+   "job_id": "e18f1557-4310-4a29-a350-73dd0e0d7cc2",
+   "kind": "board",
+   "name": "Workable job marketplace",
+   "posted_at": "2026-12-09T10:23:44Z",
+   "seen_at": "2026-12-09T14:45:13Z",
+   "url": "https://jobs.workable.com/view/tRtq3wwdRaWgMAv3n3Z83J/remote-qa-automation-engineer-in-gurugram-at-jove"
+  }
+ ],
+ "specializations": [
+  "Web apps"
+ ],
+ "status": "active",
+ "tier": 1,
+ "title": "QA Automation Engineer",
+ "tools": [
+  "Regression testing",
+  "Test cases & scenarios",
+  "API testing",
+  "Test automation",
+  "Programming"
+ ],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://jobs.workable.com/view/okE76uxpdF64mpBPnSLHyb/remote-qa-automation-engineer-in-bengaluru-at-jove",
+ "why": [
+  "Already on your resume: Regression testing, Test cases & scenarios",
+  "Product / SaaS company",
+  "Asks for 3+ years — you have about 2.5",
+  "Location lists India"
+ ],
+ "work_mode": "remote",
+ "years_max": 4,
+ "years_min": 3
+}

@@ -1,0 +1,31 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-09T14:45:13Z",
+  "evidence": [
+   {
+    "detail": "Software Quality Assurance Tester — India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://himalayas.app/companies/esko/jobs/software-quality-assurance-tester?utm_source=api",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-09T14:45:13Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "5994ed0d4a",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://cdn-images.himalayas.app/baplx2u04jxfcjibw9m8hvshckdu",
+ "name": "Esko",
+ "slug": "esko",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

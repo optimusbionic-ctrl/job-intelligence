@@ -27,8 +27,8 @@
    "india": 0,
    "india_samples": [],
    "open_samples": [],
-   "remote": 65,
-   "restricted_remote": 65,
+   "remote": 64,
+   "restricted_remote": 64,
    "restricted_samples": [
     {
      "location": "San Francisco, CA, US; Remote, US",
@@ -47,22 +47,22 @@
     },
     {
      "location": "San Francisco, CA, US; Remote, US",
-     "title": "Compliance Lead",
-     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414366"
+     "title": "Content Enablement Intern 2027 (USA)",
+     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334884"
     }
    ],
    "slug": "pinterest",
-   "total": 138,
+   "total": 137,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/pinterest",
    "worldwide": 0
   },
-  "changed_at": "2026-12-09T02:12:25Z",
+  "changed_at": "2026-12-09T14:48:47Z",
   "evidence": [
    {
-    "detail": "None are located in India or open worldwide; 65 remote roles are limited to named countries",
+    "detail": "None are located in India or open worldwide; 64 remote roles are limited to named countries",
     "kind": "board",
-    "label": "All 138 open roles are in United States, Canada, Singapore, Ireland and 3 more",
+    "label": "All 137 open roles are in United States, Canada, Singapore, Ireland and 3 more",
     "url": "https://boards.greenhouse.io/pinterest",
     "weight": -3
    },
@@ -84,7 +84,7 @@
   "first_checked_at": "2026-12-09T02:12:25Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "44eee5b9e5",
+  "sig": "5e93ccf2a4",
   "summary": "No India-located roles found, but a current posting is open worldwide.",
   "verdict": "likely"
  },

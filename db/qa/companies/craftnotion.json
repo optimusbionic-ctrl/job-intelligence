@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-15T18:50:28Z",
+  "changed_at": "2026-12-09T14:45:13Z",
   "evidence": [
    {
-    "detail": "QA Tester — Hyderabad, India",
+    "detail": "QA Tester (Manikonda Jagir) — Hyderabad, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-tester/craftnotion/20072757",
+    "url": "https://www.shine.com/jobs/qa-tester-manikonda-jagir/craftnotion/20208147",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-15T18:50:28Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "30ed602c43",
+  "sig": "098a0e8c88",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

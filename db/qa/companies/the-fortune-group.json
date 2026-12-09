@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-09T14:45:13Z",
+  "evidence": [
+   {
+    "detail": "QA Tester (Shivaji Nagar) — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-tester-shivaji-nagar/the-fortune-group/20204595",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-09T14:45:13Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "869d79d85d",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "The Fortune Group",
+ "slug": "the-fortune-group",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

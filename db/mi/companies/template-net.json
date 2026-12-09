@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-09T14:48:47Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphics Designer Secunderabad (India) — Hyderabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphics-designer-secunderabad-india/template-net/20202874",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-09T14:48:47Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "333ac3b321",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Template net",
+ "slug": "template-net",
+ "tier": 3
+}

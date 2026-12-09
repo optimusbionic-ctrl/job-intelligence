@@ -1,0 +1,85 @@
+{
+ "apply_url": null,
+ "board_apply": "https://himalayas.app/companies/esko/jobs/software-quality-assurance-tester?utm_source=api",
+ "category": "Other",
+ "comp_potential": "unknown",
+ "company": "Esko",
+ "company_slug": "esko",
+ "concerns": [
+  "Mentions test automation — be ready to discuss it or show a small script",
+  "Pay not disclosed — ask for the range early"
+ ],
+ "contacts_count": 0,
+ "content_hash": "7d0483b15d95",
+ "date_quality": "exact",
+ "deadline": "2027-02-07T14:02:39Z",
+ "employment": "full-time",
+ "first_seen": "2026-12-09T14:45:13Z",
+ "fit": 71,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "e154206c375e8f",
+ "include_reason": "Manual / functional QA title",
+ "india": {
+  "cities": [],
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
+  "visa": false
+ },
+ "kind": "manual-qa",
+ "last_verified": "2026-12-09T14:45:13Z",
+ "location": "India",
+ "logo": "https://cdn-images.himalayas.app/baplx2u04jxfcjibw9m8hvshckdu",
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2026-12-09T14:02:40Z",
+ "repost": false,
+ "requirements": [],
+ "responsibilities": [],
+ "salary": {
+  "state": "unavailable"
+ },
+ "scores": {
+  "ai": 58,
+  "comp": 60,
+  "company": 66,
+  "location": 100,
+  "seniority": 84,
+  "skill": 59
+ },
+ "seniority": "unspecified",
+ "snippet": "Perform manual testing of our software:\n o Test the functionalities of the UI and make sure they work as expected\n o Run multiple inspections to evaluate the quality of our results and document them\n ▪ Create ground truths for different files and inspection types so we can expand and\n improve our automated test suites\n o You’ll manually correct the results of our inspections to create these ground truths\n ▪ Identify,",
+ "source_primary": "Himalayas",
+ "sources": [
+  {
+   "id": "himalayas",
+   "job_id": "https://himalayas.app/companies/esko/jobs/software-quality-assurance-tester",
+   "kind": "board",
+   "name": "Himalayas",
+   "posted_at": "2026-12-09T14:02:40Z",
+   "seen_at": "2026-12-09T14:45:13Z",
+   "url": "https://himalayas.app/companies/esko/jobs/software-quality-assurance-tester?utm_source=api"
+  }
+ ],
+ "specializations": [],
+ "status": "active",
+ "tier": 3,
+ "title": "Software Quality Assurance Tester",
+ "tools": [
+  "Bug reporting",
+  "Test automation"
+ ],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://himalayas.app/companies/esko/jobs/software-quality-assurance-tester?utm_source=api",
+ "why": [
+  "Manual / functional QA — the core of your resume",
+  "Already on your resume: Bug reporting",
+  "Location lists India"
+ ],
+ "work_mode": "remote",
+ "years_max": null,
+ "years_min": null
+}

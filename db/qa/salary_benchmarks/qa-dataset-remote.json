@@ -5,9 +5,9 @@
  "high": 5560439,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 1306703,
+ "low": 1278901,
  "market": "Remote (global)",
- "n": 16,
+ "n": 13,
  "retrieved_at": "2026-12-09",
  "samples": [
   {
@@ -47,15 +47,6 @@
    "url": "https://himalayas.app/companies/grupo-syntepro/jobs/analista-de-prueba-qa?utm_source=api"
   },
   {
-   "company": "AIDA Recruitment",
-   "currency": "USD",
-   "location": "Ukraine",
-   "max": 17400,
-   "min": 10800,
-   "title": "Manual QA Engineer",
-   "url": "https://himalayas.app/companies/aida-recruitment/jobs/manual-qa-engineer?utm_source=api"
-  },
-  {
    "company": "Foundry for Good",
    "currency": "PHP",
    "location": "Philippines",
@@ -63,15 +54,6 @@
    "min": 1440000,
    "title": "QA Automation & DevOps Specialist",
    "url": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist"
-  },
-  {
-   "company": "SupplyHouse.com",
-   "currency": "USD",
-   "location": "India",
-   "max": 27723,
-   "min": 18482,
-   "title": "QA Engineer",
-   "url": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api"
   },
   {
    "company": "Global App Testing",
@@ -126,15 +108,6 @@
    "min": 74000,
    "title": "Salesforce Quality Assurance, Tester",
    "url": "https://himalayas.app/companies/guidehouse/jobs/salesforce-quality-assurance-tester?utm_source=api"
-  },
-  {
-   "company": "Peraton",
-   "currency": "USD",
-   "location": "United States",
-   "max": 138000,
-   "min": 86000,
-   "title": "SAP S/4HANA Tester (TOSCA)",
-   "url": "https://himalayas.app/companies/peraton/jobs/sap-s-4hana-tester-tosca-8849885764?utm_source=api"
   },
   {
    "company": "OpenDataJobs",
