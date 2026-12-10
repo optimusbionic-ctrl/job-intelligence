@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-10T04:49:05Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphics Team Lead — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphics-team-lead/peraka-media/20205411",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-10T04:49:05Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "2a61cba1cf",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Peraka Media",
+ "slug": "peraka-media",
+ "tier": 3
+}

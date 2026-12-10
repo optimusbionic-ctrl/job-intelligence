@@ -1,14 +1,14 @@
 {
- "avg": 12649999,
+ "avg": 11116980,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 19924906,
+ "high": 19917923,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 9267398,
+ "low": 9264150,
  "market": "Remote (global)",
- "n": 11,
- "retrieved_at": "2026-12-09",
+ "n": 10,
+ "retrieved_at": "2026-12-10",
  "samples": [
   {
    "company": "Smile Digital Health",
@@ -54,15 +54,6 @@
    "min": 110000,
    "title": "Motion Designer & Video Editor",
    "url": "https://jobs.ashbyhq.com/joinpogo/982d8b87-316d-437c-92f3-6ae4bf7740b9"
-  },
-  {
-   "company": "Luma AI",
-   "currency": "USD",
-   "location": "Los Angeles, CA (United States)",
-   "max": 147000,
-   "min": 126000,
-   "title": "Editor + Motion Graphics",
-   "url": "https://jobs.ashbyhq.com/lumaai/6e7d4b86-b359-43a7-bd75-c9efce10d5ad"
   },
   {
    "company": "Render",
