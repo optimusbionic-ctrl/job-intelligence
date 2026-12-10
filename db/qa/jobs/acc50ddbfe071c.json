@@ -1,23 +1,24 @@
 {
- "apply_url": "https://apply.workable.com/keywords-intl1/jobs/view/32B10AE4F9.md",
- "board_apply": null,
+ "apply_url": null,
+ "board_apply": "https://jobs.workable.com/view/shTbjLZJmMmfgC8XBQkCG2/video-game-tester---gurgaon-in-gurgaon-at-keywords-studios",
  "category": "Game services / QA",
  "comp_potential": "unknown",
  "company": "Keywords Studios",
  "company_slug": "keywords-studios",
  "concerns": [
+  "Also asks for: ISTQB",
   "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
   "Game services / QA company (client projects)",
-  "Full description not available from this source"
+  "Contract role"
  ],
  "contacts_count": 1,
- "content_hash": "300585dfbc0a",
- "date_quality": "unknown",
+ "content_hash": "d3d6d3106fde",
+ "date_quality": "exact",
  "deadline": null,
- "employment": "full-time",
+ "employment": "contract",
  "first_seen": "2026-11-03T18:50:05Z",
- "fit": 78,
+ "fit": 85,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -33,113 +34,77 @@
   "visa": false
  },
  "kind": "game-tester",
- "last_verified": "2026-11-30T01:14:23Z",
- "location": "Gurgaon, India",
- "logo": null,
+ "last_verified": "2026-12-10T22:28:14Z",
+ "location": "Gurgaon, Haryana, India",
+ "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/239938/logo",
  "needs_review": false,
- "official": true,
- "posted_at": null,
+ "official": false,
+ "posted_at": "2026-12-10T13:25:44Z",
  "repost": false,
- "requirements": [],
- "responsibilities": [],
+ "requirements": [
+  "Test and report issues using JIRA, an issue tracking system used by the company.",
+  "Work with the production team on prioritizing the issues.",
+  "Work closely with product team and designers to understand requirements for quality assurance.",
+  "Work independently with minimum guidance.",
+  "Video game enthusiast with a knack for finding bugs.",
+  "Work as member of team assigned to a project for testing a specific game.",
+  "Execute and update Test cases assigned as per instructions and timelines."
+ ],
+ "responsibilities": [
+  "Review game design and requirements documents and develop test plans.",
+  "Test and report issues using JIRA, an issue tracking system used by the company.",
+  "Work with the production team on prioritizing the issues.",
+  "Work closely with product team and designers to understand requirements for quality assurance.",
+  "Work independently with minimum guidance.",
+  "Video game enthusiast with a knack for finding bugs.",
+  "Work as member of team assigned to a project for testing a specific game."
+ ],
  "salary": {
   "state": "unavailable"
  },
  "scores": {
-  "ai": 55,
+  "ai": 90,
   "comp": 60,
   "company": 96,
   "location": 60,
   "seniority": 84,
-  "skill": 86
+  "skill": 99
  },
  "seniority": "unspecified",
- "snippet": "",
- "source_primary": "Workable",
+ "snippet": "Behind every great game is a team powering the quest. Keywords Studios partners with the world’s leading game developers to create, test, and support incredible gaming experiences for players everywhere. We are looking for game testers to help us fulfill that quest, and we can do it together! \n\nAction Required: Join us as a Video Game Tester!\n\nYou will be searching for bugs by playing pre-release and live op’s video ",
+ "source_primary": "Workable job marketplace",
  "sources": [
   {
    "id": "workable",
-   "job_id": "https://apply.workable.com/keywords-intl1/jobs/view/32B10AE4F9.md",
-   "kind": "search",
-   "name": "Workable",
-   "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
-   "url": "https://apply.workable.com/keywords-intl1/jobs/view/32B10AE4F9.md"
-  },
-  {
-   "id": "workable",
-   "job_id": "https://apply.workable.com/keywords-intl1/jobs/view/32B10AE4F9",
-   "kind": "search",
-   "name": "Workable (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
-   "url": "https://apply.workable.com/keywords-intl1/jobs/view/32B10AE4F9"
-  },
-  {
-   "id": "workable",
-   "job_id": "https://apply.workable.com/keywords-intl1/jobs/view/5ED9F71BC6.md",
-   "kind": "search",
-   "name": "Workable (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
-   "url": "https://apply.workable.com/keywords-intl1/jobs/view/5ED9F71BC6.md"
-  },
-  {
-   "id": "workable",
-   "job_id": "https://apply.workable.com/keywords-intl1/jobs/view/5ED9F71BC6",
-   "kind": "search",
-   "name": "Workable (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
-   "url": "https://apply.workable.com/keywords-intl1/jobs/view/5ED9F71BC6"
-  },
-  {
-   "id": "web",
-   "job_id": "https://hitmarker.net/jobs/keywords-studios-video-game-tester-gurgaon-4500183",
-   "kind": "search",
-   "name": "Web (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
-   "url": "https://hitmarker.net/jobs/keywords-studios-video-game-tester-gurgaon-4500183"
-  },
-  {
-   "id": "web",
-   "job_id": "https://startup.jobs/video-game-tester-bengaluru-keywords-studios-8645484",
-   "kind": "search",
-   "name": "Web (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
-   "url": "https://startup.jobs/video-game-tester-bengaluru-keywords-studios-8645484"
-  },
-  {
-   "id": "web",
-   "job_id": "https://startup.jobs/video-game-tester-gurgaon-keywords-studios-8645485",
-   "kind": "search",
-   "name": "Web (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
-   "url": "https://startup.jobs/video-game-tester-gurgaon-keywords-studios-8645485"
-  },
-  {
-   "id": "web",
-   "job_id": "https://jobs.workable.com/jobs/a739bbc3-e976-4548-8cba-081757c4f13d.md",
-   "kind": "search",
-   "name": "Web (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-11-30T01:14:23Z",
-   "url": "https://jobs.workable.com/jobs/a739bbc3-e976-4548-8cba-081757c4f13d.md"
+   "job_id": "d4e90b87-bb94-4fcf-bd7b-fa9f40a14e39",
+   "kind": "board",
+   "name": "Workable job marketplace",
+   "posted_at": "2026-12-10T13:25:44Z",
+   "seen_at": "2026-12-10T22:28:14Z",
+   "url": "https://jobs.workable.com/view/shTbjLZJmMmfgC8XBQkCG2/video-game-tester---gurgaon-in-gurgaon-at-keywords-studios"
   }
  ],
- "specializations": [],
- "status": "verified",
+ "specializations": [
+  "iOS",
+  "Windows / PC",
+  "Steam / PC games"
+ ],
+ "status": "active",
  "tier": 2,
  "title": "Video Game Tester - Gurgaon",
- "tools": [],
+ "tools": [
+  "Gameplay testing",
+  "Test cases & scenarios",
+  "Jira",
+  "ISTQB"
+ ],
  "track": "game",
  "updated_at": null,
- "url": "https://apply.workable.com/keywords-intl1/jobs/view/32B10AE4F9.md",
+ "url": "https://jobs.workable.com/view/shTbjLZJmMmfgC8XBQkCG2/video-game-tester---gurgaon-in-gurgaon-at-keywords-studios",
  "why": [
   "Game tester role — matches your game QA work at Webmobril and Golden Horde",
+  "Already on your resume: Gameplay testing, Test cases & scenarios, Jira",
+  "Platforms you test on: iOS, Windows / PC, Steam / PC games",
   "Location lists India"
  ],
  "work_mode": "onsite",

@@ -1,0 +1,30 @@
+{
+ "category": "Recruiter (client not named)",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-10T22:28:14Z",
+  "evidence": [
+   {
+    "detail": "Manual Tester - Manual Testing, Regression Testing, SQL — Delhi, Gurugram, Noida, Faridabad, Ghaziabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/manual-tester-manual-testing-regression-testing-sql/consultbae-india-private-limited/20212788",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-10T22:28:14Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "dd83caad3b",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "CONSULTBAE INDIA PRIVATE LIMITED",
+ "slug": "consultbae-india-private-limited",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

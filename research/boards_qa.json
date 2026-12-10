@@ -41,17 +41,17 @@
 },
 "aceitcareers": {
 "board": null,
-"checked_at": "2026-11-17T14:19:36+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Ace IT Careers"
 },
 "acetglobal": {
 "board": null,
-"checked_at": "2026-11-17T17:37:23+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "ACET Global"
 },
 "acmeservicesprivatelimited": {
 "board": null,
-"checked_at": "2026-11-19T20:55:36+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Acme Services Private Limited"
 },
 "activision": {
@@ -71,7 +71,7 @@
 },
 "adwebtechnologiesprivatelimited": {
 "board": null,
-"checked_at": "2026-11-17T17:37:23+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "ADWEB TECHNOLOGIES PRIVATE LIMITED"
 },
 "adypu": {
@@ -91,7 +91,7 @@
 },
 "agiletechnology": {
 "board": null,
-"checked_at": "2026-11-19T20:55:36+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Agile Technology"
 },
 "agilewatersconsulting": {
@@ -373,7 +373,7 @@
 },
 "binated": {
 "board": null,
-"checked_at": "2026-11-17T14:19:36+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Binated"
 },
 "birlasoft": {
@@ -418,7 +418,7 @@
 },
 "bootupnexwareprivatelimited": {
 "board": null,
-"checked_at": "2026-11-19T20:55:36+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Bootup Nexware Private Limited"
 },
 "botcodingpvtltd": {
@@ -435,6 +435,11 @@
 "board": null,
 "checked_at": "2026-11-17T16:35:14+00:00",
 "name": "Brained (AIAB Ventures Pvt Ltd)"
+},
+"brandstrekcreativesllp": {
+"board": null,
+"checked_at": "2026-12-10T22:26:28+00:00",
+"name": "Brandstrek Creatives LLP"
 },
 "browserstack": {
 "board": null,
@@ -545,7 +550,7 @@
 },
 "cittasolutions": {
 "board": null,
-"checked_at": "2026-11-17T15:29:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Citta Solutions"
 },
 "ckplconsultingkrewprivatelimited": {
@@ -628,8 +633,12 @@
 "name": "Commit"
 },
 "confidential": {
-"board": null,
-"checked_at": "2026-11-17T17:37:23+00:00",
+"board": {
+"jobs": 1,
+"slug": "confidential",
+"type": "ashby"
+},
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "confidential"
 },
 "conviction": {
@@ -649,7 +658,7 @@
 },
 "corporatehuntprivatelimited": {
 "board": null,
-"checked_at": "2026-11-17T12:49:27+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "CORPORATEHUNT PRIVATE LIMITED"
 },
 "countlessservicesprivatelimited": {
@@ -702,14 +711,19 @@
 "checked_at": "2026-11-17T15:29:28+00:00",
 "name": "Crest IT Consulting"
 },
+"crewlia": {
+"board": null,
+"checked_at": "2026-12-10T22:26:28+00:00",
+"name": "Crewlia"
+},
 "croyanceexecutivesearchpvtltd": {
 "board": null,
-"checked_at": "2026-11-19T11:04:53+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Croyance Executive Search Pvt. Ltd."
 },
 "cscoracletest": {
 "board": null,
-"checked_at": "2026-11-17T12:37:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "CSC - Oracle TEST"
 },
 "cxm": {
@@ -784,7 +798,7 @@
 },
 "deqode": {
 "board": null,
-"checked_at": "2026-11-17T12:49:27+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Deqode"
 },
 "dextoraaieducationprivatelimited": {
@@ -804,7 +818,7 @@
 },
 "dmacqsoftware": {
 "board": null,
-"checked_at": "2026-11-17T16:35:14+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Dmacq Software"
 },
 "draftkings": {
@@ -866,6 +880,11 @@
 "board": null,
 "checked_at": "2026-11-30T23:12:38+00:00",
 "name": "E4 Software Services"
+},
+"eaglenetrarealestatetechnologies": {
+"board": null,
+"checked_at": "2026-12-10T22:26:28+00:00",
+"name": "Eagle Netra Real Estate Technologies"
 },
 "easycaterservicesplatformpvtltd": {
 "board": null,
@@ -1017,7 +1036,7 @@
 },
 "finacussolutions": {
 "board": null,
-"checked_at": "2026-11-17T16:35:14+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Finacus Solutions"
 },
 "fintradesolutions": {
@@ -1027,7 +1046,7 @@
 },
 "firstcreditites": {
 "board": null,
-"checked_at": "2026-11-19T20:55:36+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "First Credit ITES"
 },
 "fivefeedlearningsolutionspvtltd": {
@@ -1072,7 +1091,7 @@
 },
 "fortune4technologies": {
 "board": null,
-"checked_at": "2026-11-18T14:30:11+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Fortune4 Technologies"
 },
 "fountane": {
@@ -1102,7 +1121,7 @@
 },
 "fundcount": {
 "board": null,
-"checked_at": "2026-11-17T15:29:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "FundCount"
 },
 "fusemachines": {
@@ -1112,7 +1131,7 @@
 },
 "galentictechnologies": {
 "board": null,
-"checked_at": "2026-11-17T14:19:36+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Galentic Technologies"
 },
 "galentictechnologiesprivatelimited": {
@@ -1245,7 +1264,7 @@
 },
 "guardiansinfotechllc": {
 "board": null,
-"checked_at": "2026-11-17T12:28:17+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Guardians Infotech LLC"
 },
 "haptik": {
@@ -1262,6 +1281,11 @@
 "board": null,
 "checked_at": "2026-12-10T05:41:17+00:00",
 "name": "HARJAI COMPUTERS PRIVATE LIMITED"
+},
+"harryinternationalprivatelimited": {
+"board": null,
+"checked_at": "2026-12-10T22:26:28+00:00",
+"name": "HARRY INTERNATIONAL PRIVATE LIMITED"
 },
 "hawksensebusinesssolutionpvtltd": {
 "board": null,
@@ -1345,7 +1369,7 @@
 },
 "huzzle": {
 "board": null,
-"checked_at": "2026-11-17T14:19:36+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Huzzle"
 },
 "idfy": {
@@ -1355,7 +1379,7 @@
 },
 "igloo": {
 "board": null,
-"checked_at": "2026-11-17T15:29:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Igloo"
 },
 "immutable": {
@@ -1474,7 +1498,7 @@
 },
 "intrianthrservicesllp": {
 "board": null,
-"checked_at": "2026-11-19T20:55:36+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "INTRIANT HR SERVICES LLP"
 },
 "inverxpvtltd": {
@@ -1597,7 +1621,7 @@
 },
 "kdci": {
 "board": null,
-"checked_at": "2026-11-17T16:35:14+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "KDCI"
 },
 "kenshohrsolutions": {
@@ -1766,7 +1790,7 @@
 },
 "marcopololearning": {
 "board": null,
-"checked_at": "2026-11-17T17:37:23+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "MarcoPolo Learning"
 },
 "marketnode": {
@@ -1925,7 +1949,7 @@
 },
 "navtor": {
 "board": null,
-"checked_at": "2026-11-17T15:29:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Navtor"
 },
 "nazara": {
@@ -2009,7 +2033,7 @@
 },
 "nihayayurvedic": {
 "board": null,
-"checked_at": "2026-11-17T17:37:23+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "NIHAY Ayurvedic"
 },
 "nobroker": {
@@ -2049,7 +2073,7 @@
 },
 "olbuz": {
 "board": null,
-"checked_at": "2026-11-17T14:19:36+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "olbuz"
 },
 "olyntrixconsultancyprivatelimited": {
@@ -2079,7 +2103,7 @@
 },
 "orcapodconsultingservices": {
 "board": null,
-"checked_at": "2026-11-17T17:37:23+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Orcapod Consulting Services"
 },
 "origin": {
@@ -2089,12 +2113,12 @@
 },
 "ornatesoftwaresolutions": {
 "board": null,
-"checked_at": "2026-11-17T12:37:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Ornate Software Solutions"
 },
 "osourceindia": {
 "board": null,
-"checked_at": "2026-11-17T16:35:14+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Osource India"
 },
 "paperplane": {
@@ -2104,12 +2128,12 @@
 },
 "parexel": {
 "board": null,
-"checked_at": "2026-11-17T14:19:36+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Parexel"
 },
 "patrasolutions": {
 "board": null,
-"checked_at": "2026-11-17T15:29:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Patra Solutions"
 },
 "pavago": {
@@ -2379,7 +2403,7 @@
 },
 "raftlabs": {
 "board": null,
-"checked_at": "2026-11-17T12:49:27+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "RaftLabs"
 },
 "rategain": {
@@ -2399,7 +2423,7 @@
 },
 "recognized": {
 "board": null,
-"checked_at": "2026-11-17T12:49:27+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Recognized"
 },
 "recro": {
@@ -2448,7 +2472,7 @@
 },
 "renderedideas": {
 "board": null,
-"checked_at": "2026-11-17T12:37:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "rendered ideas"
 },
 "rentokil": {
@@ -2550,6 +2574,11 @@
 "checked_at": "2026-11-17T14:19:36+00:00",
 "name": "Saarthi"
 },
+"sahasyaglobalsolutionsprivatelimited": {
+"board": null,
+"checked_at": "2026-12-10T22:26:28+00:00",
+"name": "Sahasya Global Solutions Private Limited"
+},
 "saiplacement": {
 "board": null,
 "checked_at": "2026-11-19T20:55:36+00:00",
@@ -2572,7 +2601,7 @@
 },
 "sartheeconsultancy": {
 "board": null,
-"checked_at": "2026-11-17T12:37:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Sarthee Consultancy"
 },
 "sarvhrsolutionpvtltd": {
@@ -2642,12 +2671,12 @@
 },
 "shrihrconsultants": {
 "board": null,
-"checked_at": "2026-11-17T17:37:23+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Shri H R Consultants"
 },
 "shurutechnologiesprivatelimited": {
 "board": null,
-"checked_at": "2026-11-17T12:37:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Shuru Technologies Private Limited"
 },
 "side": {
@@ -2786,7 +2815,7 @@
 },
 "stratacent": {
 "board": null,
-"checked_at": "2026-11-17T16:35:14+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Stratacent"
 },
 "studynow": {
@@ -2831,7 +2860,7 @@
 },
 "swordedgecommercial": {
 "board": null,
-"checked_at": "2026-11-17T15:29:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Sword Edge Commercial"
 },
 "sydlifeai": {
@@ -2886,12 +2915,12 @@
 },
 "talentpace": {
 "board": null,
-"checked_at": "2026-11-17T17:37:23+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Talentpace"
 },
 "talentstocksolutions": {
 "board": null,
-"checked_at": "2026-11-17T12:49:27+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Talent Stock Solutions"
 },
 "talentzodelhi": {
@@ -2926,7 +2955,7 @@
 },
 "techbizglobal": {
 "board": null,
-"checked_at": "2026-11-17T14:19:36+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "TechBiz Global"
 },
 "technicolorgames": {
@@ -2941,7 +2970,7 @@
 },
 "tekskills": {
 "board": null,
-"checked_at": "2026-11-17T16:35:14+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Tekskills"
 },
 "tekskillsinc": {
@@ -2953,6 +2982,11 @@
 "board": null,
 "checked_at": "2026-12-09T02:08:25+00:00",
 "name": "Tencent"
+},
+"tensorpass": {
+"board": null,
+"checked_at": "2026-12-10T22:26:28+00:00",
+"name": "TensorPass"
 },
 "testronic": {
 "board": null,
@@ -2991,13 +3025,18 @@
 },
 "theglove": {
 "board": null,
-"checked_at": "2026-11-17T12:37:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "The Glove"
 },
 "thepaperkitecompany": {
 "board": null,
 "checked_at": "2026-11-17T12:37:28+00:00",
 "name": "The Paper Kite Company"
+},
+"therealplacements": {
+"board": null,
+"checked_at": "2026-12-10T22:26:28+00:00",
+"name": "THE REAL PLACEMENTS"
 },
 "thomsuninfocarellp": {
 "board": null,
@@ -3075,7 +3114,7 @@
 },
 "trigentsoftwareprivate": {
 "board": null,
-"checked_at": "2026-11-17T14:19:36+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "TRIGENT SOFTWARE PRIVATE"
 },
 "truetechprofessionals": {
@@ -3127,6 +3166,11 @@
 "checked_at": "2026-11-17T17:37:23+00:00",
 "name": "UIS Digital"
 },
+"uniathena": {
+"board": null,
+"checked_at": "2026-12-10T22:26:28+00:00",
+"name": "UniAthena"
+},
 "unisongroup": {
 "board": null,
 "checked_at": "2026-11-17T12:49:27+00:00",
@@ -3164,7 +3208,7 @@
 },
 "ushtateconsultancyservicesllp": {
 "board": null,
-"checked_at": "2026-11-17T16:35:14+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "USHTA TE CONSULTANCY SERVICES LLP"
 },
 "uvation": {
@@ -3273,7 +3317,7 @@
 },
 "welocalize": {
 "board": null,
-"checked_at": "2026-11-17T15:29:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Welocalize"
 },
 "weloglobal": {
@@ -3317,7 +3361,7 @@
 },
 "wissentechnology": {
 "board": null,
-"checked_at": "2026-11-17T12:37:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Wissen Technology"
 },
 "wooga": {
@@ -3361,7 +3405,7 @@
 },
 "xperteeztechnology": {
 "board": null,
-"checked_at": "2026-11-17T12:37:28+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "Xperteez Technology"
 },
 "xpertssolutions": {
@@ -3371,7 +3415,7 @@
 },
 "yallaplay": {
 "board": null,
-"checked_at": "2026-11-17T17:37:23+00:00",
+"checked_at": "2026-12-10T22:26:28+00:00",
 "name": "YallaPlay"
 },
 "youtrip": {

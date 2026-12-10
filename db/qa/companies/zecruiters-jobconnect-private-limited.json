@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-23T23:27:04Z",
+  "changed_at": "2026-12-10T22:28:14Z",
   "evidence": [
    {
-    "detail": "Full-Stack Scientific Software Developer Plus QA Engineer — Pune, India",
+    "detail": "QA Engineer - API, IOT — Pune, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/full-stack-scientific-software-developer-plus-qa-engineer/zecruiters-jobconnect-private-limited/19901295",
+    "url": "https://www.shine.com/jobs/qa-engineer-api-iot/zecruiters-jobconnect-private-limited/20213343",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-23T14:44:10Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "47ea47f99e",
+  "sig": "89b6edddb2",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

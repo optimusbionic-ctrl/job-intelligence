@@ -1,103 +1,27 @@
 {
- "ats": {
-  "slug": "jobgether",
-  "type": "lever"
- },
- "category": "Other",
+ "category": "Agency / studio",
  "classification": "Inferred from job description",
  "india_hiring": {
-  "board": {
-   "apac": 0,
-   "countries": [
-    "United States",
-    "Brazil",
-    "Canada",
-    "Germany",
-    "Switzerland",
-    "United Kingdom",
-    "France",
-    "Spain"
-   ],
-   "india": 107,
-   "india_samples": [
-    {
-     "location": "India",
-     "title": "Account Manager",
-     "url": "https://jobs.lever.co/jobgether/acc2ca36-9b67-4452-b906-47800ad7219a"
-    },
-    {
-     "location": "India",
-     "title": "Account Manager-BFSI/Auto/Industrial/Defence/Public sector/HC",
-     "url": "https://jobs.lever.co/jobgether/799acc46-a42b-4e3e-954b-bda717361e16"
-    },
-    {
-     "location": "India",
-     "title": "Architect/ Senior Architect-Backend",
-     "url": "https://jobs.lever.co/jobgether/d26a1438-31ad-4cd7-a38a-9bdf581530a7"
-    },
-    {
-     "location": "India",
-     "title": "Art Manager (Creative Services)",
-     "url": "https://jobs.lever.co/jobgether/9413bd2f-63e8-4b75-bd31-2b0527a4672c"
-    }
-   ],
-   "open_samples": [],
-   "remote": 3558,
-   "restricted_remote": 3451,
-   "restricted_samples": [
-    {
-     "location": "Nigeria",
-     "title": "(English C1) Senior Full Stack Developer",
-     "url": "https://jobs.lever.co/jobgether/26031c74-e631-4c16-808a-47c4c14f60a3"
-    },
-    {
-     "location": "Turkey",
-     "title": "(English C1) Senior Full Stack Developer",
-     "url": "https://jobs.lever.co/jobgether/58fec703-e7a8-4d9c-bd29-e0093978e31d"
-    },
-    {
-     "location": "Spain",
-     "title": "(English C1) Senior Full Stack Developer",
-     "url": "https://jobs.lever.co/jobgether/59d17fe9-0dae-44aa-bb57-ee84e7e0580c"
-    },
-    {
-     "location": "Denmark",
-     "title": "(English C1) Senior Full Stack Developer",
-     "url": "https://jobs.lever.co/jobgether/a0be7b01-a98c-43b3-ac50-d1026804f2eb"
-    }
-   ],
-   "slug": "jobgether",
-   "total": 3558,
-   "type": "lever",
-   "url": "https://jobs.lever.co/jobgether",
-   "worldwide": 0
-  },
-  "changed_at": "2026-11-30T20:52:16Z",
+  "board": null,
+  "changed_at": "2026-12-10T22:30:41Z",
   "evidence": [
    {
-    "detail": "Account Manager (India); Account Manager-BFSI/Auto/Industrial/Defence/Public sector/HC (India); Architect/ Senior Architect-Backend (India)",
-    "kind": "board",
-    "label": "107 of 3558 open roles are located in India",
-    "url": "https://jobs.lever.co/jobgether",
-    "weight": 5
-   },
-   {
-    "detail": "Lead Motion Graphics Artist (Localisation & Adaptation) — All India",
+    "detail": "2D UI Motion Designer / Spine Animator — India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/lead-motion-graphics-artist-localisation-adaptation/jobgether/19961668",
+    "url": "https://jobs.lever.co/jobgether/407c6e4b-20d5-4f3f-9ba9-78022d94a35a",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-19T20:06:27Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "71534042b5",
-  "summary": "107 of 3558 open roles are located in India.",
+  "sig": "823028a746",
+  "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "Jobgether",
  "slug": "jobgether",
- "tier": 3
+ "tier": 2
 }

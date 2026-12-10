@@ -16,7 +16,7 @@
    "apac": 0,
    "countries": [
     "United States",
-    "France",
+    "Malaysia",
     "Netherlands"
    ],
    "india": 0,
@@ -33,16 +33,16 @@
      "url": "https://job-boards.greenhouse.io/testlio/jobs/6953297"
     }
    ],
-   "remote": 1,
+   "remote": 0,
    "restricted_remote": 0,
    "restricted_samples": [],
    "slug": "testlio",
-   "total": 8,
+   "total": 7,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/testlio",
    "worldwide": 2
   },
-  "changed_at": "2026-12-10T05:43:11Z",
+  "changed_at": "2026-12-10T22:28:14Z",
   "evidence": [
    {
     "detail": "QA Analyst (Future Roles) (Global); QA Tester (Future Roles) (Global)",
@@ -62,7 +62,7 @@
   "first_checked_at": "2026-11-05T06:45:35Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "4f6eb85feb",
+  "sig": "11ce465944",
   "summary": "No India-located roles found, but 2 open roles are open worldwide or to APAC.",
   "verdict": "likely"
  },

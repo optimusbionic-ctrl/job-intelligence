@@ -1,0 +1,76 @@
+{
+ "ats": {
+  "slug": "banyansoftware",
+  "type": "greenhouse"
+ },
+ "category": "Product / SaaS",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": {
+   "apac": 0,
+   "countries": [
+    "United States",
+    "Canada",
+    "United Kingdom",
+    "Germany",
+    "Belgium",
+    "Netherlands",
+    "Australia",
+    "France"
+   ],
+   "india": 0,
+   "india_samples": [],
+   "open_samples": [],
+   "remote": 2,
+   "restricted_remote": 2,
+   "restricted_samples": [
+    {
+     "location": "Belgium; Germany; Netherlands; Remote - UK",
+     "title": "Forward Deployed Engineer",
+     "url": "https://job-boards.greenhouse.io/banyansoftware/jobs/5056439007"
+    },
+    {
+     "location": "Remote - Germany",
+     "title": "Head of MarTech & Growth",
+     "url": "https://job-boards.greenhouse.io/banyansoftware/jobs/5259996007"
+    }
+   ],
+   "slug": "banyansoftware",
+   "total": 45,
+   "type": "greenhouse",
+   "url": "https://boards.greenhouse.io/banyansoftware",
+   "worldwide": 0
+  },
+  "changed_at": "2026-12-10T22:28:14Z",
+  "evidence": [
+   {
+    "detail": "Software Development Engineer in Test II — India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://himalayas.app/companies/grovebybanyan/jobs/software-development-engineer-in-test-ii?utm_source=api",
+    "weight": 5
+   },
+   {
+    "detail": "None are located in India or open worldwide; 2 remote roles are limited to named countries",
+    "kind": "board",
+    "label": "All 45 open roles are in United States, Canada, United Kingdom, Germany and 4 more",
+    "url": "https://boards.greenhouse.io/banyansoftware",
+    "weight": -3
+   }
+  ],
+  "first_checked_at": "2026-12-10T22:28:14Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "5151619c54",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://cdn-images.himalayas.app/9u0avste2ljg4nbig2shxpybc63x",
+ "name": "Banyan Software",
+ "slug": "banyan-software",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}

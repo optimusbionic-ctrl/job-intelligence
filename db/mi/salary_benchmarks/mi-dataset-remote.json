@@ -5,11 +5,20 @@
  "high": 19917923,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 9264150,
+ "low": 8893584,
  "market": "Remote (global)",
- "n": 10,
+ "n": 11,
  "retrieved_at": "2026-12-10",
  "samples": [
+  {
+   "company": "GoFasti",
+   "currency": "USD",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+   "max": 45600,
+   "min": 33600,
+   "title": "1212 - Motion Graphics Designer",
+   "url": "https://himalayas.app/companies/gofasti/jobs/1212-motion-graphics-designer?utm_source=api"
+  },
   {
    "company": "Smile Digital Health",
    "currency": "CAD",
@@ -59,9 +68,9 @@
    "company": "Render",
    "currency": "USD",
    "location": "Remote: United States",
-   "max": 194000,
-   "min": 158000,
-   "title": "Brand Designer",
+   "max": 207000,
+   "min": 169000,
+   "title": "Senior Brand Designer",
    "url": "https://jobs.ashbyhq.com/render/e95722d4-2c08-42d7-840c-3f718cb515fd"
   },
   {

@@ -21,7 +21,7 @@
 },
 "88digital": {
 "board": null,
-"checked_at": "2026-11-19T20:58:03+00:00",
+"checked_at": "2026-12-10T22:30:20+00:00",
 "name": "88 Digital"
 },
 "a2digital": {
@@ -86,7 +86,7 @@
 },
 "alkatefitsolutionscalicut": {
 "board": null,
-"checked_at": "2026-11-19T20:58:03+00:00",
+"checked_at": "2026-12-10T22:30:20+00:00",
 "name": "Al katef IT solutions Calicut"
 },
 "allfeams": {
@@ -638,7 +638,7 @@
 },
 "digivyer": {
 "board": null,
-"checked_at": "2026-11-19T20:58:03+00:00",
+"checked_at": "2026-12-10T22:30:20+00:00",
 "name": "Digivyer"
 },
 "disprz": {
@@ -941,7 +941,7 @@
 },
 "hiteshiinfotechpvtltd": {
 "board": null,
-"checked_at": "2026-11-19T20:58:03+00:00",
+"checked_at": "2026-12-10T22:30:20+00:00",
 "name": "hiteshi infotech pvt. ltd."
 },
 "hmxmedia": {
@@ -1050,7 +1050,7 @@
 },
 "inlandindia": {
 "board": null,
-"checked_at": "2026-11-19T20:58:03+00:00",
+"checked_at": "2026-12-10T22:30:20+00:00",
 "name": "inland india"
 },
 "innogenx": {
@@ -1134,13 +1134,17 @@
 "name": "Jitter"
 },
 "jobgether": {
-"board": null,
-"checked_at": "2026-11-19T20:58:03+00:00",
+"board": {
+"jobs": 50,
+"slug": "jobgether",
+"type": "lever"
+},
+"checked_at": "2026-12-10T22:30:20+00:00",
 "name": "Jobgether"
 },
 "jobrapido": {
 "board": null,
-"checked_at": "2026-11-19T20:58:03+00:00",
+"checked_at": "2026-12-10T22:30:20+00:00",
 "name": "Jobrapido"
 },
 "jupitermoney": {
@@ -1155,7 +1159,7 @@
 },
 "kairosmedia": {
 "board": null,
-"checked_at": "2026-11-19T20:58:03+00:00",
+"checked_at": "2026-12-10T22:30:20+00:00",
 "name": "Kairos Media"
 },
 "kajabi": {
@@ -1257,7 +1261,7 @@
 },
 "laqshyaliveexperiences": {
 "board": null,
-"checked_at": "2026-11-19T20:58:03+00:00",
+"checked_at": "2026-12-10T22:30:20+00:00",
 "name": "Laqshya Live Experiences"
 },
 "launch3d": {
@@ -1719,7 +1723,7 @@
 },
 "phase1eventsandexperiences": {
 "board": null,
-"checked_at": "2026-11-19T20:58:03+00:00",
+"checked_at": "2026-12-10T22:30:20+00:00",
 "name": "Phase 1 Events and Experiences"
 },
 "phonepe": {
@@ -2060,7 +2064,7 @@
 },
 "servotechpowersystems": {
 "board": null,
-"checked_at": "2026-11-19T20:58:03+00:00",
+"checked_at": "2026-12-10T22:30:20+00:00",
 "name": "Servotech Power Systems"
 },
 "setucomstudio": {
@@ -2232,7 +2236,7 @@
 },
 "tag": {
 "board": null,
-"checked_at": "2026-11-19T20:58:03+00:00",
+"checked_at": "2026-12-10T22:30:20+00:00",
 "name": "Tag"
 },
 "tagbinservices": {
@@ -2286,7 +2290,7 @@
 },
 "techplek": {
 "board": null,
-"checked_at": "2026-11-19T07:23:17+00:00",
+"checked_at": "2026-12-10T22:30:20+00:00",
 "name": "Techplek"
 },
 "techvantagesoftware": {
