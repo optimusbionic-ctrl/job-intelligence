@@ -1,0 +1,30 @@
+{
+ "category": "Recruiter (client not named)",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-10T05:43:11Z",
+  "evidence": [
+   {
+    "detail": "Quality Assurance Engineer - QA, QC — Gandhinagar, Bharuch, Ankleshwar, Jamnagar, Bhuj, Gandhidham, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/quality-assurance-engineer-qa-qc/the-real-placements/20212020",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-10T05:43:11Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "b5a1d3e039",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "THE REAL PLACEMENTS",
+ "slug": "the-real-placements",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

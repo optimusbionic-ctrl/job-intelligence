@@ -1,0 +1,105 @@
+{
+ "apply_url": null,
+ "board_apply": "https://himalayas.app/companies/tensorpass/jobs/release-and-quality-engineer?utm_source=api",
+ "category": "Product / SaaS",
+ "comp_potential": "unknown",
+ "company": "TensorPass",
+ "company_slug": "tensorpass",
+ "concerns": [
+  "Mentions test automation — be ready to discuss it or show a small script",
+  "Also asks for: Programming",
+  "Pay not disclosed — ask for the range early"
+ ],
+ "contacts_count": 0,
+ "content_hash": "2947525945cb",
+ "date_quality": "exact",
+ "deadline": "2027-01-08T12:07:58Z",
+ "employment": "full-time",
+ "first_seen": "2026-12-10T05:43:11Z",
+ "fit": 82,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "a6c9b19e90661d",
+ "include_reason": "QA / test engineer title",
+ "india": {
+  "cities": [],
+  "company": "likely",
+  "reason": "Worldwide remote",
+  "status": "likely",
+  "visa": false
+ },
+ "kind": "qa-engineer",
+ "last_verified": "2026-12-10T05:43:11Z",
+ "location": "Worldwide",
+ "logo": "https://cdn-images.himalayas.app/8cllaqbfqcfh9mquo7wt5u49rprh",
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2026-12-09T23:11:26Z",
+ "repost": false,
+ "requirements": [
+  "You read TypeScript, Swift or Kotlin."
+ ],
+ "responsibilities": [
+  "Own the release of AI Wallet and the TensorPass app to every store.",
+  "Own the store listings, their screenshots and their privacy declarations.",
+  "Own the end to end tests across Chrome, Firefox, Safari, iPhone and Android.",
+  "Make our builds reproducible from a tag, and publish how anyone checks them.",
+  "Answer store reviewers and follow each store's rules as they change.",
+  "Cut the time from a merged change to a release live in every store."
+ ],
+ "salary": {
+  "context_benchmark": "qa-dataset-remote",
+  "state": "unavailable"
+ },
+ "scores": {
+  "ai": 84,
+  "comp": 60,
+  "company": 95,
+  "location": 86,
+  "seniority": 84,
+  "skill": 79
+ },
+ "seniority": "unspecified",
+ "snippet": "About TensorPass\n Millions of people pay for ChatGPT, Claude or Gemini. TensorPass lets every website and app answer with the AI its visitor already pays for. The visitor keeps their accounts in AI Wallet, an encrypted vault on their own device, and approves the sites that may use it. The site adds AI features with our SDK, AI Connect, and pays nothing for the answers.\n AI Wallet is live on the Chrome Web Store, on F",
+ "source_primary": "Himalayas",
+ "sources": [
+  {
+   "id": "himalayas",
+   "job_id": "https://himalayas.app/companies/tensorpass/jobs/release-and-quality-engineer",
+   "kind": "board",
+   "name": "Himalayas",
+   "posted_at": "2026-12-09T23:11:26Z",
+   "seen_at": "2026-12-10T05:43:11Z",
+   "url": "https://himalayas.app/companies/tensorpass/jobs/release-and-quality-engineer?utm_source=api"
+  }
+ ],
+ "specializations": [
+  "Android",
+  "iOS",
+  "Mobile apps",
+  "Web apps"
+ ],
+ "status": "active",
+ "tier": 1,
+ "title": "Release and Quality Engineer",
+ "tools": [
+  "Compatibility testing",
+  "Bug reporting",
+  "Test automation",
+  "Programming"
+ ],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://himalayas.app/companies/tensorpass/jobs/release-and-quality-engineer?utm_source=api",
+ "why": [
+  "QA / test engineer role",
+  "Already on your resume: Compatibility testing, Bug reporting",
+  "Platforms you test on: Android, iOS, Mobile apps",
+  "Product / SaaS company",
+  "Worldwide remote"
+ ],
+ "work_mode": "remote",
+ "years_max": null,
+ "years_min": null
+}

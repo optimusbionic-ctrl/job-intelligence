@@ -7,10 +7,11 @@
  "company_slug": "accurant-international",
  "concerns": [
   "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
-  "Also asks for: SQL / databases, Programming"
+  "Also asks for: SQL / databases, Programming",
+  "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "82a8ad1c2dd9",
+ "content_hash": "c907cb5be00c",
  "date_quality": "exact",
  "deadline": "2027-02-03T13:27:38Z",
  "employment": "full-time",
@@ -29,13 +30,13 @@
   "visa": false
  },
  "kind": "automation",
- "last_verified": "2026-12-05T17:54:01Z",
+ "last_verified": "2026-12-10T05:43:11Z",
  "location": "India",
- "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/703285/logo",
+ "logo": null,
  "needs_review": false,
  "official": false,
- "posted_at": "2026-12-02T15:30:58Z",
- "repost": false,
+ "posted_at": "2026-12-05T13:27:38Z",
+ "repost": true,
  "requirements": [
   "Bachelor's degree in Computer Science, Computer Engineering, Information Systems, or a related field, or equivalent professional experience.",
   "4+ years of software quality assurance and testing experience.",
@@ -56,7 +57,7 @@
   "applies_india": true,
   "basis": "listed",
   "currency": "INR",
-  "fx_at": "Sat, 05 Dec 2026 00:02:31 +0000",
+  "fx_at": "Thu, 10 Dec 2026 00:02:32 +0000",
   "fx_rate": 1.0,
   "inr_max": 1500000,
   "inr_min": 1000000,
@@ -68,7 +69,7 @@
   "source_name": "Himalayas",
   "source_url": "https://himalayas.app/companies/accurant-international/jobs/qa-engineer?utm_source=api",
   "state": "verified",
-  "verified_at": "2026-12-05T17:54:01Z"
+  "verified_at": "2026-12-10T05:43:11Z"
  },
  "scores": {
   "ai": 62,
@@ -88,17 +89,8 @@
    "kind": "board",
    "name": "Himalayas",
    "posted_at": "2026-12-05T13:27:38Z",
-   "seen_at": "2026-12-05T17:54:01Z",
+   "seen_at": "2026-12-10T05:43:11Z",
    "url": "https://himalayas.app/companies/accurant-international/jobs/qa-engineer?utm_source=api"
-  },
-  {
-   "id": "workable",
-   "job_id": "2a5d4bb1-ab5e-49d8-bbc5-7d643bff8d18",
-   "kind": "board",
-   "name": "Workable job marketplace",
-   "posted_at": "2026-12-02T15:30:58Z",
-   "seen_at": "2026-12-05T17:54:01Z",
-   "url": "https://jobs.workable.com/view/6eqerJzKu2J66fRXfqb15y/remote-qa-engineer-in-india-at-accurant-international"
   }
  ],
  "specializations": [

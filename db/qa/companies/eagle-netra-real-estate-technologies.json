@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-10T05:43:11Z",
+  "evidence": [
+   {
+    "detail": "Tester (Bhopal) — Bhopal, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/tester-bhopal/eagle-netra-real-estate-technologies/20204681",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-10T05:43:11Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "bca654e6f8",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Eagle Netra Real Estate Technologies",
+ "slug": "eagle-netra-real-estate-technologies",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
