@@ -1,14 +1,14 @@
 {
- "avg": 11116980,
+ "avg": 14599077,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 19917923,
+ "high": 17871684,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 8893584,
+ "low": 9283992,
  "market": "Remote (global)",
- "n": 11,
- "retrieved_at": "2026-12-10",
+ "n": 12,
+ "retrieved_at": "2026-12-11",
  "samples": [
   {
    "company": "GoFasti",
@@ -63,6 +63,15 @@
    "min": 110000,
    "title": "Motion Designer & Video Editor",
    "url": "https://jobs.ashbyhq.com/joinpogo/982d8b87-316d-437c-92f3-6ae4bf7740b9"
+  },
+  {
+   "company": "Engine",
+   "currency": "USD",
+   "location": "United States",
+   "max": 170000,
+   "min": 144500,
+   "title": "Staff Creative Technologist",
+   "url": "https://himalayas.app/companies/engine/jobs/staff-creative-technologist?utm_source=api"
   },
   {
    "company": "Render",
