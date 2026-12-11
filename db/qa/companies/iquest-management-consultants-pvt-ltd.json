@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-10-19T13:24:59Z",
+  "changed_at": "2026-12-11T11:50:43Z",
   "evidence": [
    {
-    "detail": "QA Engineer — Pune, India",
+    "detail": "QA Engineer - Automation Testing, Playwriting, Javascript — Pune, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-engineer/iquest-management-consultants-pvt-ltd/19851475",
+    "url": "https://www.shine.com/jobs/qa-engineer-automation-testing-playwriting-javascript/iquest-management-consultants-pvt-ltd/20219515",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "acea9d0da2",
+  "sig": "6108b4b223",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

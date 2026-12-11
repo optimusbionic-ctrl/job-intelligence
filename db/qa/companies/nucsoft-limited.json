@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-11T11:50:43Z",
+  "evidence": [
+   {
+    "detail": "Manual Tester - Manual Testing, LOS, Loan Origination — Navi Mumbai, Mumbai City, Thane, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/manual-tester-manual-testing-los-loan-origination/nucsoft-limited/20216762",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-11T11:50:43Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "d81b824bdf",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "NUCSOFT LIMITED",
+ "slug": "nucsoft-limited",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

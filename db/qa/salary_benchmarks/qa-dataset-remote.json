@@ -1,14 +1,14 @@
 {
- "avg": 3335094,
+ "avg": 5106195,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 5558490,
+ "high": 7241513,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 2016016,
+ "low": 2785197,
  "market": "Remote (global)",
- "n": 14,
- "retrieved_at": "2026-12-10",
+ "n": 15,
+ "retrieved_at": "2026-12-11",
  "samples": [
   {
    "company": "GSB Solutions",
@@ -45,15 +45,6 @@
    "min": 18000,
    "title": "QA Tester Junior - Playwright. Remoto",
    "url": "https://himalayas.app/companies/experience-it/jobs/qa-tester-junior-playwright-remoto?utm_source=api"
-  },
-  {
-   "company": "Foundry for Good",
-   "currency": "PHP",
-   "location": "Philippines",
-   "max": 1440000,
-   "min": 1440000,
-   "title": "QA Automation & DevOps Specialist",
-   "url": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist"
   },
   {
    "company": "Syd Life AI",
@@ -117,6 +108,24 @@
    "min": 78000,
    "title": "QA Tester: Test Real Apps, Flexible Hours",
    "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-5327023824?utm_source=api"
+  },
+  {
+   "company": "Jobgether",
+   "currency": "USD",
+   "location": "US",
+   "max": 106800,
+   "min": 57200,
+   "title": "Insurance Quality Assurance Specialist",
+   "url": "https://jobs.lever.co/jobgether/33f614fd-9993-4e19-92f8-7744de15873d"
+  },
+  {
+   "company": "Jobgether",
+   "currency": "USD",
+   "location": "US",
+   "max": 120000,
+   "min": 92300,
+   "title": "Registered Nurse (RN) Medicare Quality Assurance Reviewer",
+   "url": "https://jobs.lever.co/jobgether/3dda4f01-0124-45f2-8318-92536dc3d7e2"
   },
   {
    "company": "OpenDataJobs",

@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-11T11:50:43Z",
+  "evidence": [
+   {
+    "detail": "Quality Assurance Engineer - QA, Quality Control, QC — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/quality-assurance-engineer-qa-quality-control-qc/montek-tech-services-pvt-ltd/20214089",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-11T11:50:43Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "e43152ea5e",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Montek Tech Services Pvt Ltd",
+ "slug": "montek-tech-services-pvt-ltd",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

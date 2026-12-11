@@ -1,0 +1,94 @@
+{
+ "aliases": [
+  "Glance"
+ ],
+ "ats": {
+  "slug": "glance",
+  "type": "greenhouse"
+ },
+ "careers": "https://job-boards.greenhouse.io/glance",
+ "category": "Product / SaaS",
+ "classification": "QA Intelligence registry (curated)",
+ "domain": "glance.com",
+ "facts_note": "Category from public company information; funding not verified",
+ "hq": "Bengaluru, IN",
+ "india_hiring": {
+  "board": {
+   "apac": 0,
+   "countries": [
+    "India",
+    "Japan",
+    "United States"
+   ],
+   "india": 12,
+   "india_samples": [
+    {
+     "location": "Bangalore",
+     "title": "Applied Scientist II - Recommendation",
+     "url": "https://job-boards.greenhouse.io/glance/jobs/7528898"
+    },
+    {
+     "location": "Bangalore",
+     "title": "Applied Scientist III - Recommendation Systems ",
+     "url": "https://job-boards.greenhouse.io/glance/jobs/7528890"
+    },
+    {
+     "location": "Bangalore",
+     "title": "Lead - Taxation",
+     "url": "https://job-boards.greenhouse.io/glance/jobs/7903950"
+    },
+    {
+     "location": "Bangalore",
+     "title": "SDE III - Data Engineering",
+     "url": "https://job-boards.greenhouse.io/glance/jobs/8054888"
+    }
+   ],
+   "open_samples": [],
+   "remote": 0,
+   "restricted_remote": 0,
+   "restricted_samples": [],
+   "slug": "glance",
+   "total": 24,
+   "type": "greenhouse",
+   "url": "https://boards.greenhouse.io/glance",
+   "worldwide": 0
+  },
+  "changed_at": "2026-12-11T11:50:43Z",
+  "evidence": [
+   {
+    "detail": "Applied Scientist II - Recommendation (Bangalore); Applied Scientist III - Recommendation Systems  (Bangalore); Lead - Taxation (Bangalore)",
+    "kind": "board",
+    "label": "12 of 24 open roles are located in India",
+    "url": "https://boards.greenhouse.io/glance",
+    "weight": 5
+   },
+   {
+    "detail": "SDET II (Japan Market) — Bangalore, Karnataka, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://job-boards.greenhouse.io/glance/jobs/8476121",
+    "weight": 5
+   },
+   {
+    "detail": "Bengaluru, IN",
+    "kind": "registry",
+    "label": "Headquartered in India",
+    "url": "https://job-boards.greenhouse.io/glance",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-11T11:50:43Z",
+  "india_based": true,
+  "method": "Careers board, posting text",
+  "sig": "51d8208c5f",
+  "summary": "Glance is headquartered in India.",
+  "verdict": "yes"
+ },
+ "name": "Glance",
+ "slug": "glance",
+ "tier": 1,
+ "tracks": [
+  "software",
+  "game"
+ ]
+}

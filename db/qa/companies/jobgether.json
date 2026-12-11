@@ -1,106 +1,30 @@
 {
- "ats": {
-  "slug": "jobgether",
-  "type": "lever"
- },
- "category": "Game studio",
+ "category": "Other",
  "classification": "Inferred from job description",
  "india_hiring": {
-  "board": {
-   "apac": 0,
-   "countries": [
-    "United States",
-    "India",
-    "Brazil",
-    "Canada",
-    "United Kingdom",
-    "Spain",
-    "France",
-    "Germany"
-   ],
-   "india": 325,
-   "india_samples": [
-    {
-     "location": "India",
-     "title": ".NET Tech Lead / Senior .NET Developer",
-     "url": "https://jobs.lever.co/jobgether/0cfb75cb-67d2-404c-87b1-32901eee9df3"
-    },
-    {
-     "location": "India",
-     "title": ".Net Developer with PLANISWARE",
-     "url": "https://jobs.lever.co/jobgether/2804df00-4229-4771-b538-f3aaa13cb560"
-    },
-    {
-     "location": "India",
-     "title": "AEO/GEO Lead (Technical AI Search)",
-     "url": "https://jobs.lever.co/jobgether/90a1453b-1cf2-4956-910a-a70f4f45b0a7"
-    },
-    {
-     "location": "India",
-     "title": "AI Delivery Manager",
-     "url": "https://jobs.lever.co/jobgether/2eddd79a-d7e1-404f-aa28-01dd91205116"
-    }
-   ],
-   "open_samples": [],
-   "remote": 3990,
-   "restricted_remote": 3665,
-   "restricted_samples": [
-    {
-     "location": "US",
-     "title": "(INT) Manager, EDI",
-     "url": "https://jobs.lever.co/jobgether/b355cb9d-4afd-40fa-8435-c1698aaf55c6"
-    },
-    {
-     "location": "Switzerland",
-     "title": "(Senior) FP&A Analyst",
-     "url": "https://jobs.lever.co/jobgether/34501531-53b9-4581-b3f8-e9fbaee72158"
-    },
-    {
-     "location": "Spain",
-     "title": "(Senior) FP&A Analyst",
-     "url": "https://jobs.lever.co/jobgether/5b4aa616-54d3-4f07-9e68-ff27dca342a3"
-    },
-    {
-     "location": "Germany",
-     "title": "(Senior) FP&A Analyst",
-     "url": "https://jobs.lever.co/jobgether/6b38eaed-db39-4ccb-851a-f19db36fed9d"
-    }
-   ],
-   "slug": "jobgether",
-   "total": 3991,
-   "type": "lever",
-   "url": "https://jobs.lever.co/jobgether",
-   "worldwide": 0
-  },
-  "changed_at": "2026-11-24T11:28:24Z",
+  "board": null,
+  "changed_at": "2026-12-11T11:50:43Z",
   "evidence": [
    {
-    "detail": ".NET Tech Lead / Senior .NET Developer (India); .Net Developer with PLANISWARE (India); AEO/GEO Lead (Technical AI Search) (India)",
-    "kind": "board",
-    "label": "325 of 3991 open roles are located in India",
-    "url": "https://jobs.lever.co/jobgether",
-    "weight": 5
-   },
-   {
-    "detail": "Video Game LQA Testing — All India",
+    "detail": "QA Automation Engineer — India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/video-game-lqa-testing/jobgether/19628883",
+    "url": "https://jobs.lever.co/jobgether/0229d7f6-b105-41a8-8ba8-2fdc582c47e6",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "e080d4e93a",
-  "summary": "325 of 3991 open roles are located in India.",
+  "sig": "128c1d412d",
+  "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "Jobgether",
  "slug": "jobgether",
- "tier": 1,
+ "tier": 3,
  "tracks": [
-  "game"
+  "software"
  ]
 }
