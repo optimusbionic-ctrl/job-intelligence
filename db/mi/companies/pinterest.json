@@ -27,8 +27,8 @@
    "india": 0,
    "india_samples": [],
    "open_samples": [],
-   "remote": 64,
-   "restricted_remote": 64,
+   "remote": 63,
+   "restricted_remote": 63,
    "restricted_samples": [
     {
      "location": "San Francisco, CA, US; Remote, US",
@@ -60,7 +60,7 @@
   "changed_at": "2026-12-10T22:30:41Z",
   "evidence": [
    {
-    "detail": "None are located in India or open worldwide; 64 remote roles are limited to named countries",
+    "detail": "None are located in India or open worldwide; 63 remote roles are limited to named countries",
     "kind": "board",
     "label": "All 131 open roles are in United States, Canada, Ireland, Singapore and 3 more",
     "url": "https://boards.greenhouse.io/pinterest",
