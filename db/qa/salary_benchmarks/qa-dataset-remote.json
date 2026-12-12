@@ -2,12 +2,12 @@
  "avg": 4073253,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 7220767,
+ "high": 5554436,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 1998347,
+ "low": 2138689,
  "market": "Remote (global)",
- "n": 14,
+ "n": 15,
  "retrieved_at": "2026-12-12",
  "samples": [
   {
@@ -45,6 +45,15 @@
    "min": 18000,
    "title": "QA Tester Junior - Playwright. Remoto",
    "url": "https://himalayas.app/companies/experience-it/jobs/qa-tester-junior-playwright-remoto?utm_source=api"
+  },
+  {
+   "company": "SupplyHouse.com",
+   "currency": "USD",
+   "location": "India",
+   "max": 27723,
+   "min": 18482,
+   "title": "QA Engineer",
+   "url": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api"
   },
   {
    "company": "Syd Life AI",
@@ -103,11 +112,11 @@
   {
    "company": "Global App Testing",
    "currency": "USD",
-   "location": "Taiwan",
+   "location": "Singapore",
    "max": 78000,
    "min": 78000,
    "title": "QA Tester: Test Real Apps, Flexible Hours",
-   "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-8844474244?utm_source=api"
+   "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-5958948292?utm_source=api"
   },
   {
    "company": "Jobgether",
