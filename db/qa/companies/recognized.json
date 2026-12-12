@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-09T14:45:13Z",
+  "changed_at": "2026-12-12T05:47:45Z",
   "evidence": [
    {
-    "detail": "Associate Qa Engineer, Software Bengaluru (India) — All India",
+    "detail": "Software Testers (Pune) — Pune, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/associate-qa-engineer-software-bengaluru-india/recognized/20199879",
+    "url": "https://www.shine.com/jobs/software-testers-pune/recognized/19936455",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-27T15:56:13Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "f2afc23fa1",
+  "sig": "42c808f53d",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

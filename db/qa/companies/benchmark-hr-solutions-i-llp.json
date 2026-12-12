@@ -1,0 +1,30 @@
+{
+ "category": "Recruiter (client not named)",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-12T05:47:45Z",
+  "evidence": [
+   {
+    "detail": "Quality Engineer - QA QC Engineer — Ahmedabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/quality-engineer-qa-qc-engineer/benchmark-hr-solutions-i-llp/20221555",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-12T05:47:45Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "6cdea3d9da",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "BENCHMARK HR SOLUTIONS (I) LLP",
+ "slug": "benchmark-hr-solutions-i-llp",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-12T05:47:45Z",
+  "evidence": [
+   {
+    "detail": "Quality Assurance Engineer - QA, Validation — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/quality-assurance-engineer-qa-validation/kop-facility-management/20213973",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-12T05:47:45Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "8373a7aa32",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "KOP FACILITY MANAGEMENT",
+ "slug": "kop-facility-management",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

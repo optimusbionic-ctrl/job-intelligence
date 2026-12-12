@@ -1,14 +1,14 @@
 {
- "avg": 5106195,
+ "avg": 4073253,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 7241513,
+ "high": 7220767,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 2785197,
+ "low": 1998347,
  "market": "Remote (global)",
- "n": 15,
- "retrieved_at": "2026-12-11",
+ "n": 14,
+ "retrieved_at": "2026-12-12",
  "samples": [
   {
    "company": "GSB Solutions",
@@ -103,11 +103,11 @@
   {
    "company": "Global App Testing",
    "currency": "USD",
-   "location": "Denmark",
+   "location": "Taiwan",
    "max": 78000,
    "min": 78000,
    "title": "QA Tester: Test Real Apps, Flexible Hours",
-   "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-5327023824?utm_source=api"
+   "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-8844474244?utm_source=api"
   },
   {
    "company": "Jobgether",
@@ -135,15 +135,6 @@
    "min": 100000,
    "title": "QA Tester",
    "url": "https://himalayas.app/companies/opendatajobs/jobs/qa-tester?utm_source=api"
-  },
-  {
-   "company": "Xperteez Technology",
-   "currency": "USD",
-   "location": "United States",
-   "max": 140000,
-   "min": 100000,
-   "title": "QA Engineer",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/qa-engineer?utm_source=api"
   }
  ],
  "source_name": "QA Intelligence dataset",

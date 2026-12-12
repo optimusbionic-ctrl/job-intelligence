@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-12T05:47:45Z",
+  "evidence": [
+   {
+    "detail": "QA Port — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-port/wartsila/20169019",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-12T05:47:45Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "d3aa900e2b",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Wärtsilä",
+ "slug": "w-rtsil",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-06T12:46:42Z",
+  "changed_at": "2026-12-12T05:47:45Z",
   "evidence": [
    {
-    "detail": "Quality Assurance Tester — Ahmedabad, India",
+    "detail": "Quality Assurance Tester - QA, QA Testing, QC — Ahmedabad, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/quality-assurance-tester/evoke-hr-solutions-pvt-ltd/20008764",
+    "url": "https://www.shine.com/jobs/quality-assurance-tester-qa-qa-testing-qc/evoke-hr-solutions-pvt-ltd/20229592",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-06T12:46:42Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "3392b0bb5d",
+  "sig": "6c31ccbf9f",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

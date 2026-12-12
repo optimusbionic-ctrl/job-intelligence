@@ -1,0 +1,31 @@
+{
+ "category": "Recruiter (client not named)",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-12T05:47:45Z",
+  "evidence": [
+   {
+    "detail": "QA Finishing and Packing Incharge - Quality Assurance — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-finishing-and-packing-incharge-quality-assurance/cg-education-placement-consultants/20224832",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-12T05:47:45Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "4484a5d21c",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://staticrect.shine.com/r/m/images/job_logo/c2745e2bf3ca462da5a2e2b571a7ba1d.webp",
+ "name": "Cg Education & Placement Consultants",
+ "slug": "cg-education-placement-consultants",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

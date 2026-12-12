@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-12T05:47:45Z",
+  "evidence": [
+   {
+    "detail": "QA Engineer - Software Testing, Manual Testing — Hyderabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-engineer-software-testing-manual-testing/sv-professional-corporate-services-private-limited/20216200",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-12T05:47:45Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "d584c5f264",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "SV PROFESSIONAL CORPORATE SERVICES PRIVATE LIMITED",
+ "slug": "sv-professional-corporate-services-private-limited",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
