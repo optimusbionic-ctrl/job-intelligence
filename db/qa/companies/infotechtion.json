@@ -1,0 +1,31 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-13T09:37:35Z",
+  "evidence": [
+   {
+    "detail": "Jr QA/Testing Engineer — India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://himalayas.app/companies/infotechtion/jobs/jr-qa-testing-engineer?utm_source=api",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-13T09:37:35Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "7bcb24bbd4",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://cdn-images.himalayas.app/1nf1k13wxv5wzcn64wvt3mvhoho5",
+ "name": "Infotechtion",
+ "slug": "infotechtion",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

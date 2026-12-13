@@ -1,14 +1,14 @@
 {
- "avg": 14557252,
+ "avg": 14553571,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 19903397,
+ "high": 17815977,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 8887098,
+ "low": 9255053,
  "market": "Remote (global)",
- "n": 11,
- "retrieved_at": "2026-12-12",
+ "n": 12,
+ "retrieved_at": "2026-12-13",
  "samples": [
   {
    "company": "GoFasti",
@@ -36,6 +36,15 @@
    "min": 72000,
    "title": "Senior Visual Designer",
    "url": "https://himalayas.app/companies/college-board/jobs/senior-visual-designer?utm_source=api"
+  },
+  {
+   "company": "Silverback Strategies",
+   "currency": "USD",
+   "location": "United States",
+   "max": 110000,
+   "min": 90000,
+   "title": "Senior Motion & Graphic Designer",
+   "url": "https://himalayas.app/companies/silverback-strategies/jobs/senior-motion-graphic-designer?utm_source=api"
   },
   {
    "company": "Reflex Media, Inc.",

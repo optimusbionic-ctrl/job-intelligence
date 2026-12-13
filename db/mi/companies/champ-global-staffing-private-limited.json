@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-13T09:39:26Z",
+  "evidence": [
+   {
+    "detail": "Senior Motion Graphics Designer - Illustration, After Effects, Visual Design — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-motion-graphics-designer-illustration-after-effects-visual-design/champ-global-staffing-private-limited/20225087",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-13T09:39:26Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "15940a502b",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "CHAMP GLOBAL STAFFING PRIVATE LIMITED",
+ "slug": "champ-global-staffing-private-limited",
+ "tier": 3
+}
