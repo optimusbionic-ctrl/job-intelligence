@@ -12,8 +12,8 @@
     "India",
     "United Kingdom",
     "France",
-    "United States",
     "Germany",
+    "United States",
     "China",
     "Italy",
     "Singapore"
@@ -46,17 +46,17 @@
    "restricted_remote": 0,
    "restricted_samples": [],
    "slug": "landor",
-   "total": 67,
+   "total": 69,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/landor",
    "worldwide": 0
   },
-  "changed_at": "2026-12-12T03:41:30Z",
+  "changed_at": "2026-12-14T10:59:59Z",
   "evidence": [
    {
     "detail": "Artworker (Mumbai); Client Coordinator (Mumbai); Client Director (Mumbai)",
     "kind": "board",
-    "label": "20 of 67 open roles are located in India",
+    "label": "20 of 69 open roles are located in India",
     "url": "https://boards.greenhouse.io/landor",
     "weight": 5
    },
@@ -71,8 +71,8 @@
   "first_checked_at": "2026-11-03T18:34:57Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "cced988262",
-  "summary": "20 of 67 open roles are located in India.",
+  "sig": "d54e1c26e7",
+  "summary": "20 of 69 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,

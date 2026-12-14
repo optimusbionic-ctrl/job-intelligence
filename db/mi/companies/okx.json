@@ -7,7 +7,7 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": {
-   "apac": 21,
+   "apac": 20,
    "countries": [
     "Singapore",
     "Hong Kong",
@@ -46,14 +46,14 @@
    "restricted_remote": 24,
    "restricted_samples": [
     {
-     "location": "LATAM; Mexico (Remote); Remote Roles - LATAM",
-     "title": "(Senior) Product Director, Local Growth",
-     "url": "https://job-boards.greenhouse.io/okx/jobs/7655633003"
-    },
-    {
      "location": "Brazil; LATAM; Remote Roles - LATAM; São Paulo, Brazil",
      "title": "(Senior) Product Director, Local Growth",
      "url": "https://job-boards.greenhouse.io/okx/jobs/7655632003"
+    },
+    {
+     "location": "LATAM; Mexico (Remote); Remote Roles - LATAM",
+     "title": "(Senior) Product Director, Local Growth",
+     "url": "https://job-boards.greenhouse.io/okx/jobs/7655633003"
     },
     {
      "location": "Taiwan (Remote)",
@@ -67,17 +67,17 @@
     }
    ],
    "slug": "okx",
-   "total": 402,
+   "total": 407,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/okx",
    "worldwide": 0
   },
-  "changed_at": "2026-12-12T03:41:30Z",
+  "changed_at": "2026-12-14T10:59:59Z",
   "evidence": [
    {
     "detail": "Affiliate Business Development Manager, Northeast Asia (Northeast Asia (Remote) ); Affiliate Manager (South Asia (Remote)); Compliance Analyst / Senior Compliance Analyst (Special Investigations) (APAC; EMEA; Remote Role",
     "kind": "board",
-    "label": "21 open roles are open worldwide or to APAC",
+    "label": "20 open roles are open worldwide or to APAC",
     "url": "https://boards.greenhouse.io/okx",
     "weight": 3
    },
@@ -92,8 +92,8 @@
   "first_checked_at": "2026-12-03T19:28:37Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "f7093cb6a6",
-  "summary": "No India-located roles found, but 21 open roles are open worldwide or to APAC.",
+  "sig": "d560e6bf05",
+  "summary": "No India-located roles found, but 20 open roles are open worldwide or to APAC.",
   "verdict": "likely"
  },
  "inferred": true,

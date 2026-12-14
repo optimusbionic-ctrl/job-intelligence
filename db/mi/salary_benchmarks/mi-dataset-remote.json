@@ -1,13 +1,13 @@
 {
- "avg": 14554023,
+ "avg": 11106409,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 17816530,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 9255340,
+ "low": 8885127,
  "market": "Remote (global)",
- "n": 12,
+ "n": 14,
  "retrieved_at": "2026-12-14",
  "samples": [
   {
@@ -27,6 +27,15 @@
    "min": 75000,
    "title": "Sr. Brand & Visual Designer- Remote Canada",
    "url": "https://himalayas.app/companies/smile-digital-health/jobs/sr-brand-visual-designer-remote-canada?utm_source=api"
+  },
+  {
+   "company": "Affirm",
+   "currency": "CAD",
+   "location": "Canada",
+   "max": 151000,
+   "min": 101000,
+   "title": "Visual Designer II",
+   "url": "https://himalayas.app/companies/affirm/jobs/visual-designer-ii?utm_source=api"
   },
   {
    "company": "College Board",
@@ -63,6 +72,15 @@
    "min": 110000,
    "title": "Motion Designer & Video Editor",
    "url": "https://jobs.ashbyhq.com/joinpogo/982d8b87-316d-437c-92f3-6ae4bf7740b9"
+  },
+  {
+   "company": "Huckleberry Labs",
+   "currency": "USD",
+   "location": "United States",
+   "max": 160000,
+   "min": 135000,
+   "title": "Senior Brand Designer",
+   "url": "https://himalayas.app/companies/huckleberry-labs/jobs/senior-brand-designer?utm_source=api"
   },
   {
    "company": "Engine",
