@@ -1,29 +1,29 @@
 {
- "category": "Fintech",
+ "category": "Other",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-27T05:10:15Z",
+  "changed_at": "2026-12-14T16:19:09Z",
   "evidence": [
    {
-    "detail": "Manual Tester - Test Artifacts Knowledge, Housing Loan, Mobile APP Testing — Mumbai City, India",
+    "detail": "Quality Assurance Tester - Functional Testing, Smoke Testing, Manual Testing — Mumbai City, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/manual-tester-test-artifacts-knowledge-housing-loan-mobile-app-testing/excelon-solutions-private-limited/20158597",
+    "url": "https://www.shine.com/jobs/quality-assurance-tester-functional-testing-smoke-testing-manual-testing/excelon-solutions-private-limited/20189400",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-28T11:44:36Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "1e30f97c1b",
+  "sig": "e749f3fa95",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "EXCELON SOLUTIONS PRIVATE LIMITED",
  "slug": "excelon-solutions-private-limited",
- "tier": 1,
+ "tier": 3,
  "tracks": [
   "software"
  ]

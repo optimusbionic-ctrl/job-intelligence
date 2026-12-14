@@ -1,23 +1,23 @@
 {
- "category": "Other",
+ "category": "Product / SaaS",
  "classification": "Inferred from job description",
  "domain": "proarch.com",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-10-27T10:43:30Z",
+  "changed_at": "2026-12-14T16:19:09Z",
   "evidence": [
    {
-    "detail": "QA Engineer — Bengaluru, Karnataka, India",
+    "detail": "QA Engineer — Hyderabad, Telangana, India (Remote)",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://jobs.workable.com/view/7iUsyiWZz9C37YyXWK2npF/qa-engineer-in-bengaluru-at-proarch",
+    "url": "https://jobs.workable.com/view/ozbnr9ZP4wtzFNFTdMh4KU/remote-qa-engineer-in-hyderabad-at-proarch",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-27T10:43:30Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "5345e5a401",
+  "sig": "ccbbf3dfa9",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
@@ -25,7 +25,7 @@
  "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/390768/logo",
  "name": "ProArch",
  "slug": "proarch",
- "tier": 3,
+ "tier": 1,
  "tracks": [
   "software"
  ]

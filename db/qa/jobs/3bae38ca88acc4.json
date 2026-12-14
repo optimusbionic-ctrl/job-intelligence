@@ -1,74 +1,92 @@
 {
  "apply_url": null,
- "board_apply": "https://jobs.workable.com/view/7iUsyiWZz9C37YyXWK2npF/qa-engineer-in-bengaluru-at-proarch",
- "category": "Other",
+ "board_apply": "https://jobs.workable.com/view/ozbnr9ZP4wtzFNFTdMh4KU/remote-qa-engineer-in-hyderabad-at-proarch",
+ "category": "Product / SaaS",
  "comp_potential": "unknown",
  "company": "ProArch",
  "company_slug": "proarch",
  "concerns": [
-  "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
-  "Also asks for: API testing, SQL / databases",
-  "Office outside Mumbai — relocation within India",
+  "Mentions test automation — be ready to discuss it or show a small script",
+  "Also asks for: SQL / databases, Programming",
   "Pay not disclosed — ask for the range early",
-  "Contract role"
+  "Contract role",
+  "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "6dad9468add1",
+ "content_hash": "ae9ea49ce8e4",
  "date_quality": "exact",
  "deadline": null,
  "employment": "contract",
  "first_seen": "2026-10-27T10:43:30Z",
- "fit": 69,
+ "fit": 80,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
  "id": "3bae38ca88acc4",
- "include_reason": "Automation-heavy QA (SDET)",
+ "include_reason": "QA / test engineer title",
  "india": {
   "cities": [
-   "Bengaluru"
+   "Hyderabad"
   ],
   "company": "yes",
   "reason": "Location lists India",
   "status": "confirmed",
   "visa": false
  },
- "kind": "automation",
- "last_verified": "2026-10-27T10:43:30Z",
- "location": "Bengaluru, Karnataka, India",
+ "kind": "qa-engineer",
+ "last_verified": "2026-12-14T16:19:09Z",
+ "location": "Hyderabad, Telangana, India (Remote)",
  "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/390768/logo",
  "needs_review": false,
  "official": false,
  "posted_at": "2026-10-26T04:40:18Z",
- "repost": false,
+ "repost": true,
  "requirements": [
-  "Experience with healthcare applications, claims, eligibility, care management, provider/member portals, data exchange, or reporting platforms.",
-  "Exposure to cloud platforms, containerized environments, service virtualization, contract testing, or performance testing tools.",
-  "Familiarity with AI-assisted test design, synthetic test data generation, or ML model validation concepts."
+  "Log clear, reproducible defects with severity, priority, steps to reproduce, expected vs. actual results and supporting evidence (queries, screenshots, logs).",
+  "Track defects through their full lifecycle and work with developers until they're closed.",
+  "Manage test cases, test plans and test suites in **ADO Test Plans**.",
+  "Keep Boards, work items, user stories and sprint tracking up to date in ADO.",
+  "Report test progress, coverage and defect metrics to stakeholders.",
+  "Experience : 3–5 years in software QA, with at least 2 years in database, ETL or data testing",
+  "MS SQL : Strong hands-on SQL querying and data validation"
  ],
- "responsibilities": [],
+ "responsibilities": [
+  "Write and run complex SQL queries (joins, subqueries, CTEs, window functions, aggregations) to check data.",
+  "Check data integrity, constraints, indexes, stored procedures, functions, views and triggers.",
+  "Compare source and target data to confirm counts, completeness, duplicates, null handling and transformation rules.",
+  "Test schema changes, data migration and how the database handles historical data (SCD Type 1/2)."
+ ],
  "salary": {
   "state": "unavailable"
  },
  "scores": {
-  "ai": 64,
+  "ai": 58,
   "comp": 60,
-  "company": 66,
-  "location": 60,
-  "seniority": 100,
-  "skill": 60
+  "company": 95,
+  "location": 100,
+  "seniority": 94,
+  "skill": 67
  },
  "seniority": "unspecified",
- "snippet": "• Analyze requirements, user stories, acceptance criteria, integration points, and healthcare workflow impacts to create risk-based test plans.\n • Design, execute, and maintain functional, regression, integration, API, data validation, and exploratory test coverage for assigned features.\n • Build and maintain automated tests using approved frameworks and contribute to stable CI/CD quality gates.\n • Partner with produ",
+ "snippet": "ProArch is looking for a detail-oriented QA Engineer to test data and the pipelines that move it across our Microsoft data platform . You'll check that data stays accurate, complete and reliable through Azure Data Factory (ADF) pipelines, Microsoft Fabric workloads and MS SQL databases. The role needs strong manual testing skills, careful defect logging and hands-on experience with Azure DevOps (ADO). You'll also use",
  "source_primary": "Workable job marketplace",
  "sources": [
+  {
+   "id": "workable",
+   "job_id": "b6cafc42-8463-427b-af6d-e79e1ef03b6e",
+   "kind": "board",
+   "name": "Workable job marketplace",
+   "posted_at": "2026-12-14T05:46:48Z",
+   "seen_at": "2026-12-14T16:19:09Z",
+   "url": "https://jobs.workable.com/view/ozbnr9ZP4wtzFNFTdMh4KU/remote-qa-engineer-in-hyderabad-at-proarch"
+  },
   {
    "id": "workable",
    "job_id": "3316cdeb-0489-4f88-80bc-86cea3e758a9",
    "kind": "board",
    "name": "Workable job marketplace",
    "posted_at": "2026-10-26T04:40:18Z",
-   "seen_at": "2026-10-27T10:43:30Z",
+   "seen_at": "2026-12-14T16:19:09Z",
    "url": "https://jobs.workable.com/view/7iUsyiWZz9C37YyXWK2npF/qa-engineer-in-bengaluru-at-proarch"
   },
   {
@@ -77,34 +95,34 @@
    "kind": "board",
    "name": "Workable job marketplace",
    "posted_at": "2026-10-26T04:40:18Z",
-   "seen_at": "2026-10-27T10:43:30Z",
+   "seen_at": "2026-12-14T16:19:09Z",
    "url": "https://jobs.workable.com/view/etC7xteGatiWHmjCJzVHBk/qa-engineer-in-chennai-at-proarch"
   }
  ],
  "specializations": [],
  "status": "active",
- "tier": 3,
+ "tier": 1,
  "title": "QA Engineer",
  "tools": [
   "Regression testing",
-  "Stress / load testing",
-  "Exploratory testing",
   "Test cases & scenarios",
   "Bug reporting",
-  "API testing",
   "SQL / databases",
   "Test automation",
+  "Programming",
   "Agile / Scrum"
  ],
  "track": "software",
- "updated_at": null,
- "url": "https://jobs.workable.com/view/7iUsyiWZz9C37YyXWK2npF/qa-engineer-in-bengaluru-at-proarch",
+ "updated_at": "2026-12-14T05:46:48Z",
+ "url": "https://jobs.workable.com/view/ozbnr9ZP4wtzFNFTdMh4KU/remote-qa-engineer-in-hyderabad-at-proarch",
  "why": [
-  "Already on your resume: Regression testing, Stress / load testing, Exploratory testing, Test cases & scenarios, Bug reporting",
-  "Asks for 2–4 years — you have about 2.5",
+  "QA / test engineer role",
+  "Already on your resume: Regression testing, Test cases & scenarios, Bug reporting",
+  "Product / SaaS company",
+  "Asks for 3+ years — you have about 2.5",
   "Location lists India"
  ],
- "work_mode": "onsite",
- "years_max": 4,
- "years_min": 2
+ "work_mode": "remote",
+ "years_max": 5,
+ "years_min": 3
 }

@@ -18,7 +18,7 @@
     "Brazil",
     "Portugal"
    ],
-   "india": 33,
+   "india": 31,
    "india_samples": [
     {
      "location": "Bengaluru",
@@ -67,17 +67,17 @@
     }
    ],
    "slug": "valtech",
-   "total": 136,
+   "total": 135,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/valtech",
    "worldwide": 0
   },
-  "changed_at": "2026-12-12T05:47:45Z",
+  "changed_at": "2026-12-14T16:19:09Z",
   "evidence": [
    {
     "detail": " Akeneo PIM & SFCC L2 Support (Bengaluru); AEM - Developer / Senior Developer (Bengaluru); AI Tech Lead (Bengaluru)",
     "kind": "board",
-    "label": "33 of 136 open roles are located in India",
+    "label": "31 of 135 open roles are located in India",
     "url": "https://boards.greenhouse.io/valtech",
     "weight": 5
    },
@@ -92,8 +92,8 @@
   "first_checked_at": "2026-11-13T15:44:28Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "627bc3b60b",
-  "summary": "33 of 136 open roles are located in India.",
+  "sig": "8c76875119",
+  "summary": "31 of 135 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,
