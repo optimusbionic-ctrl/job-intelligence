@@ -1,0 +1,101 @@
+{
+ "apply_url": null,
+ "board_apply": "https://www.shine.com/jobs/qa-automation-engineer-test-automation-engineer-software-test-engineer-sdet/ghrs-training-llp/20240004",
+ "category": "Other",
+ "comp_potential": "listed_good",
+ "company": "GHRS TRAINING LLP",
+ "company_slug": "ghrs-training-llp",
+ "concerns": [
+  "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
+  "Asks for 4+ years — you have about 2.5",
+  "Office outside Mumbai — relocation within India"
+ ],
+ "contacts_count": 0,
+ "content_hash": "96ce8bcd86d6",
+ "date_quality": "exact",
+ "deadline": null,
+ "employment": "full-time",
+ "first_seen": "2026-12-15T13:06:02Z",
+ "fit": 59,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "c5c544a23a48e4",
+ "include_reason": "Automation-heavy QA (SDET)",
+ "india": {
+  "cities": [
+   "Pune"
+  ],
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
+  "visa": false
+ },
+ "kind": "automation",
+ "last_verified": "2026-12-15T13:06:02Z",
+ "location": "Pune, India",
+ "logo": null,
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2026-12-14T12:59:55Z",
+ "repost": false,
+ "requirements": [],
+ "responsibilities": [],
+ "salary": {
+  "applies_india": true,
+  "basis": "listed",
+  "currency": "INR",
+  "fx_at": "Tue, 15 Dec 2026 00:02:31 +0000",
+  "fx_rate": 1.0,
+  "inr_max": 1000000,
+  "inr_min": 700000,
+  "max": 1000000,
+  "min": 700000,
+  "note": "Listed in the posting",
+  "original_period": "annual",
+  "period": "annual",
+  "source_name": "Shine.com",
+  "source_url": "https://www.shine.com/jobs/qa-automation-engineer-test-automation-engineer-software-test-engineer-sdet/ghrs-training-llp/20240004",
+  "state": "verified",
+  "verified_at": "2026-12-15T13:06:02Z"
+ },
+ "scores": {
+  "ai": 58,
+  "comp": 100,
+  "company": 66,
+  "location": 78,
+  "seniority": 72,
+  "skill": 24
+ },
+ "seniority": "unspecified",
+ "snippet": "Experience: 4 to 6 Yrs\nSkills: sdet, telecom testing, qa automation engineer, test automation engineer, software test engineer, qa engineer, telecom qa, telecom automation\n(Summary from the Shine.com listing; open the posting for the full description.)",
+ "source_primary": "Shine.com",
+ "sources": [
+  {
+   "id": "shine",
+   "job_id": "20240004",
+   "kind": "board",
+   "name": "Shine.com",
+   "posted_at": "2026-12-14T12:59:55Z",
+   "seen_at": "2026-12-15T13:06:02Z",
+   "url": "https://www.shine.com/jobs/qa-automation-engineer-test-automation-engineer-software-test-engineer-sdet/ghrs-training-llp/20240004"
+  }
+ ],
+ "specializations": [],
+ "status": "active",
+ "tier": 3,
+ "title": "QA Automation Engineer - Test Automation Engineer, Software Test Engineer, Sdet",
+ "tools": [
+  "Test automation"
+ ],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://www.shine.com/jobs/qa-automation-engineer-test-automation-engineer-software-test-engineer-sdet/ghrs-training-llp/20240004",
+ "why": [
+  "Pay is listed in the posting",
+  "Location lists India"
+ ],
+ "work_mode": "onsite",
+ "years_max": 6,
+ "years_min": 4
+}

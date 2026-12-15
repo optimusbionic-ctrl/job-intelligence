@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-15T13:06:02Z",
+  "evidence": [
+   {
+    "detail": "QA Automation Engineer - Test Automation Engineer, Software Test Engineer, Sdet — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-automation-engineer-test-automation-engineer-software-test-engineer-sdet/ghrs-training-llp/20240004",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-15T13:06:02Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "b5bedc87b9",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "GHRS TRAINING LLP",
+ "slug": "ghrs-training-llp",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
