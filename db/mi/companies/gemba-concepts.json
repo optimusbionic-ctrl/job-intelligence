@@ -1,27 +1,27 @@
 {
- "category": "SaaS",
+ "category": "Other",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-08T16:06:48Z",
+  "changed_at": "2026-12-15T08:31:57Z",
   "evidence": [
    {
-    "detail": "Senior Brand & Motion Designer (Bengaluru) — Bangalore, India",
+    "detail": "Senior Brand & Motion Designer — Bangalore, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/senior-brand-motion-designer-bengaluru/gemba-concepts/20196110",
+    "url": "https://www.shine.com/jobs/senior-brand-motion-designer/gemba-concepts/20196530",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-08T16:06:48Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "218989df5e",
+  "sig": "34e9f58ce1",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "Gemba Concepts",
  "slug": "gemba-concepts",
- "tier": 1
+ "tier": 3
 }

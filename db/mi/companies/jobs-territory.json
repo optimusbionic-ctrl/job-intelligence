@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-15T08:31:57Z",
+  "evidence": [
+   {
+    "detail": "Graphic Designer - Creative Designer, Motion Graphics, Brand Design — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/graphic-designer-creative-designer-motion-graphics-brand-design/jobs-territory/20244096",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-15T08:31:57Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "6c09bbe11d",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Jobs Territory",
+ "slug": "jobs-territory",
+ "tier": 3
+}

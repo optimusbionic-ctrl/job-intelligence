@@ -6,15 +6,16 @@
  "company": "OKX",
  "company_slug": "okx",
  "concerns": [
-  "Compensation not disclosed"
+  "Compensation not disclosed",
+  "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "389ced5ee70c",
+ "content_hash": "e80ab73c8545",
  "date_quality": "exact",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-12-03T19:28:37Z",
- "fit": 84,
+ "fit": 79,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -22,19 +23,19 @@
  "include_reason": "Brand motion title",
  "india": {
   "cities": [],
-  "company": "likely",
-  "reason": "Worldwide remote",
-  "status": "likely",
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
   "visa": false
  },
  "kind": "brand-motion",
- "last_verified": "2026-12-03T19:28:37Z",
- "location": "Anywhere in the World",
+ "last_verified": "2026-12-15T08:31:57Z",
+ "location": "All India",
  "logo": null,
  "needs_review": false,
  "official": true,
  "posted_at": "2026-12-03T06:55:07Z",
- "repost": false,
+ "repost": true,
  "requirements": [
   "Proficient in design tools: Figma, After Effects, Photoshop, Canva, and Premiere or CapCut",
   "Hands-on experience with generative AI tools for image, video and motion"
@@ -55,12 +56,12 @@
   "ai": 72,
   "comp": 48,
   "company": 98,
-  "location": 92,
-  "seniority": 100,
+  "location": 88,
+  "seniority": 66,
   "skill": 87
  },
- "seniority": "senior",
- "snippet": "Headquarters: London, England, United Kingdom; Remote Roles - EMEA\n\n Who We Are \n\n At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.\n\n OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institution",
+ "seniority": "unspecified",
+ "snippet": "Who We Are \n\n At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.\n\n OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed ",
  "source_primary": "OKX careers (Greenhouse)",
  "sources": [
   {
@@ -69,26 +70,31 @@
    "kind": "ats",
    "name": "OKX careers (Greenhouse)",
    "posted_at": "2026-12-03T06:55:07Z",
-   "seen_at": "2026-12-03T19:28:37Z",
+   "seen_at": "2026-12-15T08:31:57Z",
    "url": "https://job-boards.greenhouse.io/okx/jobs/8223101003"
   },
   {
+   "id": "shine",
+   "job_id": "20196505",
+   "kind": "board",
+   "name": "Shine.com",
+   "posted_at": "2026-12-07T17:00:03Z",
+   "seen_at": "2026-12-15T08:31:57Z",
+   "url": "https://www.shine.com/jobs/social-motion-brand-designer/okx/20196505"
+  },
+  {
    "id": "wwr",
-   "job_id": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
+   "job_id": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
    "kind": "board",
    "name": "We Work Remotely",
    "posted_at": "2026-12-03T18:32:18Z",
-   "seen_at": "2026-12-03T19:28:37Z",
-   "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer"
+   "seen_at": "2026-12-15T08:31:57Z",
+   "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs"
   }
  ],
  "specializations": [
   "Brand motion",
-  "Product films",
-  "3D motion",
-  "AI-generated video",
-  "Interaction systems",
-  "Technical storytelling"
+  "AI-generated video"
  ],
  "status": "verified",
  "tier": 1,
@@ -99,15 +105,15 @@
   "Premiere Pro",
   "Photoshop"
  ],
- "updated_at": null,
+ "updated_at": "2026-12-07T17:00:03Z",
  "url": "https://job-boards.greenhouse.io/okx/jobs/8223101003",
  "why": [
   "Brand motion at a technology company",
   "Tools you already use: After Effects, Figma, Premiere Pro, Photoshop",
-  "Specialisations in scope: Brand motion, Product films, 3D motion, AI-generated video",
+  "Specialisations in scope: Brand motion, AI-generated video",
   "AI company (Tier 1 priority)",
-  "Worldwide remote"
+  "Location lists India"
  ],
- "work_mode": "remote",
- "years_min": 5
+ "work_mode": "onsite",
+ "years_min": null
 }
