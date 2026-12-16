@@ -1,28 +1,27 @@
 {
  "category": "Product / SaaS",
  "classification": "Inferred from job description",
- "domain": "proarch.com",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-14T16:19:09Z",
+  "changed_at": "2026-12-16T17:34:46Z",
   "evidence": [
    {
-    "detail": "QA Engineer — Hyderabad, Telangana, India (Remote)",
+    "detail": "QA Engineer — India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://jobs.workable.com/view/ozbnr9ZP4wtzFNFTdMh4KU/remote-qa-engineer-in-hyderabad-at-proarch",
+    "url": "https://himalayas.app/companies/proarch/jobs/qa-engineer?utm_source=api",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-27T10:43:30Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "ccbbf3dfa9",
+  "sig": "f11391dadb",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
- "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/390768/logo",
+ "logo": "https://cdn-images.himalayas.app/lgeg27ev7ymhlr0a17m9mdqy03f4",
  "name": "ProArch",
  "slug": "proarch",
  "tier": 1,

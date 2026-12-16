@@ -1,6 +1,6 @@
 {
  "apply_url": null,
- "board_apply": "https://jobs.workable.com/view/ozbnr9ZP4wtzFNFTdMh4KU/remote-qa-engineer-in-hyderabad-at-proarch",
+ "board_apply": "https://himalayas.app/companies/proarch/jobs/qa-engineer?utm_source=api",
  "category": "Product / SaaS",
  "comp_potential": "unknown",
  "company": "ProArch",
@@ -9,13 +9,12 @@
   "Mentions test automation — be ready to discuss it or show a small script",
   "Also asks for: SQL / databases, Programming",
   "Pay not disclosed — ask for the range early",
-  "Contract role",
-  "Reposted / refreshed listing — original posting is older"
+  "Contract role"
  ],
  "contacts_count": 0,
- "content_hash": "5a705b4c8fff",
+ "content_hash": "ce85a5d18745",
  "date_quality": "exact",
- "deadline": null,
+ "deadline": "2027-02-14T13:32:46Z",
  "employment": "contract",
  "first_seen": "2026-10-27T10:43:30Z",
  "fit": 80,
@@ -25,22 +24,20 @@
  "id": "3bae38ca88acc4",
  "include_reason": "QA / test engineer title",
  "india": {
-  "cities": [
-   "Hyderabad"
-  ],
+  "cities": [],
   "company": "yes",
   "reason": "Location lists India",
   "status": "confirmed",
   "visa": false
  },
  "kind": "qa-engineer",
- "last_verified": "2026-12-16T06:28:07Z",
- "location": "Hyderabad, Telangana, India (Remote)",
- "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/390768/logo",
+ "last_verified": "2026-12-16T17:34:46Z",
+ "location": "India",
+ "logo": "https://cdn-images.himalayas.app/lgeg27ev7ymhlr0a17m9mdqy03f4",
  "needs_review": false,
  "official": false,
  "posted_at": "2026-12-14T05:46:48Z",
- "repost": true,
+ "repost": false,
  "requirements": [
   "Log clear, reproducible defects with severity, priority, steps to reproduce, expected vs. actual results and supporting evidence (queries, screenshots, logs).",
   "Track defects through their full lifecycle and work with developers until they're closed.",
@@ -69,15 +66,24 @@
  },
  "seniority": "unspecified",
  "snippet": "ProArch is looking for a detail-oriented QA Engineer to test data and the pipelines that move it across our Microsoft data platform . You'll check that data stays accurate, complete and reliable through Azure Data Factory (ADF) pipelines, Microsoft Fabric workloads and MS SQL databases. The role needs strong manual testing skills, careful defect logging and hands-on experience with Azure DevOps (ADO). You'll also use",
- "source_primary": "Workable job marketplace",
+ "source_primary": "Himalayas",
  "sources": [
+  {
+   "id": "himalayas",
+   "job_id": "https://himalayas.app/companies/proarch/jobs/qa-engineer",
+   "kind": "board",
+   "name": "Himalayas",
+   "posted_at": "2026-12-16T13:32:47Z",
+   "seen_at": "2026-12-16T17:34:46Z",
+   "url": "https://himalayas.app/companies/proarch/jobs/qa-engineer?utm_source=api"
+  },
   {
    "id": "workable",
    "job_id": "b6cafc42-8463-427b-af6d-e79e1ef03b6e",
    "kind": "board",
    "name": "Workable job marketplace",
    "posted_at": "2026-12-14T05:46:48Z",
-   "seen_at": "2026-12-16T06:28:07Z",
+   "seen_at": "2026-12-16T17:34:46Z",
    "url": "https://jobs.workable.com/view/ozbnr9ZP4wtzFNFTdMh4KU/remote-qa-engineer-in-hyderabad-at-proarch"
   }
  ],
@@ -96,7 +102,7 @@
  ],
  "track": "software",
  "updated_at": null,
- "url": "https://jobs.workable.com/view/ozbnr9ZP4wtzFNFTdMh4KU/remote-qa-engineer-in-hyderabad-at-proarch",
+ "url": "https://himalayas.app/companies/proarch/jobs/qa-engineer?utm_source=api",
  "why": [
   "QA / test engineer role",
   "Already on your resume: Regression testing, Test cases & scenarios, Bug reporting",

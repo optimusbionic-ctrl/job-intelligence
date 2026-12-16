@@ -1,0 +1,30 @@
+{
+ "category": "Recruiter (client not named)",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-16T17:34:46Z",
+  "evidence": [
+   {
+    "detail": "QA Automation and manual Testing — Bangalore, Chennai, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-automation-and-manual-testing/snab-solutions/20256067",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-16T17:34:46Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "d3ef52458d",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "SNAB Solutions Hiring For IT Developer",
+ "slug": "snab-solutions-hiring-for-it-developer",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

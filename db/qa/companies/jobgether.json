@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-11T11:50:43Z",
+  "changed_at": "2026-12-16T17:34:46Z",
   "evidence": [
    {
-    "detail": "QA Automation Engineer — India",
+    "detail": "QA Engineer — India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://jobs.lever.co/jobgether/0229d7f6-b105-41a8-8ba8-2fdc582c47e6",
+    "url": "https://jobs.lever.co/jobgether/1aabb030-3876-48b4-82af-d65469b1c1bc",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "128c1d412d",
+  "sig": "eb2bf855d4",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
