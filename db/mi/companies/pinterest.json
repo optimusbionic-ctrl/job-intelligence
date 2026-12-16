@@ -17,9 +17,9 @@
    "apac": 0,
    "countries": [
     "United States",
-    "Ireland",
     "Singapore",
     "Canada",
+    "Ireland",
     "Japan",
     "Switzerland",
     "United Kingdom",
@@ -28,8 +28,8 @@
    "india": 0,
    "india_samples": [],
    "open_samples": [],
-   "remote": 67,
-   "restricted_remote": 67,
+   "remote": 66,
+   "restricted_remote": 66,
    "restricted_samples": [
     {
      "location": "San Francisco, CA, US; Remote, US",
@@ -53,17 +53,17 @@
     }
    ],
    "slug": "pinterest",
-   "total": 138,
+   "total": 135,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/pinterest",
    "worldwide": 0
   },
-  "changed_at": "2026-12-16T03:55:21Z",
+  "changed_at": "2026-12-16T15:08:32Z",
   "evidence": [
    {
-    "detail": "None are located in India or open worldwide; 67 remote roles are limited to named countries",
+    "detail": "None are located in India or open worldwide; 66 remote roles are limited to named countries",
     "kind": "board",
-    "label": "All 138 open roles are in United States, Ireland, Singapore, Canada and 4 more",
+    "label": "All 135 open roles are in United States, Singapore, Canada, Ireland and 4 more",
     "url": "https://boards.greenhouse.io/pinterest",
     "weight": -3
    },
@@ -85,7 +85,7 @@
   "first_checked_at": "2026-12-09T02:12:25Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "71fabd0bdc",
+  "sig": "00a3bf2d28",
   "summary": "No India-located roles found, but a current posting is open worldwide.",
   "verdict": "likely"
  },
