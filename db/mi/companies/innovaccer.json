@@ -1,0 +1,27 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-16T03:55:21Z",
+  "evidence": [
+   {
+    "detail": "Motion Designer 1 — Noida, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-designer-1/innovaccer/20254982",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-16T03:55:21Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "e3dd6a4612",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Innovaccer",
+ "slug": "innovaccer",
+ "tier": 1
+}

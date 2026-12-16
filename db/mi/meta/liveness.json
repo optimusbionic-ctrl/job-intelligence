@@ -237,6 +237,10 @@
    "at": "2026-11-19T00:28:32Z",
    "ats": null
   },
+  "delighthr": {
+   "at": "2026-12-16T03:55:21Z",
+   "ats": null
+  },
   "dentsu": {
    "at": "2026-12-04T18:55:12Z",
    "ats": null
@@ -641,6 +645,10 @@
     "type": "ashby"
    }
   },
+  "perakamedia": {
+   "at": "2026-12-16T03:55:21Z",
+   "ats": null
+  },
   "phase1eventsandexperiences": {
    "at": "2026-11-24T12:39:10Z",
    "ats": null
@@ -951,9 +959,10 @@
   }
  },
  "counts": {
-  "keep": 5,
-  "live": 79,
-  "stale": 135
+  "closed": 1,
+  "keep": 6,
+  "live": 94,
+  "stale": 120
  },
- "updated_at": "2026-12-15T13:10:13Z"
+ "updated_at": "2026-12-16T03:56:36Z"
 }

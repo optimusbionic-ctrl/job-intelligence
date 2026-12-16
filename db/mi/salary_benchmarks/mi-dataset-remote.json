@@ -1,14 +1,14 @@
 {
- "avg": 13610266,
+ "avg": 13581538,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 17762551,
+ "high": 17725059,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 9227299,
+ "low": 8839510,
  "market": "Remote (global)",
- "n": 15,
- "retrieved_at": "2026-12-15",
+ "n": 16,
+ "retrieved_at": "2026-12-16",
  "samples": [
   {
    "company": "GoFasti",
@@ -18,6 +18,15 @@
    "min": 33600,
    "title": "1212 - Motion Graphics Designer",
    "url": "https://himalayas.app/companies/gofasti/jobs/1212-motion-graphics-designer?utm_source=api"
+  },
+  {
+   "company": "TalentCross",
+   "currency": "USD",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+   "max": 48000,
+   "min": 36000,
+   "title": "Senior Brand & Motion Designer",
+   "url": "https://himalayas.app/companies/talentcross/jobs/senior-brand-motion-designer?utm_source=api"
   },
   {
    "company": "Smile Digital Health",

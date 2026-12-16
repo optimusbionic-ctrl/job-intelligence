@@ -1,27 +1,27 @@
 {
- "category": "Agency / studio",
+ "category": "AI",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-10T22:30:41Z",
+  "changed_at": "2026-12-16T03:55:21Z",
   "evidence": [
    {
-    "detail": "2D UI Motion Designer / Spine Animator — India",
+    "detail": "GenAI Senior Motion Designer — India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://jobs.lever.co/jobgether/407c6e4b-20d5-4f3f-9ba9-78022d94a35a",
+    "url": "https://jobs.lever.co/jobgether/4f55e4dd-a4fc-447e-93b2-185070b754bb",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-19T20:06:27Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "823028a746",
+  "sig": "5efedb6755",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "Jobgether",
  "slug": "jobgether",
- "tier": 2
+ "tier": 1
 }
