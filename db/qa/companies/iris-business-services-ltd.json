@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-16T06:28:07Z",
+  "evidence": [
+   {
+    "detail": "QA Engineer — Navi Mumbai, Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-engineer/iris-business-services-ltd/20256012",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-16T06:28:07Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "02450a5394",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "IRIS Business Services Ltd",
+ "slug": "iris-business-services-ltd",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

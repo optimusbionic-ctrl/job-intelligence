@@ -1,0 +1,31 @@
+{
+ "category": "Recruiter (client not named)",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-16T06:28:07Z",
+  "evidence": [
+   {
+    "detail": "QA Automation Tester - QA Testing — Coimbatore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-automation-tester-qa-testing/diraa-hr-services/20241313",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-16T06:28:07Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "0f1c929a7d",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://staticrect.shine.com/r/m/images/job_logo/3ca4f19ea474436bac97e33ad19fcc52.webp",
+ "name": "DIRAA HR SERVICES",
+ "slug": "diraa-hr-services",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

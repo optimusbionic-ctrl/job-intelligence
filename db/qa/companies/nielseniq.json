@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-16T06:28:07Z",
+  "evidence": [
+   {
+    "detail": "Software Test Engineer (Automation, RCA, functional testing) — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-test-engineer-automation-rca-functional-testing/nielseniq/20255252",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-16T06:28:07Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "b80aa7ddc2",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "NielsenIQ",
+ "slug": "nielseniq",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

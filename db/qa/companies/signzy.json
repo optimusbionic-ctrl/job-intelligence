@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-16T06:28:07Z",
+  "evidence": [
+   {
+    "detail": "QA-1 — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-1/signzy/20255205",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-16T06:28:07Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "14d955b133",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Signzy",
+ "slug": "signzy",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

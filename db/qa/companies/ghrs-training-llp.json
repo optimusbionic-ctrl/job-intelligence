@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-15T13:06:02Z",
+  "changed_at": "2026-12-16T06:28:07Z",
   "evidence": [
    {
-    "detail": "QA Automation Engineer - Test Automation Engineer, Software Test Engineer, Sdet — Pune, India",
+    "detail": "Software Tester - Playwright, Cucumber, Pytest — Pune, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-automation-engineer-test-automation-engineer-software-test-engineer-sdet/ghrs-training-llp/20240004",
+    "url": "https://www.shine.com/jobs/software-tester-playwright-cucumber-pytest/ghrs-training-llp/20240057",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-15T13:06:02Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "b5bedc87b9",
+  "sig": "718c3b1203",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

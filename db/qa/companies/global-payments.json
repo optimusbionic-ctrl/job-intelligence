@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-16T06:28:07Z",
+  "evidence": [
+   {
+    "detail": "Manual Automation Test Engineer (.NET, C , API)_4+Yrs_Pune — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/manual-automation-test-engineer-net-c-api-4yrs-pune/global-payments/20252423",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-16T06:28:07Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "7d82578ab2",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Global Payments",
+ "slug": "global-payments",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
