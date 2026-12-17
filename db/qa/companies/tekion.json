@@ -19,7 +19,7 @@
     "United States",
     "Canada"
    ],
-   "india": 56,
+   "india": 50,
    "india_samples": [
     {
      "location": "Bangalore HQ",
@@ -43,18 +43,13 @@
     }
    ],
    "open_samples": [],
-   "remote": 19,
-   "restricted_remote": 19,
+   "remote": 18,
+   "restricted_remote": 18,
    "restricted_samples": [
     {
      "location": "Virtual - United States",
      "title": "Account Development Representative I",
      "url": "https://jobs.ashbyhq.com/Tekion/c7db0289-baa8-490b-9e1f-4e4bae7f18b1"
-    },
-    {
-     "location": "Virtual - United States",
-     "title": "Account Development Representative I",
-     "url": "https://jobs.ashbyhq.com/Tekion/3e72a436-859b-47d9-8911-c53245aadbf5"
     },
     {
      "location": "Virtual - California (Bay Area)",
@@ -65,20 +60,25 @@
      "location": "Virtual - United States",
      "title": "Commercial Counsel",
      "url": "https://jobs.ashbyhq.com/Tekion/8b207ba2-2e2b-4baa-b7e8-4cbaf8290fd5"
+    },
+    {
+     "location": "Virtual - Texas",
+     "title": "Customer Value Architect (Retail And Analytics)",
+     "url": "https://jobs.ashbyhq.com/Tekion/efe15c5d-721b-4f57-bf11-4d6872a84d09"
     }
    ],
    "slug": "tekion",
-   "total": 82,
+   "total": 75,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/tekion",
    "worldwide": 0
   },
-  "changed_at": "2026-12-17T10:27:51Z",
+  "changed_at": "2026-12-17T16:56:27Z",
   "evidence": [
    {
     "detail": "Architect, Software Engineering - Frontend - Integration  (Bangalore HQ); Architect, Software Engineering - Integration  (Bangalore HQ); Associate Architect Fullstack (Bangalore HQ • Chennai Regional Office)",
     "kind": "board",
-    "label": "56 of 82 open roles are located in India",
+    "label": "50 of 75 open roles are located in India",
     "url": "https://jobs.ashbyhq.com/tekion",
     "weight": 5
    },
@@ -93,8 +93,8 @@
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "890b90aac8",
-  "summary": "56 of 82 open roles are located in India.",
+  "sig": "a578081381",
+  "summary": "50 of 75 open roles are located in India.",
   "verdict": "yes"
  },
  "name": "Tekion",

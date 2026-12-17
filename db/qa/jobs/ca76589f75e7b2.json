@@ -1,0 +1,117 @@
+{
+ "apply_url": "https://job-boards.greenhouse.io/newsweek/jobs/4734095006",
+ "board_apply": null,
+ "category": "Other",
+ "comp_potential": "unknown",
+ "company": "Newsweek",
+ "company_slug": "newsweek",
+ "concerns": [
+  "Mentions test automation — be ready to discuss it or show a small script",
+  "Also asks for: Programming",
+  "Pay not disclosed — ask for the range early"
+ ],
+ "contacts_count": 0,
+ "content_hash": "8effcfddb635",
+ "date_quality": "exact",
+ "deadline": "2027-02-15T03:05:47Z",
+ "employment": "full-time",
+ "first_seen": "2026-12-17T16:56:27Z",
+ "fit": 81,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "ca76589f75e7b2",
+ "include_reason": "QA / test engineer title",
+ "india": {
+  "cities": [],
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
+  "visa": false
+ },
+ "kind": "qa-engineer",
+ "last_verified": "2026-12-17T16:56:27Z",
+ "location": "India",
+ "logo": "https://cdn-images.himalayas.app/ltd41qwmsl8g46a6eqrr7k0hkcj7",
+ "needs_review": false,
+ "official": true,
+ "posted_at": "2026-12-15T16:46:39Z",
+ "repost": false,
+ "requirements": [
+  "Strong professional experience developing and maintaining production web applications using React and Next.js .",
+  "Strong proficiency in JavaScript (ES6+), TypeScript, HTML5, and modern CSS .",
+  "Solid understanding of React fundamentals, including hooks, component composition, state management, and rendering behavior.",
+  "Experience with Next.js routing, data fetching, server-side rendering, static generation, and modern application architecture.",
+  "Experience integrating frontend applications with RESTful APIs and GraphQL .",
+  "Strong understanding of responsive design, cross-browser compatibility, and accessibility best practices.",
+  "Experience optimizing web applications for performance, including Core Web Vitals, asset loading, and rendering efficiency."
+ ],
+ "responsibilities": [
+  "Newsweek is looking for a Frontend Software Engineer to help build, maintain, and enhance the digital experiences that serve our readers across our publishing platforms.",
+  "In this role, you will focus primarily on React, Next.js, TypeScript, and modern frontend engineering , developing fast, responsive, accessible, and scalable web applications that deliver content to a large and diverse audience.",
+  "You will work on a modern, API-driven frontend architecture, building reusable components, integrating content and backend services, and optimizing the performance and reliability of our digital products.",
+  "We are looking for an engineer who combines strong frontend fundamentals with a modern, AI-assisted approach to software development. You should be comfortable leveraging AI tools to accelerate development, improve code quality, solve problems, and streamline engineering workflows while maintaining ownership of the solutions you deliver.",
+  "The ideal candidate has solid experience building production-grade applications with React and Next.js, understands modern web performance and frontend architecture, and can collaborate effectively with design, product, backend, and engineering teams."
+ ],
+ "salary": {
+  "state": "unavailable"
+ },
+ "scores": {
+  "ai": 92,
+  "comp": 60,
+  "company": 66,
+  "location": 100,
+  "seniority": 84,
+  "skill": 79
+ },
+ "seniority": "unspecified",
+ "snippet": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York City, Newsweek also publishes international editions in EMEA and Asia.\n Frontend Software Engineer\n (React / Next.js)\n Co",
+ "source_primary": "Newsweek careers (Greenhouse)",
+ "sources": [
+  {
+   "id": "greenhouse",
+   "job_id": "gh:newsweek:4734095006",
+   "kind": "ats",
+   "name": "Newsweek careers (Greenhouse)",
+   "posted_at": "2026-12-15T16:46:39Z",
+   "seen_at": "2026-12-17T16:56:27Z",
+   "url": "https://job-boards.greenhouse.io/newsweek/jobs/4734095006"
+  },
+  {
+   "id": "himalayas",
+   "job_id": "https://himalayas.app/companies/newsweek/jobs/qa-engineer-134570127",
+   "kind": "board",
+   "name": "Himalayas",
+   "posted_at": "2026-12-17T03:05:48Z",
+   "seen_at": "2026-12-17T16:56:27Z",
+   "url": "https://himalayas.app/companies/newsweek/jobs/qa-engineer-134570127?utm_source=api"
+  }
+ ],
+ "specializations": [
+  "Windows / PC",
+  "Mobile apps",
+  "Web apps"
+ ],
+ "status": "verified",
+ "tier": 3,
+ "title": "QA Engineer",
+ "tools": [
+  "Regression testing",
+  "Compatibility testing",
+  "UI testing",
+  "Test automation",
+  "Programming"
+ ],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://job-boards.greenhouse.io/newsweek/jobs/4734095006",
+ "why": [
+  "QA / test engineer role",
+  "Already on your resume: Regression testing, Compatibility testing, UI testing",
+  "Platforms you test on: Windows / PC, Mobile apps",
+  "Location lists India"
+ ],
+ "work_mode": "remote",
+ "years_max": null,
+ "years_min": null
+}
