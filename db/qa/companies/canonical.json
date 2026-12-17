@@ -42,17 +42,17 @@
    "restricted_remote": 0,
    "restricted_samples": [],
    "slug": "canonical",
-   "total": 316,
+   "total": 320,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/canonical",
-   "worldwide": 94
+   "worldwide": 97
   },
-  "changed_at": "2026-11-16T06:20:39Z",
+  "changed_at": "2026-12-17T10:27:51Z",
   "evidence": [
    {
     "detail": "Alliances & Channels Leader (Home Based - Americas; Home based - EMEA; Home based - Worldwide); Alliances Field Engineer (Home based - Worldwide); Associate Linux Support Engineer (Home based - Worldwide)",
     "kind": "board",
-    "label": "125 open roles are open worldwide or to APAC",
+    "label": "128 open roles are open worldwide or to APAC",
     "url": "https://boards.greenhouse.io/canonical",
     "weight": 3
    },
@@ -74,8 +74,8 @@
   "first_checked_at": "2026-11-16T06:20:39Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "fa21d9cafb",
-  "summary": "No India-located roles found, but 125 open roles are open worldwide or to APAC.",
+  "sig": "63166c607b",
+  "summary": "No India-located roles found, but 128 open roles are open worldwide or to APAC.",
   "verdict": "likely"
  },
  "inferred": true,

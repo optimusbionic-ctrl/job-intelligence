@@ -1,5 +1,5 @@
 {
- "apply_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166935204-software-test-engineer-playwright-typescript-api-testing-jira-confluence-?oga=true",
+ "apply_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165214959-software-test-engineer-automation-rca-functional-testing-?oga=true",
  "board_apply": null,
  "category": "Other",
  "comp_potential": "unknown",
@@ -7,19 +7,18 @@
  "company_slug": "nielseniq",
  "concerns": [
   "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
-  "Also asks for: Test management (TestRail/Zephyr), API testing, Programming",
-  "Asks for 4+ years — you have about 2.5",
+  "Also asks for: Test management (TestRail/Zephyr), API testing, SQL / databases",
   "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
   "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "3aec16d4573c",
+ "content_hash": "39d1807d3390",
  "date_quality": "exact",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-12-16T06:28:07Z",
- "fit": 64,
+ "fit": 68,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -35,7 +34,7 @@
   "visa": false
  },
  "kind": "automation",
- "last_verified": "2026-12-16T17:34:46Z",
+ "last_verified": "2026-12-17T10:27:51Z",
  "location": "Pune, MH, India",
  "logo": null,
  "needs_review": false,
@@ -52,29 +51,20 @@
   "comp": 60,
   "company": 66,
   "location": 78,
-  "seniority": 72,
+  "seniority": 94,
   "skill": 53
  },
  "seniority": "unspecified",
- "snippet": "Job Description \n\n• Ability to work with ambiguous requirements, identify gaps, uncover implicit business rules, and define comprehensive test coverage.\n\n• Strong understanding of BDD and experience collaborating with Product Owners and Developers\n\n• Thorough understanding of SDLC , Agile methodologies, and quality engineering practices.\n\n• Ability to define and implement product-level test strategies, test plans, an",
+ "snippet": "• Ability to work with ambiguous requirements, identify gaps, uncover implicit business rules, and define comprehensive test coverage.\n\n• Strong understanding of BDD and experience collaborating with Product Owners and Developers to create executable specifications using Cucumber/Gherkin .\n\n• Thorough understanding of SDLC , Agile methodologies, and quality engineering practices.\n\n• Ability to define and implement pr",
  "source_primary": "NielsenIQ careers (SmartRecruiters)",
  "sources": [
-  {
-   "id": "smartrecruiters",
-   "job_id": "sr:nielseniq:744000166935204",
-   "kind": "ats",
-   "name": "NielsenIQ careers (SmartRecruiters)",
-   "posted_at": "2026-12-14T12:23:06Z",
-   "seen_at": "2026-12-16T17:34:46Z",
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166935204-software-test-engineer-playwright-typescript-api-testing-jira-confluence-"
-  },
   {
    "id": "smartrecruiters",
    "job_id": "sr:nielseniq:744000165214959",
    "kind": "ats",
    "name": "NielsenIQ careers (SmartRecruiters)",
    "posted_at": "2026-12-04T11:00:06Z",
-   "seen_at": "2026-12-16T17:34:46Z",
+   "seen_at": "2026-12-17T10:27:51Z",
    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165214959-software-test-engineer-automation-rca-functional-testing-"
   },
   {
@@ -83,33 +73,36 @@
    "kind": "board",
    "name": "Shine.com",
    "posted_at": "2026-12-15T18:34:09Z",
-   "seen_at": "2026-12-16T17:34:46Z",
+   "seen_at": "2026-12-17T10:27:51Z",
    "url": "https://www.shine.com/jobs/software-test-engineer-automation-rca-functional-testing/nielseniq/20255252"
   }
  ],
  "specializations": [],
  "status": "verified",
  "tier": 3,
- "title": "Software Test Engineer (Playwright, TypeScript, API Testing, Jira, Confluence)",
+ "title": "Software Test Engineer (Automation, RCA, functional testing)",
  "tools": [
+  "Functional testing",
   "Test cases & scenarios",
   "Bug reporting",
   "Jira",
   "Google Sheets / Excel",
   "Test management (TestRail/Zephyr)",
   "API testing",
+  "SQL / databases",
   "Test automation",
   "Programming",
   "Agile / Scrum"
  ],
  "track": "software",
  "updated_at": "2026-12-15T18:34:09Z",
- "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166935204-software-test-engineer-playwright-typescript-api-testing-jira-confluence-",
+ "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165214959-software-test-engineer-automation-rca-functional-testing-",
  "why": [
-  "Already on your resume: Test cases & scenarios, Bug reporting, Jira, Google Sheets / Excel",
+  "Already on your resume: Functional testing, Test cases & scenarios, Bug reporting, Jira, Google Sheets / Excel",
+  "Asks for 3+ years — you have about 2.5",
   "Location lists India"
  ],
  "work_mode": "onsite",
  "years_max": 7,
- "years_min": 4
+ "years_min": 3
 }

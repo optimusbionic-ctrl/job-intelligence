@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-02T17:57:45Z",
+  "changed_at": "2026-12-17T10:30:09Z",
   "evidence": [
    {
-    "detail": "Senior Motion Artist / Video Editor — Gurugram, Haryana, India",
+    "detail": "Senior Motion Designer — Bangalore, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://jobs.workable.com/view/oR58mHhoAX8LCQkCLjKxMD/senior-motion-artist-%2F-video-editor-in-gurugram-at-weekday-ai",
+    "url": "https://www.shine.com/jobs/senior-motion-designer/weekday-ai/20180367",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-17T12:43:13Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "7762e36cac",
+  "sig": "37de5e9e54",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

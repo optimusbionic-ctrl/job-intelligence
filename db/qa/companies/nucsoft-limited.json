@@ -1,29 +1,29 @@
 {
- "category": "Other",
+ "category": "Fintech",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-16T06:28:07Z",
+  "changed_at": "2026-12-17T10:27:51Z",
   "evidence": [
    {
-    "detail": "Urgent Opening For QA Tester- Mumbai Andheri Location — Navi Mumbai, Mumbai City, India",
+    "detail": "QA Engineer - QA Tester, Manual Testing, API Testing — Navi Mumbai, Mumbai City, Thane, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/urgent-opening-for-qa-tester-mumbai-andheri-location/nucsoft-limited/20248308",
+    "url": "https://www.shine.com/jobs/qa-engineer-qa-tester-manual-testing-api-testing/nucsoft-limited/20257881",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-11T11:50:43Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "bc6eb24d73",
+  "sig": "b0a7cf06ae",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "NUCSOFT LIMITED",
  "slug": "nucsoft-limited",
- "tier": 3,
+ "tier": 1,
  "tracks": [
   "software"
  ]

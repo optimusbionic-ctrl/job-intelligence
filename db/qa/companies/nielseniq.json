@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-16T17:34:46Z",
+  "changed_at": "2026-12-17T10:27:51Z",
   "evidence": [
    {
-    "detail": "Software Test Engineer (Playwright, TypeScript, API Testing, Jira, Confluence) — Pune, MH, India",
+    "detail": "Software Test Engineer (Automation, RCA, functional testing) — Pune, MH, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166935204-software-test-engineer-playwright-typescript-api-testing-jira-confluence-",
+    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165214959-software-test-engineer-automation-rca-functional-testing-",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-16T06:28:07Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "b245879c9a",
+  "sig": "5e15f11d95",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
