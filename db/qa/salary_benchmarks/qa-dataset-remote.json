@@ -1,14 +1,14 @@
 {
- "avg": 5064302,
+ "avg": 5071746,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 7182102,
+ "high": 7561513,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 1864370,
+ "low": 1852953,
  "market": "Remote (global)",
- "n": 13,
- "retrieved_at": "2026-12-16",
+ "n": 14,
+ "retrieved_at": "2026-12-17",
  "samples": [
   {
    "company": "GSB Solutions",
@@ -108,6 +108,15 @@
    "min": 57200,
    "title": "Insurance Quality Assurance Specialist",
    "url": "https://jobs.lever.co/jobgether/33f614fd-9993-4e19-92f8-7744de15873d"
+  },
+  {
+   "company": "Jobgether",
+   "currency": "USD",
+   "location": "Canada",
+   "max": 95000,
+   "min": 70000,
+   "title": "Test Automation Engineer",
+   "url": "https://jobs.lever.co/jobgether/0c2a6a49-f75c-4170-8b62-3484c76c3601"
   },
   {
    "company": "OpenDataJobs",

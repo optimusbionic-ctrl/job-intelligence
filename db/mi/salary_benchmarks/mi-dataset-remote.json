@@ -5,11 +5,20 @@
  "high": 17751112,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 8852503,
+ "low": 8032469,
  "market": "Remote (global)",
- "n": 15,
+ "n": 16,
  "retrieved_at": "2026-12-17",
  "samples": [
+  {
+   "company": "Volga Partners",
+   "currency": "USD",
+   "location": "India",
+   "max": 40000,
+   "min": 36000,
+   "title": "AI Performance Evaluator, Film, Theatre & Animation | Hindi Language Expertise",
+   "url": "https://himalayas.app/companies/volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-hindi-language-expertise?utm_source=api"
+  },
   {
    "company": "GoFasti",
    "currency": "USD",
