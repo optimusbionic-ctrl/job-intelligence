@@ -1,86 +1,23 @@
 {
- "ats": {
-  "slug": "newsweek",
-  "type": "greenhouse"
- },
  "category": "Other",
  "classification": "Inferred from job description",
  "india_hiring": {
-  "board": {
-   "apac": 0,
-   "countries": [
-    "United States",
-    "United Kingdom",
-    "Argentina",
-    "Uruguay",
-    "India"
-   ],
-   "india": 2,
-   "india_samples": [
-    {
-     "location": "Remote, India",
-     "title": "AI Engineer",
-     "url": "https://job-boards.greenhouse.io/newsweek/jobs/4731802006"
-    },
-    {
-     "location": "Remote, India",
-     "title": "QA Engineer ",
-     "url": "https://job-boards.greenhouse.io/newsweek/jobs/4734096006"
-    }
-   ],
-   "open_samples": [],
-   "remote": 22,
-   "restricted_remote": 20,
-   "restricted_samples": [
-    {
-     "location": "Remote, Argentina",
-     "title": "AI Engineer",
-     "url": "https://job-boards.greenhouse.io/newsweek/jobs/4731801006"
-    },
-    {
-     "location": "Remote, Argentina",
-     "title": "Backend Software Engineer",
-     "url": "https://job-boards.greenhouse.io/newsweek/jobs/4731795006"
-    },
-    {
-     "location": "Remote, United Kingdom",
-     "title": "Backend Software Engineer",
-     "url": "https://job-boards.greenhouse.io/newsweek/jobs/4731797006"
-    },
-    {
-     "location": "Remote, United States",
-     "title": "Commercial Counsel",
-     "url": "https://job-boards.greenhouse.io/newsweek/jobs/4728768006"
-    }
-   ],
-   "slug": "newsweek",
-   "total": 32,
-   "type": "greenhouse",
-   "url": "https://boards.greenhouse.io/newsweek",
-   "worldwide": 0
-  },
-  "changed_at": "2026-12-17T16:56:27Z",
+  "board": null,
+  "changed_at": "2026-12-17T21:07:12Z",
   "evidence": [
    {
-    "detail": "AI Engineer (Remote, India); QA Engineer  (Remote, India)",
-    "kind": "board",
-    "label": "2 of 32 open roles are located in India",
-    "url": "https://boards.greenhouse.io/newsweek",
-    "weight": 5
-   },
-   {
-    "detail": "QA Engineer — India",
+    "detail": "QA Engineer — Remote, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://job-boards.greenhouse.io/newsweek/jobs/4734095006",
+    "url": "https://job-boards.greenhouse.io/newsweek/jobs/4734096006",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-17T16:56:27Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "025846d141",
-  "summary": "2 of 32 open roles are located in India.",
+  "sig": "706091bdf0",
+  "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
