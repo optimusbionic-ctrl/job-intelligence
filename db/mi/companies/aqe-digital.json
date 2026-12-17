@@ -1,0 +1,27 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-17T15:44:25Z",
+  "evidence": [
+   {
+    "detail": "Motion & Visual Graphics Designer — Ahmedabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-visual-graphics-designer/aqe-digital/20264471",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-17T15:44:25Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "439bfdac8d",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "AQe Digital",
+ "slug": "aqe-digital",
+ "tier": 1
+}
