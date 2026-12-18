@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-18T12:31:41Z",
+  "evidence": [
+   {
+    "detail": "Software Tester (Manual & Automation) — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-tester-manual-automation/gdtc/20261020",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-18T12:31:41Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "ffe99ae46c",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "GDTC",
+ "slug": "gdtc",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

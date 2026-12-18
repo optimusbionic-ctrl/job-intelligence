@@ -23,14 +23,9 @@
    "india": 0,
    "india_samples": [],
    "open_samples": [],
-   "remote": 7,
-   "restricted_remote": 6,
+   "remote": 6,
+   "restricted_remote": 5,
    "restricted_samples": [
-    {
-     "location": "Remote",
-     "title": " Technical Support Engineer",
-     "url": "https://jobs.ashbyhq.com/PostHog/db808740-242e-4a40-ad43-d41f26c049d7"
-    },
     {
      "location": "Hybrid (UK)",
      "title": "AI Research Engineer",
@@ -45,20 +40,25 @@
      "location": "Remote",
      "title": "Product Manager, Observability (ex-founder or ex-product engineer)",
      "url": "https://jobs.ashbyhq.com/PostHog/3c592b84-8b34-4ae4-ae23-cadce8f2212d"
+    },
+    {
+     "location": "Remote (US)",
+     "title": "Site Reliability Engineer (US - Pacific/mountain time)",
+     "url": "https://jobs.ashbyhq.com/PostHog/1464036f-94d5-4dbd-aef8-fe99246a26d4"
     }
    ],
    "slug": "posthog",
-   "total": 7,
+   "total": 6,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/posthog",
    "worldwide": 0
   },
-  "changed_at": "2026-12-18T05:52:57Z",
+  "changed_at": "2026-12-18T12:34:13Z",
   "evidence": [
    {
-    "detail": "None are located in India or open worldwide; 6 remote roles are limited to named countries",
+    "detail": "None are located in India or open worldwide; 5 remote roles are limited to named countries",
     "kind": "board",
-    "label": "All 7 open roles are in US | EU, United States and United Kingdom",
+    "label": "All 6 open roles are in US | EU, United States and United Kingdom",
     "url": "https://jobs.ashbyhq.com/posthog",
     "weight": -3
    }
@@ -66,8 +66,8 @@
   "first_checked_at": "2026-11-29T21:51:13Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "a68aca58ec",
-  "summary": "All 7 open roles are in US | EU, United States and United Kingdom. None are located in India or open worldwide; 6 remote roles are limited to named countries.",
+  "sig": "215c99c879",
+  "summary": "All 6 open roles are in US | EU, United States and United Kingdom. None are located in India or open worldwide; 5 remote roles are limited to named countries.",
   "verdict": "no"
  },
  "logo": "https://cdn.dribbble.com/userupload/49776930/file/1dc5aee9e654650f71d95ab592b413eb.png?resize=24x24",
