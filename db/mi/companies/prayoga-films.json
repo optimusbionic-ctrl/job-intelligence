@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-18T05:52:57Z",
+  "evidence": [
+   {
+    "detail": "Motion Designer — Ahmedabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-designer/prayoga-films/20284358",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-18T05:52:57Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "4376993ace",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "prayoga films",
+ "slug": "prayoga-films",
+ "tier": 3
+}

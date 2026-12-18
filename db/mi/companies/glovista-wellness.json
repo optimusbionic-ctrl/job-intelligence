@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-18T05:52:57Z",
+  "evidence": [
+   {
+    "detail": "Senior Motion Graphic Designer — Gurugram, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-motion-graphic-designer/glovista-wellness/20284266",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-18T05:52:57Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "52057509fb",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Glovista Wellness",
+ "slug": "glovista-wellness",
+ "tier": 3
+}

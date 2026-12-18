@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-18T05:52:57Z",
+  "evidence": [
+   {
+    "detail": "Multimedia Designer — Kolkata, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/multimedia-designer/zan-services/20293242",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-18T05:52:57Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "dd4ca3bac7",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Zan Services",
+ "slug": "zan-services",
+ "tier": 3
+}

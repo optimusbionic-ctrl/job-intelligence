@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-18T05:52:57Z",
+  "evidence": [
+   {
+    "detail": "Video Animator — Bhubaneswar, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/video-animator/sixsense-digital/20292695",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-18T05:52:57Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "ca744f2572",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "SixSense Digital",
+ "slug": "sixsense-digital",
+ "tier": 3
+}

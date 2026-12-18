@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-10-20T13:44:34Z",
+  "changed_at": "2026-12-18T05:50:42Z",
   "evidence": [
    {
-    "detail": "Quality Assurance Engineer — Mumbai City, India",
+    "detail": "Quality Assurance Engineer - QA, QC, Quality Control — Navi Mumbai, Mumbai City, Pune, Thane, Raigad, Vasai, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/quality-assurance-engineer/sourcemind-management-pvt-ltd/19802119",
+    "url": "https://www.shine.com/jobs/quality-assurance-engineer-qa-qc-quality-control/sourcemind-management-pvt-ltd/20297455",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-20T13:44:34Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "abcf9ad60b",
+  "sig": "e0235e943b",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
