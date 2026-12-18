@@ -19,17 +19,12 @@
     "United States",
     "Canada"
    ],
-   "india": 34,
+   "india": 31,
    "india_samples": [
     {
      "location": "Bangalore HQ",
      "title": "Architect, Software Engineering - Frontend - Integration ",
      "url": "https://jobs.ashbyhq.com/Tekion/6b7a5781-860e-4a8c-ad2b-b9713cdf2a3b"
-    },
-    {
-     "location": "Bangalore HQ",
-     "title": "Architect, Software Engineering - Integration ",
-     "url": "https://jobs.ashbyhq.com/Tekion/c9eca2e7-075a-4e1e-9697-61f521d48316"
     },
     {
      "location": "Bangalore HQ • Chennai Regional Office",
@@ -40,11 +35,16 @@
      "location": "Bangalore HQ",
      "title": "Associate Principal Graphic Designer",
      "url": "https://jobs.ashbyhq.com/Tekion/1c6ab033-1734-4d45-bcf9-cbedfee319f0"
+    },
+    {
+     "location": "Bangalore HQ",
+     "title": "Customer Support Engineer I",
+     "url": "https://jobs.ashbyhq.com/Tekion/1e16c930-4875-4d87-8114-dfd64278284c"
     }
    ],
    "open_samples": [],
-   "remote": 18,
-   "restricted_remote": 18,
+   "remote": 17,
+   "restricted_remote": 17,
    "restricted_samples": [
     {
      "location": "Virtual - United States",
@@ -68,17 +68,17 @@
     }
    ],
    "slug": "tekion",
-   "total": 59,
+   "total": 55,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/tekion",
    "worldwide": 0
   },
-  "changed_at": "2026-12-18T12:31:41Z",
+  "changed_at": "2026-12-18T17:53:31Z",
   "evidence": [
    {
-    "detail": "Architect, Software Engineering - Frontend - Integration  (Bangalore HQ); Architect, Software Engineering - Integration  (Bangalore HQ); Associate Architect Fullstack (Bangalore HQ • Chennai Regional Office)",
+    "detail": "Architect, Software Engineering - Frontend - Integration  (Bangalore HQ); Associate Architect Fullstack (Bangalore HQ • Chennai Regional Office); Associate Principal Graphic Designer (Bangalore HQ)",
     "kind": "board",
-    "label": "34 of 59 open roles are located in India",
+    "label": "31 of 55 open roles are located in India",
     "url": "https://jobs.ashbyhq.com/tekion",
     "weight": 5
    },
@@ -93,8 +93,8 @@
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "619d1f222d",
-  "summary": "34 of 59 open roles are located in India.",
+  "sig": "f0e3c3723c",
+  "summary": "31 of 55 open roles are located in India.",
   "verdict": "yes"
  },
  "name": "Tekion",

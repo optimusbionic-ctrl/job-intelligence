@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-18T17:53:31Z",
+  "evidence": [
+   {
+    "detail": "Testing & Quality Engineer — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/testing-quality-engineer/shreeram-electromech/20279791",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-18T17:53:31Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "c496bddd48",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Shreeram Electromech",
+ "slug": "shreeram-electromech",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
