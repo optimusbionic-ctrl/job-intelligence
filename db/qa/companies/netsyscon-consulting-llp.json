@@ -1,0 +1,30 @@
+{
+ "category": "Recruiter (client not named)",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-18T00:29:32Z",
+  "evidence": [
+   {
+    "detail": "Software Tester - Software Testing — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-tester-software-testing/netsyscon-consulting-llp/20275753",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-18T00:29:32Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "dc77262400",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "NetSysCon Consulting LLP",
+ "slug": "netsyscon-consulting-llp",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

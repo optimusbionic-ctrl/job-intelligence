@@ -18,14 +18,13 @@
    "countries": [
     "US | EU",
     "United States",
-    "European Union",
     "United Kingdom"
    ],
    "india": 0,
    "india_samples": [],
    "open_samples": [],
-   "remote": 9,
-   "restricted_remote": 8,
+   "remote": 8,
+   "restricted_remote": 7,
    "restricted_samples": [
     {
      "location": "Remote",
@@ -38,9 +37,9 @@
      "url": "https://jobs.ashbyhq.com/PostHog/8dc3f33a-b930-4c54-b4c4-3e6bd2ff28d3"
     },
     {
-     "location": "Remote • Remote",
-     "title": "Animator & Motion Graphics Designer",
-     "url": "https://jobs.ashbyhq.com/PostHog/4a8a1ee5-aa45-447e-a438-919b4577f14d"
+     "location": "Remote",
+     "title": "Controller",
+     "url": "https://jobs.ashbyhq.com/PostHog/1874d678-a9de-4912-a866-9fe42dbecbe3"
     },
     {
      "location": "Remote • Remote",
@@ -49,17 +48,17 @@
     }
    ],
    "slug": "posthog",
-   "total": 9,
+   "total": 8,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/posthog",
    "worldwide": 0
   },
-  "changed_at": "2026-12-17T21:09:42Z",
+  "changed_at": "2026-12-18T00:31:58Z",
   "evidence": [
    {
-    "detail": "None are located in India or open worldwide; 8 remote roles are limited to named countries",
+    "detail": "None are located in India or open worldwide; 7 remote roles are limited to named countries",
     "kind": "board",
-    "label": "All 9 open roles are in US | EU, United States, European Union and United Kingdom",
+    "label": "All 8 open roles are in US | EU, United States and United Kingdom",
     "url": "https://jobs.ashbyhq.com/posthog",
     "weight": -3
    }
@@ -67,8 +66,8 @@
   "first_checked_at": "2026-11-29T21:51:13Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "6d49efcf3a",
-  "summary": "All 9 open roles are in US | EU, United States, European Union and United Kingdom. None are located in India or open worldwide; 8 remote roles are limited to named countries.",
+  "sig": "75fbf741cd",
+  "summary": "All 8 open roles are in US | EU, United States and United Kingdom. None are located in India or open worldwide; 7 remote roles are limited to named countries.",
   "verdict": "no"
  },
  "logo": "https://cdn.dribbble.com/userupload/49776930/file/1dc5aee9e654650f71d95ab592b413eb.png?resize=24x24",
