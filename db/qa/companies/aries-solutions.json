@@ -1,0 +1,31 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T23:26:27Z",
+  "evidence": [
+   {
+    "detail": "QA Analyst Pipeline — India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://himalayas.app/companies/aries-solutions/jobs/qa-analyst-pipeline?utm_source=api",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T23:26:27Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "8682208175",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://cdn-images.himalayas.app/79n5f8n40pmxun3cv9lq4clxxi16",
+ "name": "Aries Solutions",
+ "slug": "aries-solutions",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
