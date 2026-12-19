@@ -1,29 +1,29 @@
 {
- "category": "Fintech",
+ "category": "Other",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-25T11:33:45Z",
+  "changed_at": "2026-12-19T06:54:29Z",
   "evidence": [
    {
-    "detail": "QA Engineer - BFS, Banking, Manual — Ahmednagar, Maharashtra, India",
+    "detail": "Manual Tester - Manual Testing, Healthcare — Navi Mumbai, Mumbai City, Thane, Vasai, Kalyan, Panvel, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-engineer-bfs-banking-manual/honeybee-tech-solutions-private-limited/20131392",
+    "url": "https://www.shine.com/jobs/manual-tester-manual-testing-healthcare/honeybee-tech-solutions-private-limited/20316495",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-25T11:33:45Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "6148c69945",
+  "sig": "4961aa5ac1",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "Honeybee Tech Solutions Private Limited",
  "slug": "honeybee-tech-solutions-private-limited",
- "tier": 1,
+ "tier": 3,
  "tracks": [
   "software"
  ]

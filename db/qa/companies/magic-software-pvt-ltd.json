@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T06:54:29Z",
+  "evidence": [
+   {
+    "detail": "Internal Auditor - Quality Assurance, Risk, Compliance — Noida, Gurugram, Ghaziabad, Faridabad, Delhi, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/internal-auditor-quality-assurance-risk-compliance/magic-software-pvtltd/20270506",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T06:54:29Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "b0642f1b5c",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "MAGIC SOFTWARE PVT.LTD.",
+ "slug": "magic-software-pvt-ltd",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

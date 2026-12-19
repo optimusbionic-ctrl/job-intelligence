@@ -1,0 +1,30 @@
+{
+ "category": "Recruiter (client not named)",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T06:54:29Z",
+  "evidence": [
+   {
+    "detail": "Quality Assurance Engineer - QC, QA — Noida, Gurugram, Rewari, Ghaziabad, Faridabad, Delhi, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/quality-assurance-engineer-qc-qa/orbit-global-hr-consultants/20246269",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T06:54:29Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "fc852384ad",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Orbit Global HR Consultants",
+ "slug": "orbit-global-hr-consultants",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

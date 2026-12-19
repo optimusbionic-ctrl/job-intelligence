@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T06:58:24Z",
+  "evidence": [
+   {
+    "detail": "Video Editor - Video Editing, Visual Storytelling, Motion Graphics — Navi Mumbai, Mumbai City, Thane, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/video-editor-video-editing-visual-storytelling-motion-graphics/avatajob/20257834",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T06:58:24Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "f77ed52898",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "AVATAJOB",
+ "slug": "avatajob",
+ "tier": 3
+}

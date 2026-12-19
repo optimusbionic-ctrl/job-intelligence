@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-19T01:11:11Z",
+  "changed_at": "2026-12-19T06:54:29Z",
   "evidence": [
    {
-    "detail": "Associate QA Analyst - (Swing Shift) (Mumbai) — Mumbai City, India",
+    "detail": "Test Engineer/ Sr Test Engineer (Wealth/ Mutual fund) (Mumbai) — Mumbai City, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/associate-qa-analyst-swing-shift-mumbai/nameless/19887015",
+    "url": "https://www.shine.com/jobs/test-engineer-sr-test-engineer-wealth-mutual-fund-mumbai/nameless/20180205",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-23T14:44:10Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "fa2527afde",
+  "sig": "6e75630d3b",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

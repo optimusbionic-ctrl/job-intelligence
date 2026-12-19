@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T06:58:24Z",
+  "evidence": [
+   {
+    "detail": "3D Motion Graphic Designer — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/3d-motion-graphic-designer/mvp-consults-private-limited/20279947",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T06:58:24Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "2cdf60373a",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "MVP Consults Private Limited",
+ "slug": "mvp-consults-private-limited",
+ "tier": 3
+}
