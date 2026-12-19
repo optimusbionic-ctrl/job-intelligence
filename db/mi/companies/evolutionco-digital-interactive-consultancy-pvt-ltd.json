@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T13:09:51Z",
+  "evidence": [
+   {
+    "detail": "Lead Motion Graphic/Graphic Designer — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/lead-motion-graphic-graphic-designer/evolutionco-digital-interactive-consultancy-pvt-ltd/20314223",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T13:09:51Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "cc93cccacb",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "EvolutionCo Digital & Interactive Consultancy Pvt. Ltd",
+ "slug": "evolutionco-digital-interactive-consultancy-pvt-ltd",
+ "tier": 3
+}

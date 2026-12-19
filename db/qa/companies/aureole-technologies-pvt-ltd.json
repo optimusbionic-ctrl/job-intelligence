@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T13:06:37Z",
+  "evidence": [
+   {
+    "detail": "QA Automation Engineer - Playwright — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-automation-engineer-playwright/aureole-technologies-pvt-ltd/20306797",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T13:06:37Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "629cd88ab4",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Aureole Technologies Pvt Ltd",
+ "slug": "aureole-technologies-pvt-ltd",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

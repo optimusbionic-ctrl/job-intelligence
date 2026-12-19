@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T13:06:37Z",
+  "evidence": [
+   {
+    "detail": "QA Engineer (Playwright) — Kochi, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-engineer-playwright/affable-jobs/20313412",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T13:06:37Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "aa4656bdec",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Affable Jobs",
+ "slug": "affable-jobs",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

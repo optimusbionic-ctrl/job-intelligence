@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T13:06:37Z",
+  "evidence": [
+   {
+    "detail": "Quality Analyst - Manual Testing, Software Testing, Functional Testing — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/quality-analyst-manual-testing-software-testing-functional-testing/3ri-technologies-private-limited/20321500",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T13:06:37Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "846edb23f7",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "3RI TECHNOLOGIES PRIVATE LIMITED",
+ "slug": "3ri-technologies-private-limited",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

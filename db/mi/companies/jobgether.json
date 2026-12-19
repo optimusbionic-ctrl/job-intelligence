@@ -1,99 +1,23 @@
 {
- "ats": {
-  "slug": "jobgether",
-  "type": "lever"
- },
  "category": "AI",
  "classification": "Inferred from job description",
  "india_hiring": {
-  "board": {
-   "apac": 0,
-   "countries": [
-    "United States",
-    "Brazil",
-    "India",
-    "Canada",
-    "United Kingdom",
-    "Germany",
-    "Spain",
-    "France"
-   ],
-   "india": 339,
-   "india_samples": [
-    {
-     "location": "India",
-     "title": "3D Designer",
-     "url": "https://jobs.lever.co/jobgether/b68777d8-8d20-4eae-9179-e5f674f20301"
-    },
-    {
-     "location": "India",
-     "title": "ABM Manager, New Verticals",
-     "url": "https://jobs.lever.co/jobgether/ca516036-99d4-47c4-a5b3-bac2097ab7e5"
-    },
-    {
-     "location": "India",
-     "title": "AEM Frontend Developer (cockpit)",
-     "url": "https://jobs.lever.co/jobgether/75f99f1f-3fdc-4b06-9859-b07f8a7657c1"
-    },
-    {
-     "location": "India",
-     "title": "AI Engineer (Computer Vision)",
-     "url": "https://jobs.lever.co/jobgether/e7314b00-3f52-44fe-9fbc-7d64c054c015"
-    }
-   ],
-   "open_samples": [],
-   "remote": 3732,
-   "restricted_remote": 3393,
-   "restricted_samples": [
-    {
-     "location": "Brazil",
-     "title": "(Fluent English) L2 Technical Support Consultant",
-     "url": "https://jobs.lever.co/jobgether/455e06f7-65ff-44b0-9c06-ec1540240a91"
-    },
-    {
-     "location": "Switzerland",
-     "title": "(R) Sales Manager IPSG Corporate Sales Region West",
-     "url": "https://jobs.lever.co/jobgether/773e5aae-3493-4692-89bf-d23c46f95096"
-    },
-    {
-     "location": "Germany",
-     "title": "(Senior) Consultant (m/f/d) SAP IBP",
-     "url": "https://jobs.lever.co/jobgether/524695f7-7518-4514-a9e0-41ac1c91178f"
-    },
-    {
-     "location": "Switzerland",
-     "title": "(Senior) HR Software Consultant & Implementation Project Manager",
-     "url": "https://jobs.lever.co/jobgether/f011f3e3-bcd9-4b72-bca1-e099ae32d1fd"
-    }
-   ],
-   "slug": "jobgether",
-   "total": 3732,
-   "type": "lever",
-   "url": "https://jobs.lever.co/jobgether",
-   "worldwide": 0
-  },
-  "changed_at": "2026-12-19T06:58:24Z",
+  "board": null,
+  "changed_at": "2026-12-19T13:09:51Z",
   "evidence": [
    {
-    "detail": "3D Designer (India); ABM Manager, New Verticals (India); AEM Frontend Developer (cockpit) (India)",
-    "kind": "board",
-    "label": "339 of 3732 open roles are located in India",
-    "url": "https://jobs.lever.co/jobgether",
-    "weight": 5
-   },
-   {
-    "detail": "2D UI Motion Designer / Spine Animator — All India",
+    "detail": "GenAI Senior Motion Designer — India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/2d-ui-motion-designer-spine-animator/jobgether/20269088",
+    "url": "https://jobs.lever.co/jobgether/4f55e4dd-a4fc-447e-93b2-185070b754bb",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-19T20:06:27Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "cd16dd7e8c",
-  "summary": "339 of 3732 open roles are located in India.",
+  "sig": "5efedb6755",
+  "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,

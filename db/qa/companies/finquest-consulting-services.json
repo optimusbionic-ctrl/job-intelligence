@@ -1,0 +1,30 @@
+{
+ "category": "Recruiter (client not named)",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T13:06:37Z",
+  "evidence": [
+   {
+    "detail": "QA Automation Engineer - Playwright, Automation Testing, Automation Tester — Navi Mumbai, Mumbai City, Thane, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-automation-engineer-playwright-automation-testing-automation-tester/finquest-consulting-services/20317031",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T13:06:37Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "882abc9a8f",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "FinQuest Consulting Services",
+ "slug": "finquest-consulting-services",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
