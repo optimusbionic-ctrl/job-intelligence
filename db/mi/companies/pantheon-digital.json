@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T01:14:49Z",
+  "evidence": [
+   {
+    "detail": "Senior Video Editor & Motion Graphics Designer — Delhi, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-video-editor-motion-graphics-designer/pantheon-digital/20300486",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T01:14:49Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "3b6bdf1dd0",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "pantheon digital",
+ "slug": "pantheon-digital",
+ "tier": 3
+}

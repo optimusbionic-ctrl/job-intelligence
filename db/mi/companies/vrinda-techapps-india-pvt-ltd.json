@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T01:14:49Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphic Designer & Video Editor ( Hyderabad Location ) — Hyderabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphic-designer-video-editor-hyderabad-location/vrinda-techapps-india-pvt-ltd/20302588",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T01:14:49Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "4426e19848",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Vrinda Techapps India Pvt Ltd",
+ "slug": "vrinda-techapps-india-pvt-ltd",
+ "tier": 3
+}

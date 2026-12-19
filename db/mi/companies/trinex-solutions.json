@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T01:14:49Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphic Designer — Hyderabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphic-designer/trinex-solutions/20299780",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T01:14:49Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "f0e0a3af54",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Trinex Solutions",
+ "slug": "trinex-solutions",
+ "tier": 3
+}

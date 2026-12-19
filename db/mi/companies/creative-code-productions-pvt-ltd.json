@@ -1,0 +1,27 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T01:14:49Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphic Designer/Artist — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphic-designer-artist/creative-code-productions-pvt-ltd/20279962",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T01:14:49Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "ac82da4483",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Creative Code Productions Pvt. Ltd.",
+ "slug": "creative-code-productions-pvt-ltd",
+ "tier": 1
+}

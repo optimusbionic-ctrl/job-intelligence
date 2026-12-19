@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T01:14:49Z",
+  "evidence": [
+   {
+    "detail": "Video Editor/ Motion Graphic Designer (Panchkula) — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/video-editor-motion-graphic-designer-panchkula/ideaclan-private/20289295",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T01:14:49Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "71d7d4aac5",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "IDEACLAN PRIVATE",
+ "slug": "ideaclan-private",
+ "tier": 3
+}

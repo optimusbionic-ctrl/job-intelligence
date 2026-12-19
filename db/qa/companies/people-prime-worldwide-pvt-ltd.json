@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-19T01:11:11Z",
+  "evidence": [
+   {
+    "detail": "Contract Position - Application testing — Hyderabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/contract-position-application-testing/people-prime-worldwide-pvt-ltd/20293653",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-19T01:11:11Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "9a1f733255",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "People Prime Worldwide Pvt Ltd.",
+ "slug": "people-prime-worldwide-pvt-ltd",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
