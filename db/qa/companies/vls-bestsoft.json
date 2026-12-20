@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-10-23T14:44:10Z",
+  "changed_at": "2026-12-20T08:41:48Z",
   "evidence": [
    {
-    "detail": "Software Testing — Hyderabad, India",
+    "detail": "Software Testing (Hyderabad) — Hyderabad, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/software-testing/vls-bestsoft/19635294",
+    "url": "https://www.shine.com/jobs/software-testing-hyderabad/vls-bestsoft/20343858",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-23T14:44:10Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "9486ad14a3",
+  "sig": "a0f611ac1c",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

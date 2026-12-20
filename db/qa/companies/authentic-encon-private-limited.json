@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-20T08:41:48Z",
+  "evidence": [
+   {
+    "detail": "Quality Assurance Engineer - QA, QC, Testing — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/quality-assurance-engineer-qa-qc-testing/authentic-encon-private-limited/20332372",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-20T08:41:48Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "f926627633",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "AUTHENTIC ENCON PRIVATE LIMITED",
+ "slug": "authentic-encon-private-limited",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-20T08:43:57Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphics Artist — Chandigarh, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphics-artist/vastvik-films/20349028",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-20T08:43:57Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "4bccf1a033",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Vastvik films",
+ "slug": "vastvik-films",
+ "tier": 3
+}

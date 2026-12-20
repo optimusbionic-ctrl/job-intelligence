@@ -1,21 +1,22 @@
 {
  "apply_url": null,
- "board_apply": "https://www.shine.com/jobs/manual-tester-manual-testing-insurance/harjai-computers-private-limited/20232786",
+ "board_apply": "https://www.shine.com/jobs/manual-tester-manual-testing-insurance/harjai-computers-private-limited/20327973",
  "category": "Fintech",
  "comp_potential": "unknown",
  "company": "HARJAI COMPUTERS PRIVATE LIMITED",
  "company_slug": "harjai-computers-private-limited",
  "concerns": [
+  "Entry-level role — pay may be at the lower end",
   "Pay not disclosed — ask for the range early",
   "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "8b6d7eed8aae",
+ "content_hash": "58f8ea836557",
  "date_quality": "exact",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-12-15T13:06:02Z",
- "fit": 74,
+ "fit": 72,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -31,8 +32,8 @@
   "visa": false
  },
  "kind": "manual-qa",
- "last_verified": "2026-12-16T23:32:17Z",
- "location": "Navi Mumbai, Mumbai City, Thane, India",
+ "last_verified": "2026-12-20T08:41:48Z",
+ "location": "Navi Mumbai, Mumbai City, Panvel, Kalyan, Thane, Vasai, India",
  "logo": "https://staticrect.shine.com/r/m/images/job_logo/7c4a21f5d8e84382a7ca9d468b4859d2.webp",
  "needs_review": false,
  "official": false,
@@ -50,20 +51,38 @@
   "comp": 60,
   "company": 95,
   "location": 100,
-  "seniority": 90,
+  "seniority": 80,
   "skill": 50
  },
  "seniority": "unspecified",
- "snippet": "Experience: 1 to 2 Yrs\nSkills: manual testing, insurance\n(Summary from the Shine.com listing; open the posting for the full description.)",
+ "snippet": "Experience: 0 to 1 Yr\nSkills: manual testing, insurance, tester\n(Summary from the Shine.com listing; open the posting for the full description.)",
  "source_primary": "Shine.com",
  "sources": [
+  {
+   "id": "shine",
+   "job_id": "20327973",
+   "kind": "board",
+   "name": "Shine.com",
+   "posted_at": "2026-12-19T06:22:04Z",
+   "seen_at": "2026-12-20T08:41:48Z",
+   "url": "https://www.shine.com/jobs/manual-tester-manual-testing-insurance/harjai-computers-private-limited/20327973"
+  },
+  {
+   "id": "shine",
+   "job_id": "20327803",
+   "kind": "board",
+   "name": "Shine.com",
+   "posted_at": "2026-12-19T06:10:53Z",
+   "seen_at": "2026-12-20T08:41:48Z",
+   "url": "https://www.shine.com/jobs/manual-tester-manual-testing-insurance/harjai-computers-private-limited/20327803"
+  },
   {
    "id": "shine",
    "job_id": "20232786",
    "kind": "board",
    "name": "Shine.com",
    "posted_at": "2026-12-11T23:47:29Z",
-   "seen_at": "2026-12-16T23:32:17Z",
+   "seen_at": "2026-12-20T08:41:48Z",
    "url": "https://www.shine.com/jobs/manual-tester-manual-testing-insurance/harjai-computers-private-limited/20232786"
   }
  ],
@@ -73,15 +92,15 @@
  "title": "Manual Tester - Manual Testing, Insurance",
  "tools": [],
  "track": "software",
- "updated_at": null,
- "url": "https://www.shine.com/jobs/manual-tester-manual-testing-insurance/harjai-computers-private-limited/20232786",
+ "updated_at": "2026-12-19T06:22:04Z",
+ "url": "https://www.shine.com/jobs/manual-tester-manual-testing-insurance/harjai-computers-private-limited/20327973",
  "why": [
   "Manual / functional QA — the core of your resume",
   "Fintech company",
-  "Asks for 1+ years — you have about 2.5",
+  "Asks for 0+ years — you have about 2.5",
   "Location lists India"
  ],
  "work_mode": "onsite",
- "years_max": 2,
- "years_min": 1
+ "years_max": 1,
+ "years_min": 0
 }

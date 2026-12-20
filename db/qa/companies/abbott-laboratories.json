@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-20T08:41:48Z",
+  "evidence": [
+   {
+    "detail": "Software Development Test Engineer — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-development-test-engineer/abbott-laboratories/20343061",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-20T08:41:48Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "c3c2bae52e",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Abbott Laboratories",
+ "slug": "abbott-laboratories",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
