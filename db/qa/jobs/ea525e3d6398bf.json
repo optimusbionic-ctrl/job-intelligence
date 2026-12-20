@@ -1,27 +1,26 @@
 {
  "apply_url": null,
- "board_apply": "https://www.shine.com/jobs/qa-tester-manual-automation/kanishka-software-pvt-ltd/20166960",
- "category": "Other",
+ "board_apply": "https://www.shine.com/jobs/qa-tester/kanishka-software-pvt-ltd/20307875",
+ "category": "Product / SaaS",
  "comp_potential": "unknown",
- "company": "Kanishka Software Pvt. Ltd.",
+ "company": "Kanishka Software Pvt Ltd",
  "company_slug": "kanishka-software-pvt-ltd",
  "concerns": [
-  "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
-  "Also asks for: API testing, SQL / databases",
-  "Pay not disclosed — ask for the range early"
+  "Pay not disclosed — ask for the range early",
+  "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "ab6a3cff2ed4",
+ "content_hash": "5fc47953e4c2",
  "date_quality": "exact",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-11-30T18:31:01Z",
- "fit": 64,
+ "fit": 92,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
  "id": "ea525e3d6398bf",
- "include_reason": "Automation-heavy QA (SDET)",
+ "include_reason": "Manual / functional QA title",
  "india": {
   "cities": [
    "Mumbai"
@@ -31,58 +30,71 @@
   "status": "confirmed",
   "visa": false
  },
- "kind": "automation",
- "last_verified": "2026-11-30T18:31:01Z",
+ "kind": "manual-qa",
+ "last_verified": "2026-12-20T22:44:51Z",
  "location": "Mumbai City, India",
  "logo": null,
  "needs_review": false,
  "official": false,
  "posted_at": "2026-11-29T07:33:01Z",
- "repost": false,
- "requirements": [
-  "(Summary from the Shine.com listing; open the posting for the full description.)"
- ],
+ "repost": true,
+ "requirements": [],
  "responsibilities": [],
  "salary": {
   "state": "unavailable"
  },
  "scores": {
-  "ai": 58,
+  "ai": 84,
   "comp": 60,
-  "company": 66,
+  "company": 95,
   "location": 100,
   "seniority": 100,
-  "skill": 24
+  "skill": 93
  },
  "seniority": "unspecified",
- "snippet": "Experience: 2 to 6 Yrs\nSkills: Selenium, Cypress, API Testing, SQL, Playwright, Postman\n(Summary from the Shine.com listing; open the posting for the full description.)",
+ "snippet": "Experience: 2 to 6 Yrs\nSkills: mobile application testing, Defect Life Cycle, end to end testing, attention to detail, cross browser compatibility, browser developer tools, mobile app development, custom application development\n(Summary from the Shine.com listing; open the posting for the full description.)",
  "source_primary": "Shine.com",
  "sources": [
+  {
+   "id": "shine",
+   "job_id": "20307875",
+   "kind": "board",
+   "name": "Shine.com",
+   "posted_at": "2026-12-17T23:07:20Z",
+   "seen_at": "2026-12-20T22:44:51Z",
+   "url": "https://www.shine.com/jobs/qa-tester/kanishka-software-pvt-ltd/20307875"
+  },
   {
    "id": "shine",
    "job_id": "20166960",
    "kind": "board",
    "name": "Shine.com",
    "posted_at": "2026-11-29T07:33:01Z",
-   "seen_at": "2026-11-30T18:31:01Z",
+   "seen_at": "2026-12-20T22:44:51Z",
    "url": "https://www.shine.com/jobs/qa-tester-manual-automation/kanishka-software-pvt-ltd/20166960"
   }
  ],
- "specializations": [],
+ "specializations": [
+  "Mobile apps",
+  "Web apps"
+ ],
  "status": "active",
- "tier": 3,
- "title": "QA Tester (Manual + Automation)",
+ "tier": 1,
+ "title": "QA Tester",
  "tools": [
-  "API testing",
-  "SQL / databases",
-  "Test automation"
+  "Compatibility testing",
+  "Bug reporting"
  ],
  "track": "software",
- "updated_at": null,
- "url": "https://www.shine.com/jobs/qa-tester-manual-automation/kanishka-software-pvt-ltd/20166960",
+ "updated_at": "2026-12-17T23:07:20Z",
+ "url": "https://www.shine.com/jobs/qa-tester/kanishka-software-pvt-ltd/20307875",
  "why": [
-  "Asks for 2–6 years — you have about 2.5",
-  "Location lists India"
+  "Manual / functional QA — the core of your resume",
+  "Already on your resume: Compatibility testing, Bug reporting",
+  "Platforms you test on: Mobile apps",
+  "Product / SaaS company",
+  "Location lists India",
+  "Asks for 2–6 years — you have about 2.5"
  ],
  "work_mode": "onsite",
  "years_max": 6,

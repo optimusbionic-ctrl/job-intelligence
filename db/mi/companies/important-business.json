@@ -1,27 +1,27 @@
 {
- "category": "AI",
+ "category": "Other",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-20T02:20:07Z",
+  "changed_at": "2026-12-20T22:47:04Z",
   "evidence": [
    {
-    "detail": "Senior Graphic Designer (AI + Motion Exp) (India) — All India",
+    "detail": "Video Editor cum Motion Graphics Artist (Bengaluru) — Bangalore, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/senior-graphic-designer-ai-motion-exp-india/important-business/20174159",
+    "url": "https://www.shine.com/jobs/video-editor-cum-motion-graphics-artist-bengaluru/important-business/20345064",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-03T10:18:42Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "771d65a23b",
+  "sig": "da3d353fdb",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "Important Business",
  "slug": "important-business",
- "tier": 1
+ "tier": 3
 }
