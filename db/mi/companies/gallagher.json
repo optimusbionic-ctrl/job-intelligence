@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-20T19:35:17Z",
+  "evidence": [
+   {
+    "detail": "Senior Video & Motion Graphic Designer — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-video-motion-graphic-designer/gallagher/20325020",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-20T19:35:17Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "11146331de",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Gallagher",
+ "slug": "gallagher",
+ "tier": 3
+}

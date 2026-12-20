@@ -1,0 +1,27 @@
+{
+ "category": "Fintech",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-20T19:35:17Z",
+  "evidence": [
+   {
+    "detail": "Motion Designer — Anywhere in the World",
+    "kind": "posting",
+    "label": "A current posting is open worldwide",
+    "url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
+    "weight": 3
+   }
+  ],
+  "first_checked_at": "2026-12-20T19:35:17Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "6fd9e5a928",
+  "summary": "No India-located roles found, but a current posting is open worldwide.",
+  "verdict": "likely"
+ },
+ "inferred": true,
+ "name": "garden3d",
+ "slug": "garden3d",
+ "tier": 1
+}

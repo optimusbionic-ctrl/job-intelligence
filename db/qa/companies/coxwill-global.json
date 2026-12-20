@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-20T15:14:35Z",
+  "changed_at": "2026-12-20T19:33:01Z",
   "evidence": [
    {
-    "detail": "Quality Assurance Tester - Testing, Wheat, Maida — All India",
+    "detail": "Executive, QA — Ajmer, Jaipur, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/quality-assurance-tester-testing-wheat-maida/coxwill-global/20276174",
+    "url": "https://www.shine.com/jobs/executive-qa/coxwill-global/19898927",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-24T18:44:21Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "e10b0b072c",
+  "sig": "e9318ddff4",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
