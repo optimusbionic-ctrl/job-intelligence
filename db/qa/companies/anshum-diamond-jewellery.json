@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-20T02:17:19Z",
+  "evidence": [
+   {
+    "detail": "QA Tester(Website) — Surat, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-testerwebsite/anshum-diamond-jewellery/20303621",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-20T02:17:19Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "1b3accdfea",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Anshum Diamond Jewellery",
+ "slug": "anshum-diamond-jewellery",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
