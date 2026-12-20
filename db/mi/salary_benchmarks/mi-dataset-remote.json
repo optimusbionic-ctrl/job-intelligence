@@ -2,12 +2,12 @@
  "avg": 9730160,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 17838627,
+ "high": 17421620,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
  "low": 8094358,
  "market": "Remote (global)",
- "n": 18,
+ "n": 20,
  "retrieved_at": "2026-12-20",
  "samples": [
   {
@@ -47,6 +47,15 @@
    "url": "https://himalayas.app/companies/smile-digital-health/jobs/sr-brand-visual-designer-remote-canada?utm_source=api"
   },
   {
+   "company": "Vibrant Emotional Health",
+   "currency": "USD",
+   "location": "United States",
+   "max": 92600,
+   "min": 79000,
+   "title": "Sr. Motion Designer",
+   "url": "https://himalayas.app/companies/vibrant-emotional-health/jobs/sr-motion-designer?utm_source=api"
+  },
+  {
    "company": "Affirm",
    "currency": "CAD",
    "location": "Canada",
@@ -54,6 +63,15 @@
    "min": 101000,
    "title": "Visual Designer II",
    "url": "https://himalayas.app/companies/affirm/jobs/visual-designer-ii?utm_source=api"
+  },
+  {
+   "company": "Barnstorm VFX",
+   "currency": "USD",
+   "location": "United States",
+   "max": 110000,
+   "min": 70000,
+   "title": "NEW YORK - Motion Graphics Artist",
+   "url": "https://himalayas.app/companies/barnstorm-vfx/jobs/new-york-motion-graphics-artist?utm_source=api"
   },
   {
    "company": "College Board",

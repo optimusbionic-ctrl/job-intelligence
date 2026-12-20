@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-19T13:06:37Z",
+  "changed_at": "2026-12-20T15:14:35Z",
   "evidence": [
    {
-    "detail": "QA Automation Engineer - Rest Assured, Devops, Playwriting — Pune, India",
+    "detail": "QA Automation Engineer - Devops, Playwright, Cicd — Pune, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-automation-engineer-rest-assured-devops-playwriting/hyre-global-recruitment-and-services-private-limited/20311327",
+    "url": "https://www.shine.com/jobs/qa-automation-engineer-devops-playwright-cicd/hyre-global-recruitment-and-services-private-limited/20304192",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-19T13:06:37Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "f4445a0265",
+  "sig": "3875c1a60a",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

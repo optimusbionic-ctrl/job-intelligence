@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-20T15:17:21Z",
+  "evidence": [
+   {
+    "detail": "Graphic Designer ( Motion / UI UX / Figma ) — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/graphic-designer-motion-ui-ux-figma/marctory/20342703",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-20T15:17:21Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "5af8bcf589",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Marctory",
+ "slug": "marctory",
+ "tier": 3
+}

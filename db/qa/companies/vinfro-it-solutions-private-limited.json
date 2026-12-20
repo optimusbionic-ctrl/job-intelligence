@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-20T15:14:35Z",
+  "evidence": [
+   {
+    "detail": "Manual Software Tester — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/manual-software-tester/vinfro-it-solutions-private-limited/20344655",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-20T15:14:35Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "d8a6446427",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Vinfro IT Solutions Private Limited",
+ "slug": "vinfro-it-solutions-private-limited",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
