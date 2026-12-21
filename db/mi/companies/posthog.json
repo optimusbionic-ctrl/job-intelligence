@@ -16,25 +16,20 @@
   "board": {
    "apac": 0,
    "countries": [
-    "US | EU",
     "United States",
+    "US | EU",
     "United Kingdom"
    ],
    "india": 0,
    "india_samples": [],
    "open_samples": [],
-   "remote": 6,
-   "restricted_remote": 5,
+   "remote": 5,
+   "restricted_remote": 4,
    "restricted_samples": [
     {
      "location": "Hybrid (UK)",
      "title": "AI Research Engineer",
      "url": "https://jobs.ashbyhq.com/PostHog/8dc3f33a-b930-4c54-b4c4-3e6bd2ff28d3"
-    },
-    {
-     "location": "Remote • Remote",
-     "title": "Growth Marketer",
-     "url": "https://jobs.ashbyhq.com/PostHog/d7d97802-bff0-4b4a-afb2-186f719bc7df"
     },
     {
      "location": "Remote",
@@ -45,20 +40,25 @@
      "location": "Remote (US)",
      "title": "Site Reliability Engineer (US - Pacific/mountain time)",
      "url": "https://jobs.ashbyhq.com/PostHog/1464036f-94d5-4dbd-aef8-fe99246a26d4"
+    },
+    {
+     "location": "Remote (US)",
+     "title": "Strategic Finance Manager",
+     "url": "https://jobs.ashbyhq.com/PostHog/b0362f5c-ce12-42cd-9e8d-f2d3085b00a0"
     }
    ],
    "slug": "posthog",
-   "total": 6,
+   "total": 5,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/posthog",
    "worldwide": 0
   },
-  "changed_at": "2026-12-18T12:34:13Z",
+  "changed_at": "2026-12-21T08:47:42Z",
   "evidence": [
    {
-    "detail": "None are located in India or open worldwide; 5 remote roles are limited to named countries",
+    "detail": "None are located in India or open worldwide; 4 remote roles are limited to named countries",
     "kind": "board",
-    "label": "All 6 open roles are in US | EU, United States and United Kingdom",
+    "label": "All 5 open roles are in United States, US | EU and United Kingdom",
     "url": "https://jobs.ashbyhq.com/posthog",
     "weight": -3
    }
@@ -66,8 +66,8 @@
   "first_checked_at": "2026-11-29T21:51:13Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "215c99c879",
-  "summary": "All 6 open roles are in US | EU, United States and United Kingdom. None are located in India or open worldwide; 5 remote roles are limited to named countries.",
+  "sig": "81d574e2ac",
+  "summary": "All 5 open roles are in United States, US | EU and United Kingdom. None are located in India or open worldwide; 4 remote roles are limited to named countries.",
   "verdict": "no"
  },
  "logo": "https://cdn.dribbble.com/userupload/49776930/file/1dc5aee9e654650f71d95ab592b413eb.png?resize=24x24",

@@ -7,7 +7,7 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": {
-   "apac": 21,
+   "apac": 20,
    "countries": [
     "Singapore",
     "Hong Kong",
@@ -32,14 +32,14 @@
      "url": "https://job-boards.greenhouse.io/okx/jobs/7827692003"
     },
     {
-     "location": "APAC; EMEA; Remote Roles - EMEA",
-     "title": "Compliance Analyst / Senior Compliance Analyst (Special Investigations)",
-     "url": "https://job-boards.greenhouse.io/okx/jobs/8012599003"
-    },
-    {
      "location": "APAC",
      "title": "Data Engineering Director ",
      "url": "https://job-boards.greenhouse.io/okx/jobs/7693151003"
+    },
+    {
+     "location": "APAC",
+     "title": "Engineering Director/Expert",
+     "url": "https://job-boards.greenhouse.io/okx/jobs/7802446003"
     }
    ],
    "remote": 44,
@@ -67,17 +67,17 @@
     }
    ],
    "slug": "okx",
-   "total": 414,
+   "total": 416,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/okx",
    "worldwide": 0
   },
-  "changed_at": "2026-12-21T02:00:28Z",
+  "changed_at": "2026-12-21T08:47:42Z",
   "evidence": [
    {
-    "detail": "Affiliate Business Development Manager, Northeast Asia (Northeast Asia (Remote) ); Affiliate Manager (South Asia (Remote)); Compliance Analyst / Senior Compliance Analyst (Special Investigations) (APAC; EMEA; Remote Role",
+    "detail": "Affiliate Business Development Manager, Northeast Asia (Northeast Asia (Remote) ); Affiliate Manager (South Asia (Remote)); Data Engineering Director  (APAC)",
     "kind": "board",
-    "label": "21 open roles are open worldwide or to APAC",
+    "label": "20 open roles are open worldwide or to APAC",
     "url": "https://boards.greenhouse.io/okx",
     "weight": 3
    },
@@ -92,8 +92,8 @@
   "first_checked_at": "2026-12-03T19:28:37Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "d9b5efa8a3",
-  "summary": "No India-located roles found, but 21 open roles are open worldwide or to APAC.",
+  "sig": "08aec7a5c0",
+  "summary": "No India-located roles found, but 20 open roles are open worldwide or to APAC.",
   "verdict": "likely"
  },
  "inferred": true,
