@@ -1,0 +1,111 @@
+{
+ "apply_url": null,
+ "board_apply": "https://jobs.workable.com/view/bjBXdAVWoEh5tDfRqEYBde/hybrid-data-governance-test-engineer-in-hyderabad-at-stradit",
+ "category": "Other",
+ "comp_potential": "unknown",
+ "company": "StradIT",
+ "company_slug": "stradit",
+ "concerns": [
+  "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
+  "Also asks for: API testing, SQL / databases, Programming",
+  "Office outside Mumbai — relocation within India",
+  "Pay not disclosed — ask for the range early"
+ ],
+ "contacts_count": 0,
+ "content_hash": "e25aa82d2cb8",
+ "date_quality": "exact",
+ "deadline": null,
+ "employment": "full-time",
+ "first_seen": "2026-12-21T18:53:15Z",
+ "fit": 68,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "f2f8b4cb414488",
+ "include_reason": "Automation-heavy QA (SDET)",
+ "india": {
+  "cities": [
+   "Hyderabad"
+  ],
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
+  "visa": false
+ },
+ "kind": "automation",
+ "last_verified": "2026-12-21T18:53:15Z",
+ "location": "Hyderabad, Telangana, India",
+ "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/734377/logo",
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2026-12-21T12:24:30Z",
+ "repost": false,
+ "requirements": [
+  "1–5 years of experience in software testing, data testing, data engineering, or Data Governance, with an understanding of metadata management, data lineage, Data Quality, or related capabilities.",
+  "2+ years of hands-on experience in test automation or software development using Java or Python.",
+  "1+ years of SQL experience , including complex queries, data validation, reconciliation, transformation testing, and troubleshooting.",
+  "1+ year of REST API testing or integration experience , including API response validation, JSON processing, and integration testing.",
+  "Working knowledge of software testing methodologies , including functional, integration, regression, and end-to-end testing.",
+  "Experience with test automation frameworks such as pytest, JUnit, TestNG, or equivalent tools.",
+  "Familiarity with SDLC/STLC processes and tools such as Jenkins, Jira, Bitbucket, and Git."
+ ],
+ "responsibilities": [
+  "Data Lineage Testing: Validate report metadata, lineage mappings, source-to-target relationships, lineage completeness, and accuracy across enterprise data platforms.",
+  "Data Quality Testing: Design and execute test cases to validate DQ rule configurations, execution results, exception processing, and data reconciliation Test",
+  "Automation: Develop reusable Python/Java-based testing frameworks, scripts, and API integrations to automate lineage and DQ validations.",
+  "Data Validation & Reconciliation: Perform SQL-based data profiling, source-to-target reconciliation, transformation validation, and data integrity checks.",
+  "Defect Management: Identify, document, track, and validate defects, perform root cause analysis, and collaborate with engineering teams on resolution.",
+  "AI-Assisted Testing: Explore and implement AI-driven test case generation, automated validation, and intelligent anomaly detection for lineage and DQ processes.",
+  "Continuous Improvement: Enhance test automation, CI/CD integration, test coverage, execution reporting, and quality assurance documentation."
+ ],
+ "salary": {
+  "state": "unavailable"
+ },
+ "scores": {
+  "ai": 58,
+  "comp": 60,
+  "company": 66,
+  "location": 66,
+  "seniority": 100,
+  "skill": 53
+ },
+ "seniority": "unspecified",
+ "snippet": "Role - Data Governance Test Engineer\n Location - Hyderabad\n Work mode - Hybrid\n Experience - 2 to 6 years\n Notice Period - Early joiners\n\n We are seeking a hands-on Data Governance Test Engineer to validate and ensure the quality, accuracy, and reliability of enterprise Data Lineage and Data Quality capabilities. The role focuses on developing and executing test strategies, validating metadata and lineage completenes",
+ "source_primary": "Workable job marketplace",
+ "sources": [
+  {
+   "id": "workable",
+   "job_id": "5394ee41-175e-46ba-ade3-4deb69f93711",
+   "kind": "board",
+   "name": "Workable job marketplace",
+   "posted_at": "2026-12-21T12:24:30Z",
+   "seen_at": "2026-12-21T18:53:15Z",
+   "url": "https://jobs.workable.com/view/bjBXdAVWoEh5tDfRqEYBde/hybrid-data-governance-test-engineer-in-hyderabad-at-stradit"
+  }
+ ],
+ "specializations": [],
+ "status": "active",
+ "tier": 3,
+ "title": "Data Governance Test Engineer",
+ "tools": [
+  "Regression testing",
+  "Test cases & scenarios",
+  "Bug reporting",
+  "Jira",
+  "API testing",
+  "SQL / databases",
+  "Test automation",
+  "Programming"
+ ],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://jobs.workable.com/view/bjBXdAVWoEh5tDfRqEYBde/hybrid-data-governance-test-engineer-in-hyderabad-at-stradit",
+ "why": [
+  "Already on your resume: Regression testing, Test cases & scenarios, Bug reporting, Jira",
+  "Asks for 1–6 years — you have about 2.5",
+  "Location lists India"
+ ],
+ "work_mode": "hybrid",
+ "years_max": 6,
+ "years_min": 1
+}

@@ -1,128 +1,97 @@
 {
- "apply_url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5025604101",
- "board_apply": null,
- "category": "Product / SaaS",
+ "apply_url": null,
+ "board_apply": "https://himalayas.app/companies/valtech-us/jobs/software-test-engineer?utm_source=api",
+ "category": "Other",
  "comp_potential": "unknown",
  "company": "Valtech",
  "company_slug": "valtech",
  "concerns": [
-  "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
-  "Also asks for: Test management (TestRail/Zephyr), API testing, Programming",
-  "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
   "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "3d8a4ac4a8d0",
+ "content_hash": "344363b702cc",
  "date_quality": "exact",
- "deadline": "2027-01-12T13:26:54Z",
+ "deadline": "2027-02-09T16:49:38Z",
  "employment": "full-time",
  "first_seen": "2026-11-13T15:44:28Z",
- "fit": 74,
+ "fit": 66,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
  "id": "aa5c37043bf9b5",
- "include_reason": "Automation-heavy QA (SDET)",
+ "include_reason": "QA / test engineer title",
  "india": {
-  "cities": [
-   "Bengaluru"
-  ],
+  "cities": [],
   "company": "yes",
   "reason": "Location lists India",
   "status": "confirmed",
   "visa": false
  },
- "kind": "automation",
- "last_verified": "2026-12-08T16:35:08Z",
- "location": "Bengaluru",
+ "kind": "qa-engineer",
+ "last_verified": "2026-12-21T18:53:15Z",
+ "location": "India",
  "logo": null,
  "needs_review": false,
- "official": true,
- "posted_at": "2026-11-11T10:06:17Z",
+ "official": false,
+ "posted_at": "2026-12-11T16:49:38Z",
  "repost": true,
  "requirements": [
-  "3–4 years of experience in software testing, with strong hands-on expertise in manual testing",
-  "Working knowledge of the Retail domain (POS, order management, inventory, pricing/promotions, e-commerce, omnichannel flows)",
-  "Hands-on experience with Playwright automation (at least 1 year) using Python or JavaScript/TypeScript",
-  "Solid understanding of SDLC/STLC, test design techniques, and defect lifecycle management",
-  "Working knowledge of API testing tools (Postman, Swagger/REST)",
-  "Familiarity with Jira/Xray for test management and Git/GitHub for version control",
-  "Exposure to AI Copilot tools and experience applying them within a testing/QA context"
+  "This should just be what’s absolutely necessary to perform the role responsibilities",
+  "Example includes: Upper-intermediate English level",
+  "Nice-to-haves but not disqualifiers",
+  "Example includes: Strong desire to learn more about business every day",
+  "If you do not meet all the listed qualifications or have gaps in your experience, we still encourage you to apply. At Valtech , we recognize that talent comes in many forms, and we value diverse perspectives and a willingness to learn."
  ],
  "responsibilities": [
-  "As a Manual and Automation Test Engineer , you are passionate about experience innovation and eager to push the boundaries of what’s possible. You bring 2+ Years of experience, a growth mindset and a drive to make a lasting impact.",
+  "As a [JOB TITLE] , you are passionate about experience innovation and eager to push the boundaries of what’s possible. You bring [X YEARS] of experience, a growth mindset and a drive to make a lasting impact.",
   "A curious problem solver who challenges the status quo",
   "A collaborator who values teamwork and knowledge-sharing",
   "Excited by the intersection of technology, creativity and data",
   "Experienced in Agile methodologies and consulting (a plus)",
-  "Strong hands-on expertise in manual testing of web, mobile, and API-based retail applications, including functional, regression, smoke, sanity, and exploratory testing",
-  "Good understanding of the software testing lifecycle (STLC) and the ability to analyze requirements and user stories to design clear, complete test scenarios and test cases"
+  "Avoid terms such as “rockstar”, “superstar” or anything which may deter people who do not resonate with this type of language.",
+  "Be mindful of descriptive words. According to research, the following words import ‘masculine’ characteristics, and are likely to deter female applicants: independent, lead, competitive, assertive, determined, analytical. Those words generally increasing the female response rate: responsible, connect, dedicated, support, sociable, conscientious"
  ],
  "salary": {
   "state": "unavailable"
  },
  "scores": {
-  "ai": 68,
+  "ai": 58,
   "comp": 60,
-  "company": 95,
-  "location": 60,
-  "seniority": 100,
-  "skill": 61
+  "company": 66,
+  "location": 100,
+  "seniority": 84,
+  "skill": 43
  },
  "seniority": "unspecified",
- "snippet": "Why Valtech? We’re the experience innovation company - a trusted partner to the world’s most recognized brands. To our people we offer growth opportunities, a values-driven culture, international careers and the chance to shape the future of experience. \n\n The Opportunity \n\n At Valtech, you’ll find an environment designed for continuous learning, meaningful impact, and professional growth. Whether you're pioneering n",
- "source_primary": "Valtech careers (Greenhouse)",
+ "snippet": "Why Valtech ? We’retheexperience innovation company - a trusted partner to the world’s most recognized brands. To our people we offer growth opportunities, a values-driven culture, international careers and the chance to shape the future of experience.\n The opportunity \n At Valtech , you’ll find an environment designed for continuous learning, meaningful impact, and professional growth. Whether you're pioneering new ",
+ "source_primary": "Himalayas",
  "sources": [
-  {
-   "id": "greenhouse",
-   "job_id": "gh:valtech:5025604101",
-   "kind": "ats",
-   "name": "Valtech careers (Greenhouse)",
-   "posted_at": "2026-11-11T10:06:17Z",
-   "seen_at": "2026-12-08T16:35:08Z",
-   "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5025604101"
-  },
   {
    "id": "himalayas",
    "job_id": "https://himalayas.app/companies/valtech-us/jobs/software-test-engineer",
    "kind": "board",
    "name": "Himalayas",
-   "posted_at": "2026-11-19T16:42:41Z",
-   "seen_at": "2026-12-08T16:35:08Z",
+   "posted_at": "2026-12-11T16:49:38Z",
+   "seen_at": "2026-12-21T18:53:15Z",
    "url": "https://himalayas.app/companies/valtech-us/jobs/software-test-engineer?utm_source=api"
   }
  ],
- "specializations": [
-  "Web apps"
- ],
- "status": "verified",
- "tier": 1,
+ "specializations": [],
+ "status": "active",
+ "tier": 3,
  "title": "Software Test Engineer",
  "tools": [
-  "Regression testing",
-  "Sanity testing",
-  "Exploratory testing",
-  "Test cases & scenarios",
-  "Bug reporting",
-  "Jira",
-  "Google Sheets / Excel",
-  "Test management (TestRail/Zephyr)",
-  "API testing",
-  "Test automation",
-  "Programming",
   "Agile / Scrum"
  ],
  "track": "software",
- "updated_at": "2026-12-08T09:52:22Z",
- "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5025604101",
+ "updated_at": null,
+ "url": "https://himalayas.app/companies/valtech-us/jobs/software-test-engineer?utm_source=api",
  "why": [
-  "Already on your resume: Regression testing, Sanity testing, Exploratory testing, Test cases & scenarios, Bug reporting, Jira",
-  "Product / SaaS company",
-  "Asks for 2–4 years — you have about 2.5",
+  "QA / test engineer role",
   "Location lists India"
  ],
- "work_mode": "onsite",
- "years_max": 4,
- "years_min": 2
+ "work_mode": "remote",
+ "years_max": null,
+ "years_min": null
 }

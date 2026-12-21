@@ -1,13 +1,13 @@
 {
- "avg": 6406189,
+ "avg": 7078087,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 8610417,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 2777554,
+ "low": 5555108,
  "market": "Remote (global)",
- "n": 17,
+ "n": 20,
  "retrieved_at": "2026-12-21",
  "samples": [
   {
@@ -77,6 +77,15 @@
    "company": "Jobgether",
    "currency": "USD",
    "location": "US",
+   "max": 84000,
+   "min": 50000,
+   "title": "Financial Crimes Quality Assurance (QA) Analyst II",
+   "url": "https://jobs.lever.co/jobgether/7378bc57-3814-4657-82b2-d1a13a05dff5"
+  },
+  {
+   "company": "Jobgether",
+   "currency": "USD",
+   "location": "US",
    "max": 75250,
    "min": 62075,
    "title": "Manual/Automation Tester",
@@ -137,6 +146,15 @@
    "url": "https://jobs.lever.co/jobgether/fd6c72ff-be44-440c-ac64-560f5dbc18aa"
   },
   {
+   "company": "SpaceCoast AV Consultants, LLC",
+   "currency": "USD",
+   "location": "United States",
+   "max": 105000,
+   "min": 85000,
+   "title": "Quality Assurance Analyst",
+   "url": "https://himalayas.app/companies/spacecoast-av-consultants-llc/jobs/quality-assurance-analyst?utm_source=api"
+  },
+  {
    "company": "Cherokee Federal",
    "currency": "USD",
    "location": "United States",
@@ -162,6 +180,15 @@
    "min": 100000,
    "title": "QA Engineer",
    "url": "https://himalayas.app/companies/xperteez-technology/jobs/qa-engineer?utm_source=api"
+  },
+  {
+   "company": "Discord",
+   "currency": "USD",
+   "location": "USA",
+   "max": 175500,
+   "min": 156000,
+   "title": "QA Automation Engineer, Oracle ERP",
+   "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp"
   }
  ],
  "source_name": "QA Intelligence dataset",
