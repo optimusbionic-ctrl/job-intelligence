@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-21T17:48:47Z",
+  "evidence": [
+   {
+    "detail": "Rive Animator (Bengaluru) — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/rive-animator-bengaluru/webyansh/20350672",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-21T17:48:47Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "369b9ab44c",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Webyansh",
+ "slug": "webyansh",
+ "tier": 3
+}
