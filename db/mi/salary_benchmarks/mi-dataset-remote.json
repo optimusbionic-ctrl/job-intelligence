@@ -1,14 +1,14 @@
 {
- "avg": 9730160,
+ "avg": 9721438,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 17421620,
+ "high": 17822637,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 8094358,
+ "low": 8092028,
  "market": "Remote (global)",
- "n": 20,
- "retrieved_at": "2026-12-20",
+ "n": 21,
+ "retrieved_at": "2026-12-21",
  "samples": [
   {
    "company": "Intagono",
@@ -189,6 +189,15 @@
    "min": 218000,
    "title": "Staff Brand Designer",
    "url": "https://jobs.ashbyhq.com/render/5a36070b-69a7-49c4-a955-8d4447b7d7b4"
+  },
+  {
+   "company": "Netflix",
+   "currency": "USD",
+   "location": "United States",
+   "max": 390000,
+   "min": 250000,
+   "title": "Principal Creative Technologist, Art Direction - Games GenAI",
+   "url": "https://himalayas.app/companies/netflix/jobs/principal-creative-technologist-art-direction-games-genai?utm_source=api"
   }
  ],
  "source_name": "Motion Intelligence dataset",

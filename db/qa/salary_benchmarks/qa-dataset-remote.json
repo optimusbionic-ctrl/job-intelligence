@@ -1,14 +1,14 @@
 {
- "avg": 6408033,
+ "avg": 6406189,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8618142,
+ "high": 8610417,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 2780046,
+ "low": 2777554,
  "market": "Remote (global)",
  "n": 17,
- "retrieved_at": "2026-12-20",
+ "retrieved_at": "2026-12-21",
  "samples": [
   {
    "company": "Kwanii",
