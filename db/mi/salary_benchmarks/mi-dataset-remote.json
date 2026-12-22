@@ -1,24 +1,15 @@
 {
- "avg": 9388411,
+ "avg": 9712150,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 17389373,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 7936214,
+ "low": 8101002,
  "market": "Remote (global)",
- "n": 21,
+ "n": 20,
  "retrieved_at": "2026-12-22",
  "samples": [
-  {
-   "company": "Intagono",
-   "currency": "MXN",
-   "location": "Mexico",
-   "max": 192000,
-   "min": 192000,
-   "title": "Diseñador motion para publicidad digital",
-   "url": "https://himalayas.app/companies/intagono/jobs/disenador-motion-para-publicidad-digital?utm_source=api"
-  },
   {
    "company": "Volga Partners",
    "currency": "USD",
