@@ -1,13 +1,13 @@
 {
- "avg": 9712150,
+ "avg": 9388411,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 17389373,
+ "high": 17805608,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 8101002,
+ "low": 7936214,
  "market": "Remote (global)",
- "n": 20,
+ "n": 19,
  "retrieved_at": "2026-12-22",
  "samples": [
   {
@@ -108,15 +108,6 @@
    "min": 90000,
    "title": "Integrated Designer, Motion & OOH",
    "url": "https://himalayas.app/companies/reflex-media-inc/jobs/integrated-designer-motion-ooh?utm_source=api"
-  },
-  {
-   "company": "Pogo",
-   "currency": "USD",
-   "location": "United States/Canada",
-   "max": 130000,
-   "min": 110000,
-   "title": "Motion Designer & Video Editor",
-   "url": "https://jobs.ashbyhq.com/joinpogo/982d8b87-316d-437c-92f3-6ae4bf7740b9"
   },
   {
    "company": "Consensys",
