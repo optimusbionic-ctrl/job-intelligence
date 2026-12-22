@@ -5,7 +5,7 @@
  "high": 8787183,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 2774900,
+ "low": 5179813,
  "market": "Remote (global)",
  "n": 19,
  "retrieved_at": "2026-12-22",
@@ -38,22 +38,22 @@
    "url": "https://himalayas.app/companies/aida-recruitment/jobs/manual-qa-engineer?utm_source=api"
   },
   {
-   "company": "MasterBorn",
-   "currency": "PLN",
-   "location": "Poland",
-   "max": 96000,
-   "min": 72000,
-   "title": "Junior QA Specialist",
-   "url": "https://himalayas.app/companies/masterborn/jobs/junior-qa-specialist?utm_source=api"
+   "company": "Jobgether",
+   "currency": "USD",
+   "location": "US",
+   "max": 33500,
+   "min": 30500,
+   "title": "Release of Information Quality Assurance Review Specialist I",
+   "url": "https://jobs.lever.co/jobgether/7714fbfb-b5e3-4e27-a1d3-76e863a565b5"
   },
   {
-   "company": "Syd Life AI",
+   "company": "PRC-Saltillo",
    "currency": "USD",
-   "location": "Worldwide",
-   "max": 40000,
-   "min": 20000,
-   "title": "QA Engineer",
-   "url": "https://himalayas.app/companies/syd-life-ai/jobs/qa-engineer?utm_source=api"
+   "location": "United States",
+   "max": 62000,
+   "min": 50000,
+   "title": "Technical Tester",
+   "url": "https://himalayas.app/companies/prc-saltillo/jobs/technical-tester?utm_source=api"
   },
   {
    "company": "Mercor",

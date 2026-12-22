@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-21T18:53:15Z",
+  "changed_at": "2026-12-22T15:49:25Z",
   "evidence": [
    {
-    "detail": "ASSOCIATE QA ENGINEER , Software — Pune, India",
+    "detail": "QA Engineer , Software — Bangalore, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/associate-qa-engineer-software/light-wonder/20352101",
+    "url": "https://www.shine.com/jobs/qa-engineer-software/light-wonder/20367591",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-04T03:45:48Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "4b7aa8d7b3",
+  "sig": "0a3fed3c59",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
