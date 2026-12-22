@@ -2,12 +2,12 @@
  "avg": 9388411,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 17805608,
+ "high": 17389373,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
  "low": 7936214,
  "market": "Remote (global)",
- "n": 22,
+ "n": 21,
  "retrieved_at": "2026-12-22",
  "samples": [
   {
@@ -162,15 +162,6 @@
    "min": 162000,
    "title": "Staff Motion Designer, Growth",
    "url": "https://jobs.ashbyhq.com/ramp/182baee3-b452-4ec2-a73b-7d626a0b6d55"
-  },
-  {
-   "company": "OKX",
-   "currency": "USD",
-   "location": "USA",
-   "max": 257599,
-   "min": 171733,
-   "title": "Sr. Brand Designer",
-   "url": "https://jobicy.com/jobs/169093-sr-brand-designer"
   },
   {
    "company": "HighLevel",
