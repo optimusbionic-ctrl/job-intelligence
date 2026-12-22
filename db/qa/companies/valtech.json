@@ -10,11 +10,11 @@
    "apac": 0,
    "countries": [
     "India",
-    "France",
     "Canada",
+    "France",
+    "United Kingdom",
     "United States",
     "Germany",
-    "United Kingdom",
     "Portugal",
     "Brazil"
    ],
@@ -52,6 +52,11 @@
     },
     {
      "location": "Canada - Remote",
+     "title": "AI Strategist",
+     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5087282101"
+    },
+    {
+     "location": "Canada - Remote",
      "title": "Benefits Manager, North America ",
      "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5085035101"
     },
@@ -59,25 +64,20 @@
      "location": "United States - Remote",
      "title": "Client Partner (IMDA) - Grand Rapids",
      "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5021067101"
-    },
-    {
-     "location": "Canada - Remote",
-     "title": "Cloud Engineer",
-     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5048802101"
     }
    ],
    "slug": "valtech",
-   "total": 131,
+   "total": 134,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/valtech",
    "worldwide": 0
   },
-  "changed_at": "2026-12-22T15:49:25Z",
+  "changed_at": "2026-12-22T21:24:09Z",
   "evidence": [
    {
     "detail": " Akeneo PIM & SFCC L2 Support (Bengaluru); AEM - Developer / Senior Developer (Bengaluru); AI Tech Lead (Bengaluru)",
     "kind": "board",
-    "label": "29 of 131 open roles are located in India",
+    "label": "29 of 134 open roles are located in India",
     "url": "https://boards.greenhouse.io/valtech",
     "weight": 5
    },
@@ -92,8 +92,8 @@
   "first_checked_at": "2026-11-13T15:44:28Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "9f194f1418",
-  "summary": "29 of 131 open roles are located in India.",
+  "sig": "11f70e9f7f",
+  "summary": "29 of 134 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,
