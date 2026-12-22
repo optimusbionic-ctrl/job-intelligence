@@ -1,0 +1,27 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-22T07:57:00Z",
+  "evidence": [
+   {
+    "detail": "Graphic Designer - Digital and Motion — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/graphic-designer-digital-and-motion/talentfleet-solutions-pvt-ltd/20379197",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-22T07:57:00Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "74f330e283",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Talentfleet Solutions Pvt Ltd",
+ "slug": "talentfleet-solutions-pvt-ltd",
+ "tier": 1
+}

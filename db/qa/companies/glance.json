@@ -20,7 +20,7 @@
     "Japan",
     "United States"
    ],
-   "india": 12,
+   "india": 11,
    "india_samples": [
     {
      "location": "Bangalore",
@@ -48,17 +48,17 @@
    "restricted_remote": 0,
    "restricted_samples": [],
    "slug": "glance",
-   "total": 25,
+   "total": 24,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/glance",
    "worldwide": 0
   },
-  "changed_at": "2026-12-12T05:47:45Z",
+  "changed_at": "2026-12-22T07:54:39Z",
   "evidence": [
    {
     "detail": "Applied Scientist II - Recommendation (Bangalore); Applied Scientist III - Recommendation Systems  (Bangalore); Lead - Taxation (Bangalore)",
     "kind": "board",
-    "label": "12 of 25 open roles are located in India",
+    "label": "11 of 24 open roles are located in India",
     "url": "https://boards.greenhouse.io/glance",
     "weight": 5
    },
@@ -80,7 +80,7 @@
   "first_checked_at": "2026-12-11T11:50:43Z",
   "india_based": true,
   "method": "Careers board, posting text",
-  "sig": "cf032e57fd",
+  "sig": "48d5f5824d",
   "summary": "Glance is headquartered in India.",
   "verdict": "yes"
  },

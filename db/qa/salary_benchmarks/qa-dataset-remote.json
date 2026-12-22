@@ -2,12 +2,12 @@
  "avg": 7071324,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8602190,
+ "high": 8787183,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 5549800,
+ "low": 2774900,
  "market": "Remote (global)",
- "n": 20,
+ "n": 19,
  "retrieved_at": "2026-12-22",
  "samples": [
   {
@@ -90,15 +90,6 @@
    "min": 62075,
    "title": "Manual/Automation Tester",
    "url": "https://jobs.lever.co/jobgether/a322603c-5ffa-42eb-afcb-759f6af785b9"
-  },
-  {
-   "company": "StackAdapt",
-   "currency": "CAD",
-   "location": "Canada",
-   "max": 115500,
-   "min": 84000,
-   "title": "Quality Engineer",
-   "url": "https://jobicy.com/jobs/155930-quality-engineer-3"
   },
   {
    "company": "General Dynamics Information Technology",
