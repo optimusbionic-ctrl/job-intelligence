@@ -1,22 +1,22 @@
 {
- "category": "Fintech",
+ "category": "Other",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-23T16:33:59Z",
+  "changed_at": "2026-12-23T21:29:56Z",
   "evidence": [
    {
-    "detail": "Tester - Testing, Life Asia, Execution — Navi Mumbai, Mumbai City, Panvel, Kalyan, Thane, Vasai, India",
+    "detail": "Manual Tester - Manual Testing — Mumbai City, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/tester-testing-life-asia-execution/harjai-computers-private-limited/20270996",
+    "url": "https://www.shine.com/jobs/manual-tester-manual-testing/harjai-computers-private-limited/20416272",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "b5517f7d0c",
+  "sig": "ae031d5563",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
@@ -24,7 +24,7 @@
  "logo": "https://staticrect.shine.com/r/m/images/job_logo/7c4a21f5d8e84382a7ca9d468b4859d2.webp",
  "name": "HARJAI COMPUTERS PRIVATE LIMITED",
  "slug": "harjai-computers-private-limited",
- "tier": 1,
+ "tier": 3,
  "tracks": [
   "software"
  ]

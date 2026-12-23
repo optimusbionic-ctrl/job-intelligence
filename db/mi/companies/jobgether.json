@@ -1,27 +1,27 @@
 {
- "category": "AI",
+ "category": "Agency / studio",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-19T13:09:51Z",
+  "changed_at": "2026-12-23T21:32:46Z",
   "evidence": [
    {
-    "detail": "GenAI Senior Motion Designer — India",
+    "detail": "Integrated Designer (with Motion) — India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://jobs.lever.co/jobgether/4f55e4dd-a4fc-447e-93b2-185070b754bb",
+    "url": "https://jobs.lever.co/jobgether/5edcffd8-0b00-4158-936d-d646fd5f47c4",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-19T20:06:27Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "5efedb6755",
+  "sig": "714228ed9e",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "Jobgether",
  "slug": "jobgether",
- "tier": 1
+ "tier": 2
 }
