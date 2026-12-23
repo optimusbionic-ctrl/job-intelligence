@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-23T08:43:53Z",
+  "evidence": [
+   {
+    "detail": "Senior Editor - Motion Graphics — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-editor-motion-graphics/zensciences/20391175",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-23T08:43:53Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "48f83fd201",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Zensciences",
+ "slug": "zensciences",
+ "tier": 3
+}

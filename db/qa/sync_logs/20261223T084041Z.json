@@ -1,0 +1,1528 @@
+{
+ "alerts_count": 14,
+ "changed_count": 15,
+ "closed_count": 0,
+ "duration_s": 178.1,
+ "enrichment": {
+  "careers_emails": 0,
+  "dates_estimated": 0,
+  "linkedin_pages": 0,
+  "salary_figures": 0,
+  "searches": 0
+ },
+ "excluded_counts": {
+  "AI training / data labelling": 4,
+  "Asks for 13+ years": 1,
+  "Asks for 5+ years": 25,
+  "Asks for 6+ years": 20,
+  "Asks for 7+ years": 7,
+  "Asks for 8+ years": 4,
+  "Call-centre / process quality role": 8,
+  "Data / ETL testing (SQL-heavy)": 2,
+  "Hardware / embedded testing": 4,
+  "Internship / trainee": 9,
+  "Needs a language other than English or Hindi": 35,
+  "Not open to India": 101,
+  "Not software QA (manufacturing, pharma, construction…)": 16,
+  "Older than window": 106,
+  "Security / penetration testing": 4,
+  "Senior / lead level": 134
+ },
+ "excluded_samples": [
+  {
+   "company": "Alphacom Systems and Solutions Pvt Ltd",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Senior Automation Tester - Automation Testing, Playwright, AI",
+   "url": "https://www.shine.com/jobs/senior-automation-tester-automation-testing-playwright-ai/alphacom-systems-and-solutions-pvt-ltd/20318590"
+  },
+  {
+   "company": "INTELLICS GLOBAL SERVICES PRIVATE LIMITED",
+   "reason": "Asks for 6+ years",
+   "source": "Shine.com",
+   "title": "Automation Tester - Project Management",
+   "url": "https://www.shine.com/jobs/automation-tester-project-management/intellics-global-services-private-limited/20368968"
+  },
+  {
+   "company": "Nameless",
+   "reason": "Asks for 5+ years",
+   "source": "Shine.com",
+   "title": "Tester (India)",
+   "url": "https://www.shine.com/jobs/tester-india/nameless/20102201"
+  },
+  {
+   "company": "UST",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Tester III - Software Testing - Automation Testing- Java, Selenium, Playwright",
+   "url": "https://www.shine.com/jobs/tester-iii-software-testing-automation-testing-java-selenium-playwright/ust/20339395"
+  },
+  {
+   "company": "Light & Wonder",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "SENIOR ASSOCIATE QA ENGINEER SOFTWARE",
+   "url": "https://www.shine.com/jobs/senior-associate-qa-engineer-software/light-wonder/20181288"
+  },
+  {
+   "company": "reliance games",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Sr Game Tester (Pune)",
+   "url": "https://www.shine.com/jobs/sr-game-tester-pune/reliance-games/19919018"
+  },
+  {
+   "company": "Alphacom Systems and Solutions Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Shine.com",
+   "title": "Automation Test Engineer - Play Write, Automation Testing, Selenium",
+   "url": "https://www.shine.com/jobs/automation-test-engineer-play-write-automation-testing-selenium/alphacom-systems-and-solutions-pvt-ltd/20224205"
+  },
+  {
+   "company": "Cactus Communications Services Pte. Ltd.",
+   "reason": "Internship / trainee",
+   "source": "Shine.com",
+   "title": "Intern, Software Testing",
+   "url": "https://www.shine.com/jobs/intern-software-testing/cactus-communications-services-pte-ltd/20252554"
+  },
+  {
+   "company": "Team Ace HR LLP",
+   "reason": "Asks for 13+ years",
+   "source": "Shine.com",
+   "title": "AI Testing Specialist - Python, Playwriting",
+   "url": "https://www.shine.com/jobs/ai-testing-specialist-python-playwriting/team-ace-hr-llp/20257440"
+  },
+  {
+   "company": "MD Shakeel Ahamed",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Test Manager - QA Testing, Test Engineer, QA Management",
+   "url": "https://www.shine.com/jobs/test-manager-qa-testing-test-engineer-qa-management/md-shakeel-ahamed/20397586"
+  },
+  {
+   "company": "Shine.com",
+   "reason": "Call-centre / process quality role",
+   "source": "Shine.com",
+   "title": "Quality Analyst - Quality Expert, Quality Auditor, QA Analyst",
+   "url": "https://www.shine.com/jobs/quality-analyst-quality-expert-quality-auditor-qa-analyst/shinecom/20388030"
+  },
+  {
+   "company": "Infovision HR Consulting Services Pvt Ltd",
+   "reason": "Asks for 5+ years",
+   "source": "Shine.com",
+   "title": "QA Engineer - QA Testing, Manual Testing, Selenium",
+   "url": "https://www.shine.com/jobs/qa-engineer-qa-testing-manual-testing-selenium/infovision-hr-consulting-services-pvt-ltd/20229715"
+  },
+  {
+   "company": "VISABRIDGE CONSULTANCY PRIVATE LIMITED",
+   "reason": "Hardware / embedded testing",
+   "source": "Shine.com",
+   "title": "Software Developer - Software Testing, Hardware Testing, Test Systems",
+   "url": "https://www.shine.com/jobs/software-developer-software-testing-hardware-testing-test-systems/visabridge-consultancy-private-limited/20274601"
+  },
+  {
+   "company": "STRATSEN IMMIGRATION SERVICES LLP",
+   "reason": "Asks for 5+ years",
+   "source": "Shine.com",
+   "title": "Software Engineer - Software Developer, Software Services, Software Testing",
+   "url": "https://www.shine.com/jobs/software-engineer-software-developer-software-services-software-testing/stratsen-immigration-services-llp/20331691"
+  },
+  {
+   "company": "RAJVEER ENTERPRISES",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Senior Manual Tester - Manual Testing",
+   "url": "https://www.shine.com/jobs/senior-manual-tester-manual-testing/rajveer-enterprises/20318200"
+  },
+  {
+   "company": "Prominent Consultant",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Shine.com",
+   "title": "Quality Assurance Engineer - QC, Qa/qc, QA & QC",
+   "url": "https://www.shine.com/jobs/quality-assurance-engineer-qc-qa-qc-qa-qc/prominent-consultant/20389306"
+  },
+  {
+   "company": "Infovision HR Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Shine.com",
+   "title": "Quality Assurance Engineer - QA, QC, Quality Control",
+   "url": "https://www.shine.com/jobs/quality-assurance-engineer-qa-qc-quality-control/infovision-hr-consulting-services-pvt-ltd/20378604"
+  },
+  {
+   "company": "Search With Mind",
+   "reason": "Asks for 7+ years",
+   "source": "Shine.com",
+   "title": "Quality Assurance Engineer - QA, Quality Control, QC",
+   "url": "https://www.shine.com/jobs/quality-assurance-engineer-qa-quality-control-qc/search-with-mind/20321497"
+  },
+  {
+   "company": "Kudzu InfoTech Pvt Ltd",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Shine.com",
+   "title": "Mechanical QA/QC Engineer",
+   "url": "https://www.shine.com/jobs/mechanical-qa-qc-engineer/kudzu-infotech-pvt-ltd/20371532"
+  },
+  {
+   "company": "Search With Mind",
+   "reason": "Asks for 8+ years",
+   "source": "Shine.com",
+   "title": "Quality Assurance Engineer - QA, QC",
+   "url": "https://www.shine.com/jobs/quality-assurance-engineer-qa-qc/search-with-mind/20229654"
+  },
+  {
+   "company": "SVA Electricals",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Shine.com",
+   "title": "Electrical Qa Qc Engineer(Residential  Project) (Mumbai)",
+   "url": "https://www.shine.com/jobs/electrical-qa-qc-engineerresidential-project-mumbai/sva-electricals/20288516"
+  },
+  {
+   "company": "Infovision HR Consulting Services Pvt Ltd",
+   "reason": "Asks for 5+ years",
+   "source": "Shine.com",
+   "title": "QA Automation Engineer - Manual, RAG, LLM",
+   "url": "https://www.shine.com/jobs/qa-automation-engineer-manual-rag-llm/infovision-hr-consulting-services-pvt-ltd/20242726"
+  },
+  {
+   "company": "Search With Mind",
+   "reason": "Asks for 5+ years",
+   "source": "Shine.com",
+   "title": "Quality Assurance Engineer - QC, QA",
+   "url": "https://www.shine.com/jobs/quality-assurance-engineer-qc-qa/search-with-mind/20321808"
+  },
+  {
+   "company": "B M Constrotech",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Shine.com",
+   "title": "Urgent Opening For QA QC Engineer-Civil",
+   "url": "https://www.shine.com/jobs/urgent-opening-for-qa-qc-engineer-civil/b-m-constrotech/20289503"
+  },
+  {
+   "company": "Fast Track Jobs Consultancy",
+   "reason": "Asks for 5+ years",
+   "source": "Shine.com",
+   "title": "Quality Assurance Engineer - QA, QC",
+   "url": "https://www.shine.com/jobs/quality-assurance-engineer-qa-qc/fast-track-jobs-consultancy/20269297"
+  },
+  {
+   "company": "Aviyana Ventures Pvt. Ltd.",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Shine.com",
+   "title": "Testing Engineer - Electrical Engineering",
+   "url": "https://www.shine.com/jobs/testing-engineer-electrical-engineering/aviyana-ventures-pvt-ltd/20209968"
+  },
+  {
+   "company": "QKTech",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Senior Test Engineer",
+   "url": "https://www.shine.com/jobs/senior-test-engineer/qktech/20255961"
+  },
+  {
+   "company": "Eaton",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Shine.com",
+   "title": "Testing Engineer - Electromechanical Testing",
+   "url": "https://www.shine.com/jobs/testing-engineer-electromechanical-testing/eaton/20359011"
+  },
+  {
+   "company": "Propix Technologies Private Limited",
+   "reason": "Internship / trainee",
+   "source": "Shine.com",
+   "title": "Trainee Testing Engineer",
+   "url": "https://www.shine.com/jobs/trainee-testing-engineer/propix-technologies-private-limited/20146352"
+  },
+  {
+   "company": "JOBS SOLUTIONS.",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "QA Team Lead - Team Handling, Functional Testing, Regression Testing",
+   "url": "https://www.shine.com/jobs/qa-team-lead-team-handling-functional-testing-regression-testing/jobs-solutions/20375226"
+  },
+  {
+   "company": "Aristocrat Leisure",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Tech Lead - Game testing",
+   "url": "https://www.shine.com/jobs/tech-lead-game-testing/aristocrat-leisure/20368378"
+  },
+  {
+   "company": "Aristocrat",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Tech Lead - Game testing",
+   "url": "https://www.shine.com/jobs/tech-lead-game-testing/aristocrat/20282253"
+  },
+  {
+   "company": "INTELLICS GLOBAL SERVICES PRIVATE LIMITED",
+   "reason": "Asks for 5+ years",
+   "source": "Shine.com",
+   "title": "Performance Tester - Performance Testing, Loadrunner, Jmeter",
+   "url": "https://www.shine.com/jobs/performance-tester-performance-testing-loadrunner-jmeter/intellics-global-services-private-limited/20269763"
+  },
+  {
+   "company": "Finvasia",
+   "reason": "Asks for 5+ years",
+   "source": "Shine.com",
+   "title": "Performance Tester",
+   "url": "https://www.shine.com/jobs/performance-tester/finvasia/20374587"
+  },
+  {
+   "company": "SIDE",
+   "reason": "Internship / trainee",
+   "source": "Shine.com",
+   "title": "Walk-in || Trainee Test Engineer- Game Testing (Hyderabad)",
+   "url": "https://www.shine.com/jobs/walk-in-trainee-test-engineer-game-testing-hyderabad/side/20282676"
+  },
+  {
+   "company": "Light & Wonder",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Senior Automation QA Engineer (Java, Playwright, Selenium)",
+   "url": "https://www.shine.com/jobs/senior-automation-qa-engineer-java-playwright-selenium/light-wonder/20362929"
+  },
+  {
+   "company": "Scopely",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "QA Manager - WWE Champions",
+   "url": "https://www.shine.com/jobs/qa-manager-wwe-champions/scopely/20331010"
+  },
+  {
+   "company": "Valam Solutions",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Qa Lead  Playwright Chennai (India)",
+   "url": "https://www.shine.com/jobs/qa-lead-playwright-chennai-india/valam-solutions/20168116"
+  },
+  {
+   "company": "Scopely",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Lead QA Engineer - Mobile Games",
+   "url": "https://www.shine.com/jobs/lead-qa-engineer-mobile-games/scopely/20168933"
+  },
+  {
+   "company": "Kumaran Systems",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "QA Lead",
+   "url": "https://www.shine.com/jobs/qa-lead/kumaran-systems/20252807"
+  },
+  {
+   "company": "Best Infosystems Ltd",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "QA Lead - Automation Testing, Playwright, Postman",
+   "url": "https://www.shine.com/jobs/qa-lead-automation-testing-playwright-postman/best-infosystems-ltd/20270690"
+  },
+  {
+   "company": "Xoriant",
+   "reason": "Asks for 5+ years",
+   "source": "Shine.com",
+   "title": "QA Automation",
+   "url": "https://www.shine.com/jobs/qa-automation/xoriant/20367895"
+  },
+  {
+   "company": "Light & Wonder",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Senior QA Engineer , Software",
+   "url": "https://www.shine.com/jobs/senior-qa-engineer-software/light-wonder/20181053"
+  },
+  {
+   "company": "InfoStride",
+   "reason": "Asks for 5+ years",
+   "source": "Shine.com",
+   "title": "QA Engineer (Playwright) (Noida)",
+   "url": "https://www.shine.com/jobs/qa-engineer-playwright-noida/infostride/20351146"
+  },
+  {
+   "company": "Manpowergroup Services India",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Qa Project Lead",
+   "url": "https://www.shine.com/jobs/qa-project-lead/manpowergroup-services-india/20053567"
+  },
+  {
+   "company": "Luxoft",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Senior Playwright QA",
+   "url": "https://www.shine.com/jobs/senior-playwright-qa/luxoft/20206028"
+  },
+  {
+   "company": "Dezire HR Services Hiring For Fintech company",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Shine.com",
+   "title": "Qa Team Leader",
+   "url": "https://www.shine.com/jobs/qa-team-leader/dezire-hr-services/20008752"
+  },
+  {
+   "company": "Xoriant",
+   "reason": "Asks for 5+ years",
+   "source": "Shine.com",
+   "title": "QA",
+   "url": "https://www.shine.com/jobs/qa/xoriant/20383814"
+  },
+  {
+   "company": "Alphacom Systems and Solutions Pvt Ltd",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Senior Automation Tester - Playwrite, Automation Testing, Selenium",
+   "url": "https://www.shine.com/jobs/senior-automation-tester-playwrite-automation-testing-selenium/alphacom-systems-and-solutions-pvt-ltd/20308968"
+  },
+  {
+   "company": "Infinity Spark India",
+   "reason": "Internship / trainee",
+   "source": "Shine.com",
+   "title": "QA Tester Intern",
+   "url": "https://www.shine.com/jobs/qa-tester-intern/infinity-spark-india/20344270"
+  },
+  {
+   "company": "Alphacom Systems and Solutions Pvt Ltd",
+   "reason": "Senior / lead level",
+   "source": "Shine.com",
+   "title": "Senior QA Tester - QA Testing, Manual Testing",
+   "url": "https://www.shine.com/jobs/senior-qa-tester-qa-testing-manual-testing/alphacom-systems-and-solutions-pvt-ltd/20256708"
+  },
+  {
+   "company": "Input Zero Technologies",
+   "reason": "Asks for 7+ years",
+   "source": "Workable job marketplace",
+   "title": "SAP - QA Automation Tester",
+   "url": "https://jobs.workable.com/view/qjYZLWU76ZNJcGzzggi1A9/sap---qa-automation-tester-in-pune-at-input-zero-technologies"
+  },
+  {
+   "company": "Input Zero Technologies",
+   "reason": "Asks for 7+ years",
+   "source": "Workable job marketplace",
+   "title": "SAP - QA Automation Tester",
+   "url": "https://jobs.workable.com/view/dQMGD4Ug3oocwhaUM4gUxw/sap---qa-automation-tester-in-bengaluru-at-input-zero-technologies"
+  },
+  {
+   "company": "Ajaib",
+   "reason": "Senior / lead level",
+   "source": "Workable job marketplace",
+   "title": "Sr. Software Development Engineer in Test II",
+   "url": "https://jobs.workable.com/view/3baVCjZ7xGckA5baJFU7iq/hybrid-sr.-software-development-engineer-in-test-ii-in-bengaluru-at-ajaib"
+  },
+  {
+   "company": "GSSTech Group",
+   "reason": "Senior / lead level",
+   "source": "Workable job marketplace",
+   "title": "Sr. Software Engineer - iOS (Swift) & Automation Testing",
+   "url": "https://jobs.workable.com/view/1XY9RxWua5eyTRhsN5UutQ/sr.-software-engineer---ios-(swift)-%26-automation-testing-in-bengaluru-at-gsstech-group"
+  },
+  {
+   "company": "BreachLock",
+   "reason": "Senior / lead level",
+   "source": "Workable job marketplace",
+   "title": "Senior QA Engineer",
+   "url": "https://jobs.workable.com/view/7MZewyRXiiERExadg1wFRt/senior-qa-engineer-in-pune-at-breachlock"
+  },
+  {
+   "company": "Mindera",
+   "reason": "Senior / lead level",
+   "source": "Workable job marketplace",
+   "title": "Senior QA Engineer - Digital Commerce",
+   "url": "https://jobs.workable.com/view/a1gro81gXgLQe25XavXSBX/senior-qa-engineer---digital-commerce-in-bengaluru-at-mindera"
+  },
+  {
+   "company": "Ajaib",
+   "reason": "Senior / lead level",
+   "source": "Workable job marketplace",
+   "title": "Senior QA Engineer II",
+   "url": "https://jobs.workable.com/view/fsoW9A9DaBLeX1ay5aALwu/remote-senior-qa-engineer-ii-in-bengaluru-at-ajaib"
+  },
+  {
+   "company": "Anaqua",
+   "reason": "Asks for 5+ years",
+   "source": "Workable job marketplace",
+   "title": "QA Automation Engineer",
+   "url": "https://jobs.workable.com/view/gQmvuDyNU6nmTLMgoUNP1c/hybrid-qa-automation-engineer-in-hyderabad-at-anaqua"
+  },
+  {
+   "company": "MeeruAI",
+   "reason": "Senior / lead level",
+   "source": "Workable job marketplace",
+   "title": "Staff QA Automation Engineer",
+   "url": "https://jobs.workable.com/view/kC3qJZv9KhL2BKzqkXGTwv/staff-qa-automation-engineer-in-hyderabad-at-meeruai"
+  },
+  {
+   "company": "Two95 International Inc.",
+   "reason": "Senior / lead level",
+   "source": "Workable job marketplace",
+   "title": "Senior QA Engineer - Data (Databricks)",
+   "url": "https://jobs.workable.com/view/rnRM8mmjnC2s8uitMaWrc6/remote-senior-qa-engineer---data-(databricks)-in-bengaluru-at-two95-international-inc."
+  },
+  {
+   "company": "Two95 International Inc.",
+   "reason": "Senior / lead level",
+   "source": "Workable job marketplace",
+   "title": "Senior QA Engineer - Data (Databricks)",
+   "url": "https://jobs.workable.com/view/daHnPcF1f3jHVsG9eGYQyZ/remote-senior-qa-engineer---data-(databricks)-in-chennai-at-two95-international-inc."
+  },
+  {
+   "company": "Robusta Technology Group",
+   "reason": "Asks for 7+ years",
+   "source": "Workable job marketplace",
+   "title": "Salesforce QA Consultant - 4-Month Contract | Remote | Immediate Hiring",
+   "url": "https://jobs.workable.com/view/kVBLkFW83TtbypRdkzT1RC/salesforce-qa-consultant---4-month-contract-%7C-remote-%7C-immediate-hiring-in-india-at-robusta-technology-group"
+  },
+  {
+   "company": "Envalior",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Workable job marketplace",
+   "title": "Quality Assurance Officer",
+   "url": "https://jobs.workable.com/view/jWEtwJg5fG3uiBt9j3xrQo/quality-assurance-officer-in-jhagadia-at-envalior"
+  },
+  {
+   "company": "LRN Corporation",
+   "reason": "Senior / lead level",
+   "source": "Workable job marketplace",
+   "title": "Director- Content QA (E Learning)",
+   "url": "https://jobs.workable.com/view/8WgGmbRRz5szZe5xaAGSLK/director--content-qa-(e-learning)-in-mumbai-at-lrn-corporation"
+  },
+  {
+   "company": "SAP Fioneer",
+   "reason": "Senior / lead level",
+   "source": "Workable job marketplace",
+   "title": "Senior Product Quality Analyst - Retail and Corporate Banking",
+   "url": "https://jobs.workable.com/view/dxfq4JXj8fcDpjMXKt7r5a/hybrid-senior-product-quality-analyst---retail-and-corporate-banking-in-pune-at-sap-fioneer"
+  },
+  {
+   "company": "Exponent Energy",
+   "reason": "Hardware / embedded testing",
+   "source": "Workable job marketplace",
+   "title": "Hardware Test Engineer - Battery & Charger Validation",
+   "url": "https://jobs.workable.com/view/nhbTbm4pxw9gJ2BEzaHy7p/hardware-test-engineer---battery-%26-charger-validation-in-bengaluru-at-exponent-energy"
+  },
+  {
+   "company": "Exponent Energy",
+   "reason": "Hardware / embedded testing",
+   "source": "Workable job marketplace",
+   "title": "Firmware Test Engineer - HIL (BMS & CMS)",
+   "url": "https://jobs.workable.com/view/oszDQPAehaLsUxsraso6ax/firmware-test-engineer---hil-(bms-%26-cms)-in-bengaluru-at-exponent-energy"
+  },
+  {
+   "company": "Rezifi",
+   "reason": "Internship / trainee",
+   "source": "Himalayas",
+   "title": "Software Testing Intern",
+   "url": "https://himalayas.app/companies/rezifi/jobs/software-testing-intern?utm_source=api"
+  },
+  {
+   "company": "Velocix Solutions USA Inc.",
+   "reason": "Asks for 7+ years",
+   "source": "Himalayas",
+   "title": "Software Developers/Testers",
+   "url": "https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/software-developers-testers?utm_source=api"
+  },
+  {
+   "company": "YallaPlay",
+   "reason": "Asks for 5+ years",
+   "source": "Himalayas",
+   "title": "Mobile Games QA",
+   "url": "https://himalayas.app/companies/yallaplay/jobs/mobile-games-qa?utm_source=api"
+  },
+  {
+   "company": "cultivate",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior QA Engineer",
+   "url": "https://himalayas.app/companies/cultivate-asia/jobs/senior-qa-engineer?utm_source=api"
+  },
+  {
+   "company": "Sage",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Sr. QA Analyst",
+   "url": "https://himalayas.app/companies/sage/jobs/sr-qa-analyst?utm_source=api"
+  },
+  {
+   "company": "ITHR Technologies Consulting LLC",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior Automation Test Engineer",
+   "url": "https://himalayas.app/companies/ithr-technologies-consulting-llc/jobs/senior-automation-test-engineer?utm_source=api"
+  },
+  {
+   "company": "ITHR Technologies Consulting LLC",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior Automation Test Specialist",
+   "url": "https://himalayas.app/companies/ithr-technologies-consulting-llc/jobs/senior-automation-test-specialist?utm_source=api"
+  },
+  {
+   "company": "ITHR Technologies Consulting LLC",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Lead Test Engineer - QA - CRM (D-365/NetSuite/SAP/SDFC) Application",
+   "url": "https://himalayas.app/companies/ithr-technologies-consulting-llc/jobs/lead-test-engineer-qa-crm-d-365-netsuite-sap-sdfc-application?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "Automation Tester",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/automation-tester-9178473592?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior QA Engineer",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/senior-qa-engineer?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "Quality Analyst",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/quality-analyst?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior QA Automation Engineer",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/senior-qa-automation-engineer-5642072135?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior .Net Automation Test Engineer",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/senior-net-automation-test-engineer?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "QA Automation Tester",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/qa-automation-tester?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "QA Tester",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/qa-tester?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "Murex Tester",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/murex-tester?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "ORMB Tester",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/ormb-tester?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "Automation Tester",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/automation-tester?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior Automation Tester",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/senior-automation-tester?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "C# Automation Tester",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/c-automation-tester?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "QA Automation Engineer",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/qa-automation-engineer?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Lead Automation Tester",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/lead-automation-tester?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "API Automation Tester",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/api-automation-tester?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "Functional/Manual payment tester",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/functional-manual-payment-tester?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior Automation Test Engineer Javascript",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/senior-automation-test-engineer-javascript?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior Quality Assurance Engineer - API/Manual Testing",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/senior-quality-assurance-engineer-api-manual-testing?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior QA Automation Engineer",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/senior-qa-automation-engineer?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "Quality Assurance Automation Engineer - Selenium/Appium",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/quality-assurance-automation-engineer-selenium-appium?utm_source=api"
+  },
+  {
+   "company": "Steer Health",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior QA Engineer",
+   "url": "https://himalayas.app/companies/steer-health/jobs/senior-qa-engineer?utm_source=api"
+  },
+  {
+   "company": "Madello Consulting",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior Test Engineer",
+   "url": "https://himalayas.app/companies/madello-consulting/jobs/senior-test-engineer?utm_source=api"
+  },
+  {
+   "company": "Pontoonglobal",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Quality Manager & Automation Tester",
+   "url": "https://himalayas.app/companies/pontoonglobal/jobs/quality-manager-automation-tester?utm_source=api"
+  },
+  {
+   "company": "AccuKnox",
+   "reason": "Internship / trainee",
+   "source": "Himalayas",
+   "title": "QA Trainee",
+   "url": "https://himalayas.app/companies/accuknox/jobs/qa-trainee?utm_source=api"
+  },
+  {
+   "company": "Invisible Technologies",
+   "reason": "AI training / data labelling",
+   "source": "Himalayas",
+   "title": "AI QA Trainer – LLM Evaluation",
+   "url": "https://himalayas.app/companies/inv/jobs/ai-qa-trainer-llm-evaluation?utm_source=api"
+  },
+  {
+   "company": "Dayforce",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Test Automation Engineer Sr",
+   "url": "https://himalayas.app/companies/dayforce/jobs/test-automation-engineer-sr?utm_source=api"
+  },
+  {
+   "company": "Scube software square systems",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Sr QA Automation- Selenium- Remote",
+   "url": "https://himalayas.app/companies/scube-software-square-systems/jobs/sr-qa-automation-selenium-remote?utm_source=api"
+  },
+  {
+   "company": "Marktine Technology Solutions Pvt Ltd",
+   "reason": "Asks for 5+ years",
+   "source": "Himalayas",
+   "title": "Python Automation Testing",
+   "url": "https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/python-automation-testing?utm_source=api"
+  },
+  {
+   "company": "Motive",
+   "reason": "Asks for 7+ years",
+   "source": "Himalayas",
+   "title": "Research & Development Engineer - QA",
+   "url": "https://himalayas.app/companies/motive-com/jobs/research-development-engineer-qa?utm_source=api"
+  },
+  {
+   "company": "Paralucent",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior QA Automation Engineer – RPA & Application Testing (PL9149)",
+   "url": "https://himalayas.app/companies/paralucent/jobs/senior-qa-automation-engineer-rpa-application-testing-pl9149?utm_source=api"
+  },
+  {
+   "company": "MoneyGram",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Sr Software Engineer - QA Automation",
+   "url": "https://himalayas.app/companies/moneygram/jobs/sr-software-engineer-qa-automation?utm_source=api"
+  },
+  {
+   "company": "Paralucent",
+   "reason": "Asks for 5+ years",
+   "source": "Himalayas",
+   "title": "Quality Analyst  (PL9118)",
+   "url": "https://himalayas.app/companies/paralucent/jobs/quality-analyst-pl9118?utm_source=api"
+  },
+  {
+   "company": "Thakral One",
+   "reason": "Data / ETL testing (SQL-heavy)",
+   "source": "Himalayas",
+   "title": "AI Coding and Data Quality Engineering Analyst",
+   "url": "https://himalayas.app/companies/thakral-one/jobs/ai-coding-and-data-quality-engineering-analyst?utm_source=api"
+  },
+  {
+   "company": "McFadyen Digital",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior QA Analyst | AI-Assisted QA - Remote",
+   "url": "https://himalayas.app/companies/mcfadyen-digital/jobs/senior-qa-analyst-ai-assisted-qa-remote-5115120271?utm_source=api"
+  },
+  {
+   "company": "PeopleGrove",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "QA Lead, AI and Automation",
+   "url": "https://himalayas.app/companies/peoplegrove/jobs/qa-lead-ai-and-automation?utm_source=api"
+  },
+  {
+   "company": "Spotter Labs",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Quality Assurance Engineer -- Junior Product Manager | AI / Trucking",
+   "url": "https://himalayas.app/companies/spotter-labs/jobs/quality-assurance-engineer-junior-product-manager-ai-trucking-289037658?utm_source=api"
+  },
+  {
+   "company": "Akamai Technologies",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior Software Development Engineer in Test",
+   "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-software-development-engineer-in-test-421917178?utm_source=api"
+  },
+  {
+   "company": "Nurdsoft",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior QA Engineer- India",
+   "url": "https://himalayas.app/companies/nurdsoft/jobs/senior-qa-engineer-india?utm_source=api"
+  },
+  {
+   "company": "Description Ciklum",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior Automation QA Engineer",
+   "url": "https://himalayas.app/companies/description-ciklum/jobs/senior-automation-qa-engineer-5927650515?utm_source=api"
+  },
+  {
+   "company": "Lifelancer",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior QA Engineer",
+   "url": "https://himalayas.app/companies/lifelancer/jobs/senior-qa-engineer-9857203387?utm_source=api"
+  },
+  {
+   "company": "Description Ciklum",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior Full Stack QA Engineer",
+   "url": "https://himalayas.app/companies/description-ciklum/jobs/senior-full-stack-qa-engineer?utm_source=api"
+  },
+  {
+   "company": "Jabil",
+   "reason": "Hardware / embedded testing",
+   "source": "Himalayas",
+   "title": "Lead Firmware Test Automation Engineer",
+   "url": "https://himalayas.app/companies/jabil/jobs/lead-firmware-test-automation-engineer?utm_source=api"
+  },
+  {
+   "company": "SME Careers",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Himalayas",
+   "title": "Physics Quality Assurance Lead (QAL)",
+   "url": "https://himalayas.app/companies/sme-careers/jobs/physics-quality-assurance-lead-qal?utm_source=api"
+  },
+  {
+   "company": "SME Careers",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Economics Quality Assurance Lead (QAL)",
+   "url": "https://himalayas.app/companies/sme-careers/jobs/economics-quality-assurance-lead-qal?utm_source=api"
+  },
+  {
+   "company": "HighLevel",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Sr SDET - Performance Testing",
+   "url": "https://himalayas.app/companies/highlevel/jobs/sr-sdet-performance-testing?utm_source=api"
+  },
+  {
+   "company": "SME Careers",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Mathematics Quality Assurance Lead (QAL)",
+   "url": "https://himalayas.app/companies/sme-careers/jobs/mathematics-quality-assurance-lead-qal?utm_source=api"
+  },
+  {
+   "company": "Mercor",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Himalayas",
+   "title": "Electrical Engineering QA Reviewer",
+   "url": "https://himalayas.app/companies/mercor/jobs/electrical-engineering-qa-reviewer?utm_source=api"
+  },
+  {
+   "company": "Deque Systems",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior SDET (Manual + Playwright Automation)",
+   "url": "https://himalayas.app/companies/deque-systems/jobs/senior-sdet-manual-playwright-automation?utm_source=api"
+  },
+  {
+   "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Lead QA Engineer [ATM]",
+   "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/lead-qa-engineer-atm?utm_source=api"
+  },
+  {
+   "company": "Cognisys",
+   "reason": "Security / penetration testing",
+   "source": "Himalayas",
+   "title": "Penetration Tester - India",
+   "url": "https://himalayas.app/companies/cognisys/jobs/penetration-tester-india?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "Automation QA Engineer",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/automation-qa-engineer?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior Quality Engineer",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/senior-quality-engineer?utm_source=api"
+  },
+  {
+   "company": "Integrate",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Associate Technical Lead, QA",
+   "url": "https://himalayas.app/companies/integrate/jobs/associate-technical-lead-qa?utm_source=api"
+  },
+  {
+   "company": "Drivetrain",
+   "reason": "Internship / trainee",
+   "source": "Himalayas",
+   "title": "Quality Assurance Engineering (QAE) - Intern",
+   "url": "https://himalayas.app/companies/drivetrain/jobs/quality-assurance-engineering-qae-intern?utm_source=api"
+  },
+  {
+   "company": "InTalent Asia",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior QA Engineer – Remote (Asia Pacific)",
+   "url": "https://himalayas.app/companies/intalentglobal/jobs/senior-qa-engineer-remote-asia-pacific?utm_source=api"
+  },
+  {
+   "company": "JumpCloud",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior Salesforce Quality Engineer - India",
+   "url": "https://himalayas.app/companies/jumpcloud/jobs/senior-salesforce-quality-engineer-india?utm_source=api"
+  },
+  {
+   "company": "Welocalize",
+   "reason": "AI training / data labelling",
+   "source": "Himalayas",
+   "title": "Telugu Audio Transcription QA",
+   "url": "https://himalayas.app/companies/welocalize/jobs/telugu-audio-transcription-qa-4528141226?utm_source=api"
+  },
+  {
+   "company": "Welocalize",
+   "reason": "AI training / data labelling",
+   "source": "Himalayas",
+   "title": "Marathi Audio Transcription QA",
+   "url": "https://himalayas.app/companies/welocalize/jobs/marathi-audio-transcription-qa-6637427526?utm_source=api"
+  },
+  {
+   "company": "Welo Global",
+   "reason": "AI training / data labelling",
+   "source": "Himalayas",
+   "title": "Andromeda Delta - Audio Transcription QA Bengali (India)",
+   "url": "https://himalayas.app/companies/welo-global/jobs/andromeda-delta-audio-transcription-qa-bengali-india?utm_source=api"
+  },
+  {
+   "company": "Alignerr",
+   "reason": "Call-centre / process quality role",
+   "source": "Himalayas",
+   "title": "Conversation Quality Analyst",
+   "url": "https://himalayas.app/companies/alignerr/jobs/conversation-quality-analyst?utm_source=api"
+  },
+  {
+   "company": "Xogene Services LLC",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "QA Tech Lead",
+   "url": "https://himalayas.app/companies/xogene-services-llc/jobs/qa-tech-lead?utm_source=api"
+  },
+  {
+   "company": "Saaf Finance",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior Product QA",
+   "url": "https://himalayas.app/companies/saaf-finance/jobs/senior-product-qa-4791350666?utm_source=api"
+  },
+  {
+   "company": "Cloud Counselage Pvt Ltd",
+   "reason": "Internship / trainee",
+   "source": "Himalayas",
+   "title": "Quality Assurance Intern",
+   "url": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/quality-assurance-intern?utm_source=api"
+  },
+  {
+   "company": "Jobskey Consultancy",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Guidewire QA Lead / Senior QA Engineer",
+   "url": "https://himalayas.app/companies/jobskeyconsultancy/jobs/guidewire-qa-lead-senior-qa-engineer?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "Oracle BRM QA",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/oracle-brm-qa?utm_source=api"
+  },
+  {
+   "company": "PradeepIT Consulting Services Pvt Ltd",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "QA Team Lead",
+   "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/qa-team-lead?utm_source=api"
+  },
+  {
+   "company": "CPSI",
+   "reason": "Asks for 5+ years",
+   "source": "Himalayas",
+   "title": "Quality Analyst",
+   "url": "https://himalayas.app/companies/cpsi/jobs/quality-analyst?utm_source=api"
+  },
+  {
+   "company": "CoinsPaid",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "QA Principal",
+   "url": "https://himalayas.app/companies/coinspaid/jobs/qa-principal?utm_source=api"
+  },
+  {
+   "company": "Astrid Entertainment",
+   "reason": "Not open to India: Restricted to United Kingdom",
+   "source": "Himalayas",
+   "title": "Development QA Tester",
+   "url": "https://himalayas.app/companies/astrid-entertainment/jobs/development-qa-tester?utm_source=api"
+  },
+  {
+   "company": "3 Oaks Gaming",
+   "reason": "Not open to India: Restricted to Hungary, Poland, Romania, Slovakia",
+   "source": "Himalayas",
+   "title": "Middle Manual QA Engineer",
+   "url": "https://himalayas.app/companies/3-oaks-gaming/jobs/middle-manual-qa-engineer?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (Thai) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-thai-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Companion Group Ltd",
+   "reason": "Not open to India: Restricted to Germany",
+   "source": "Himalayas",
+   "title": "QA Tester",
+   "url": "https://himalayas.app/companies/companion-group-ltd/jobs/qa-tester?utm_source=api"
+  },
+  {
+   "company": "NeoPollard Interactive",
+   "reason": "Not open to India: Restricted to United States",
+   "source": "Himalayas",
+   "title": "iGaming QA Analyst – Temporary Position",
+   "url": "https://himalayas.app/companies/neopollard-interactive/jobs/igaming-qa-analyst-temporary-position?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (LatAm Spanish) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-latam-spanish-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Solvero Group",
+   "reason": "Not open to India: region in title",
+   "source": "Himalayas",
+   "title": "Local QA Tester-Mexico",
+   "url": "https://himalayas.app/companies/solvero-group/jobs/local-qa-tester-mexico?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (Czech) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-czech-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Infomediji",
+   "reason": "Not open to India: Restricted to Serbia",
+   "source": "Himalayas",
+   "title": "QA Engineer (Unity Team)",
+   "url": "https://himalayas.app/companies/infomediji/jobs/qa-engineer-unity-team?utm_source=api"
+  },
+  {
+   "company": "Cinnamon",
+   "reason": "Not open to India: Restricted to United Kingdom",
+   "source": "Himalayas",
+   "title": "Roblox Games Playtester",
+   "url": "https://himalayas.app/companies/cinnamon/jobs/roblox-games-playtester?utm_source=api"
+  },
+  {
+   "company": "Solvero Group",
+   "reason": "Not open to India: Restricted to Colombia",
+   "source": "Himalayas",
+   "title": "Local QA Tester (Colombia)",
+   "url": "https://himalayas.app/companies/solvero-group/jobs/local-qa-tester-colombia?utm_source=api"
+  },
+  {
+   "company": "Athena Studio",
+   "reason": "Not open to India: Restricted to Vietnam",
+   "source": "Himalayas",
+   "title": "Freelance Playtester (Project-based)",
+   "url": "https://himalayas.app/companies/athena-studio/jobs/freelance-playtester-project-based?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (Turkish) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-turkish-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "TransPerfect",
+   "reason": "Not open to India: Restricted to Malaysia",
+   "source": "Himalayas",
+   "title": "Remote Freelance Game LQA Tester English to Malay",
+   "url": "https://himalayas.app/companies/transperfect/jobs/remote-freelance-game-lqa-tester-english-to-malay?utm_source=api"
+  },
+  {
+   "company": "TransPerfect",
+   "reason": "Not open to India: Restricted to Malaysia",
+   "source": "Himalayas",
+   "title": "Remote Freelance Game LQA Tester (English to Malay)",
+   "url": "https://himalayas.app/companies/transperfect/jobs/remote-freelance-game-lqa-tester-english-to-malay-6145305807?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (Ukrainian) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-ukrainian-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (Korean) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-korean-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Keywords Studios Plc",
+   "reason": "Not open to India: Restricted to Japan, South Korea",
+   "source": "Himalayas",
+   "title": "Community Game Tester (Paid, On-Call)",
+   "url": "https://himalayas.app/companies/keywords-studios-plc/jobs/community-game-tester-paid-on-call?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Senior Manual Software Tester",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/senior-manual-software-tester?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (European Spanish) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-european-spanish-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (Russian) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-russian-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (Arabic) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-arabic-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (Japanese) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-japanese-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (Traditional Chinese) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-traditional-chinese-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (Simplified Chinese) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-simplified-chinese-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (Dutch) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-dutch-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (Polish) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-polish-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (Italian) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-italian-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (French) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-french-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Pole To Win International",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "LQA Game Tester (German) - Freelance Remote",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-german-freelance-remote?utm_source=api"
+  },
+  {
+   "company": "Duelit",
+   "reason": "Not open to India: Restricted to Spain",
+   "source": "Himalayas",
+   "title": "Mobile QA Automation Engineer",
+   "url": "https://himalayas.app/companies/duelit/jobs/mobile-qa-automation-engineer-3666914886?utm_source=api"
+  },
+  {
+   "company": "Atari, Inc.",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Director, QA",
+   "url": "https://himalayas.app/companies/atari-inc/jobs/director-qa?utm_source=api"
+  },
+  {
+   "company": "High 5 Games",
+   "reason": "Not open to India: Restricted to Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Ba",
+   "source": "Himalayas",
+   "title": "QA Engineer – Slot Game Content & Delivery",
+   "url": "https://himalayas.app/companies/high-5-games/jobs/qa-engineer-slot-game-content-delivery?utm_source=api"
+  },
+  {
+   "company": "Stillfront",
+   "reason": "Asks for 6+ years",
+   "source": "Himalayas",
+   "title": "QA Automation Engineer, Mobile Games - Freelance",
+   "url": "https://himalayas.app/companies/stillfront/jobs/qa-automation-engineer-mobile-games-freelance?utm_source=api"
+  },
+  {
+   "company": "Kwanii",
+   "reason": "Not open to India: Restricted to Philippines",
+   "source": "Himalayas",
+   "title": "QA Analyst (WFH, Full-Time)",
+   "url": "https://himalayas.app/companies/kwanii/jobs/qa-analyst-wfh-full-time?utm_source=api"
+  },
+  {
+   "company": "CommIT",
+   "reason": "Not open to India: Restricted to Armenia",
+   "source": "Himalayas",
+   "title": "QA Engineer (Mobile Games)",
+   "url": "https://himalayas.app/companies/commit/jobs/qa-engineer-mobile-games?utm_source=api"
+  },
+  {
+   "company": "Fanatee",
+   "reason": "Not open to India: Restricted to Brazil",
+   "source": "Himalayas",
+   "title": "QA Analyst II",
+   "url": "https://himalayas.app/companies/fanatee/jobs/qa-analyst-ii?utm_source=api"
+  },
+  {
+   "company": "Sopra Steria",
+   "reason": "Needs a language other than English or Hindi",
+   "source": "Himalayas",
+   "title": "QA Specialist with German",
+   "url": "https://himalayas.app/companies/sopra-steria/jobs/qa-specialist-with-german?utm_source=api"
+  },
+  {
+   "company": "Digital Forms",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "QA Engineer – Manual (Senior)",
+   "url": "https://himalayas.app/companies/digitalforms/jobs/qa-engineer-manual-senior?utm_source=api"
+  },
+  {
+   "company": "TISTA Science and Technology Corporation",
+   "reason": "Asks for 5+ years",
+   "source": "Himalayas",
+   "title": "Manual/Automation Tester",
+   "url": "https://himalayas.app/companies/tista-science-and-technology-corporation/jobs/manual-automation-tester?utm_source=api"
+  },
+  {
+   "company": "10Pearls",
+   "reason": "Not open to India: Restricted to United States",
+   "source": "Himalayas",
+   "title": "QA Analyst (Manual)",
+   "url": "https://himalayas.app/companies/10pearls/jobs/qa-analyst-manual?utm_source=api"
+  },
+  {
+   "company": "Mindgrub",
+   "reason": "Not open to India: Restricted to United States",
+   "source": "Himalayas",
+   "title": "Quality Assurance Manual Tester (contract)",
+   "url": "https://himalayas.app/companies/mindgrub/jobs/quality-assurance-manual-tester-contract?utm_source=api"
+  },
+  {
+   "company": "Global App Testing",
+   "reason": "Not open to India: Restricted to United States",
+   "source": "Himalayas",
+   "title": "QA Tester | Remote | Real Projects, Flexible Schedule | Oklahoma, US",
+   "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-remote-real-projects-flexible-schedule-oklahoma-us?utm_source=api"
+  },
+  {
+   "company": "Webcreek",
+   "reason": "Asks for 5+ years",
+   "source": "Himalayas",
+   "title": "QA Automation Tester",
+   "url": "https://himalayas.app/companies/webcreek/jobs/qa-automation-tester?utm_source=api"
+  },
+  {
+   "company": "3173 Company Limited",
+   "reason": "Not open to India: Restricted to United Kingdom",
+   "source": "Himalayas",
+   "title": "QA Engineer / Tester",
+   "url": "https://himalayas.app/companies/3173-company-limited/jobs/qa-engineer-tester?utm_source=api"
+  },
+  {
+   "company": "Dripify",
+   "reason": "Asks for 5+ years",
+   "source": "Himalayas",
+   "title": "Manual QA Specialist",
+   "url": "https://himalayas.app/companies/dripify/jobs/manual-qa-specialist?utm_source=api"
+  },
+  {
+   "company": "Iconit Nextgen Solutions",
+   "reason": "Not open to India: Restricted to Brazil",
+   "source": "Himalayas",
+   "title": "QA Manual Pleno/Sênior (Remoto)",
+   "url": "https://himalayas.app/companies/iconit-nextgen-solutions/jobs/qa-manual-pleno-senior-remoto?utm_source=api"
+  },
+  {
+   "company": "Aras Corporation",
+   "reason": "Not software QA (manufacturing, pharma, construction…)",
+   "source": "Himalayas",
+   "title": "QA Engineer",
+   "url": "https://himalayas.app/companies/aras-corporation/jobs/qa-engineer?utm_source=api"
+  },
+  {
+   "company": "Bluelight Consulting",
+   "reason": "Not open to India: Restricted to Philippines",
+   "source": "Himalayas",
+   "title": "QA Manual Tester -  Philippines, Remote",
+   "url": "https://himalayas.app/companies/bluelight-consulting/jobs/qa-manual-tester-philippines-remote?utm_source=api"
+  },
+  {
+   "company": "Nurdsoft",
+   "reason": "Not open to India: Restricted to Colombia",
+   "source": "Himalayas",
+   "title": "Mobile QA Tester",
+   "url": "https://himalayas.app/companies/nurdsoft/jobs/mobile-qa-tester?utm_source=api"
+  },
+  {
+   "company": "Experience IT",
+   "reason": "Not open to India: Restricted to Spain",
+   "source": "Himalayas",
+   "title": "QA Tester – Pruebas manuales y automatización (Playwright, Postman, CI/CD)",
+   "url": "https://himalayas.app/companies/experience-it/jobs/qa-tester-pruebas-manuales-y-automatizacion-playwright-postman-ci-cd?utm_source=api"
+  },
+  {
+   "company": "OpenDataJobs",
+   "reason": "Not open to India: Restricted to United States",
+   "source": "Himalayas",
+   "title": "QA Tester",
+   "url": "https://himalayas.app/companies/opendatajobs/jobs/qa-tester?utm_source=api"
+  },
+  {
+   "company": "AgilityFeat",
+   "reason": "Senior / lead level",
+   "source": "Himalayas",
+   "title": "Functional QA Tester (Mid to Senior Level)",
+   "url": "https://himalayas.app/companies/agilityfeat/jobs/functional-qa-tester-mid-to-senior-level?utm_source=api"
+  },
+  {
+   "company": "robusta",
+   "reason": "Asks for 7+ years",
+   "source": "Himalayas",
+   "title": "Salesforce QA Consultant - 4-Month Contract | Remote | Immediate Hiring",
+   "url": "https://himalayas.app/companies/robusta/jobs/salesforce-qa-consultant-4-month-contract-remote-immediate-hiring?utm_source=api"
+  },
+  {
+   "company": "Lavendo",
+   "reason": "Not open to India: Restricted to United States",
+   "source": "Himalayas",
+   "title": "QA Tester, Data Privacy Platform (DC)",
+   "url": "https://himalayas.app/companies/lavendo/jobs/qa-tester-data-privacy-platform-dc?utm_source=api"
+  },
+  {
+   "company": "Xperteez Technology",
+   "reason": "Not open to India: Restricted to United States",
+   "source": "Himalayas",
+   "title": "QA Engineer – 2D & Creative Applications | Remote - Contract",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/qa-engineer-2d-creative-applications-remote-contract?utm_source=api"
+  }
+ ],
+ "finished_at": "2026-12-23T08:43:39Z",
+ "fx": {
+  "as_of": "Wed, 23 Dec 2026 00:02:31 +0000",
+  "source": "https://open.er-api.com/v6/latest/USD (ExchangeRate-API open access)",
+  "usd_inr": 92.819297
+ },
+ "id": "20261223T084041Z",
+ "india_checks": {
+  "companies": 242,
+  "roles_clarified": 0,
+  "verdicts": {
+   "likely": 6,
+   "yes": 236
+  },
+  "web_checked": 0
+ },
+ "kept": 142,
+ "new_count": 14,
+ "pipeline_version": "1.0.0",
+ "raw_count": 653,
+ "source_status": {
+  "ashby": {
+   "boards": 14,
+   "errors": 0,
+   "fetched": 2,
+   "ok": true
+  },
+  "cutshort": {
+   "fetched": 45,
+   "ms": 59403,
+   "ok": true
+  },
+  "greenhouse": {
+   "boards": 32,
+   "error_samples": [
+    "thoughtworks: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/thoughtworks/jobs: b''"
+   ],
+   "errors": 1,
+   "fetched": 54,
+   "ok": true
+  },
+  "himalayas": {
+   "fetched": 208,
+   "ms": 22184,
+   "ok": true
+  },
+  "hn": {
+   "fetched": 4,
+   "ms": 7935,
+   "ok": true
+  },
+  "jobicy": {
+   "fetched": 11,
+   "ms": 3251,
+   "ok": true
+  },
+  "lever": {
+   "boards": 17,
+   "errors": 0,
+   "fetched": 86,
+   "ok": true
+  },
+  "remoteok": {
+   "fetched": 1,
+   "ms": 5714,
+   "ok": true
+  },
+  "remotive": {
+   "fetched": 0,
+   "ms": 2270,
+   "ok": true
+  },
+  "shine": {
+   "fetched": 154,
+   "ms": 27266,
+   "ok": true
+  },
+  "smartrecruiters": {
+   "boards": 15,
+   "errors": 0,
+   "fetched": 24,
+   "ok": true
+  },
+  "workable": {
+   "fetched": 63,
+   "ms": 91682,
+   "ok": true
+  },
+  "workingnomads": {
+   "fetched": 1,
+   "ms": 311,
+   "ok": true
+  }
+ },
+ "started_at": "2026-12-23T08:40:41Z"
+}

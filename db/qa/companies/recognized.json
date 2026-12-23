@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-23T01:41:55Z",
+  "changed_at": "2026-12-23T08:40:41Z",
   "evidence": [
    {
-    "detail": "Software Testers (Pune) — Pune, India",
+    "detail": "Manual Testing Engineer (Navi Mumbai) — Navi Mumbai, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/software-testers-pune/recognized/19936455",
+    "url": "https://www.shine.com/jobs/manual-testing-engineer-navi-mumbai/recognized/20281770",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-27T15:56:13Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "42c808f53d",
+  "sig": "a6df4e78ba",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

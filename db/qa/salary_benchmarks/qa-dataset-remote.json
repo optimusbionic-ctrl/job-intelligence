@@ -1,5 +1,5 @@
 {
- "avg": 7095989,
+ "avg": 6964292,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 8817833,
@@ -7,7 +7,7 @@
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
  "low": 5197881,
  "market": "Remote (global)",
- "n": 18,
+ "n": 19,
  "retrieved_at": "2026-12-23",
  "samples": [
   {
@@ -65,6 +65,15 @@
    "url": "https://himalayas.app/companies/mercor/jobs/image-quality-analyst-expert?utm_source=api"
   },
   {
+   "company": "Lavendo",
+   "currency": "USD",
+   "location": "United States",
+   "max": 70000,
+   "min": 50000,
+   "title": "QA Tester, Data Privacy Platform (DC)",
+   "url": "https://himalayas.app/companies/lavendo/jobs/qa-tester-data-privacy-platform-dc?utm_source=api"
+  },
+  {
    "company": "Jobgether",
    "currency": "USD",
    "location": "US",
@@ -81,6 +90,15 @@
    "min": 62075,
    "title": "Manual/Automation Tester",
    "url": "https://jobs.lever.co/jobgether/a322603c-5ffa-42eb-afcb-759f6af785b9"
+  },
+  {
+   "company": "Alimentiv",
+   "currency": "CAD",
+   "location": "Canada",
+   "max": 123000,
+   "min": 92300,
+   "title": "Quality Assurance Specialist",
+   "url": "https://jobicy.com/jobs/170722-quality-assurance-specialist-2"
   },
   {
    "company": "General Dynamics Information Technology",
@@ -108,15 +126,6 @@
    "min": 70000,
    "title": "Test Automation Engineer",
    "url": "https://jobs.lever.co/jobgether/0c2a6a49-f75c-4170-8b62-3484c76c3601"
-  },
-  {
-   "company": "Guidehouse",
-   "currency": "USD",
-   "location": "United States",
-   "max": 116000,
-   "min": 70000,
-   "title": "Manual Tester",
-   "url": "https://himalayas.app/companies/guidehouse/jobs/manual-tester?utm_source=api"
   },
   {
    "company": "Jobgether",

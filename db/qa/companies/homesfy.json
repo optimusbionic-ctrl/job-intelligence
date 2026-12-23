@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-10T22:47:54Z",
+  "changed_at": "2026-12-23T08:40:41Z",
   "evidence": [
    {
-    "detail": "Testing Engineer - Mumbai — Mumbai",
+    "detail": "Testing Engineer — Mumbai City, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://homesfy.keka.com/careers/jobdetails/8785",
+    "url": "https://www.shine.com/jobs/testing-engineer/homesfy/20396132",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-10T22:47:54Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "a064637d1d",
+  "sig": "c476ae5234",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

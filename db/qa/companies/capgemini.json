@@ -1,16 +1,16 @@
 {
- "category": "Fintech",
+ "category": "Other",
  "classification": "Inferred from job description",
  "domain": "capgemini.com",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-10T05:57:45Z",
+  "changed_at": "2026-12-23T08:40:41Z",
   "evidence": [
    {
-    "detail": "FBS Data Engineer with QA Automation — Pune, Maharashtra, India",
+    "detail": "Manual Tester — Pune, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://jobs.workable.com/view/bupdgDdjC19DtowU11NvSw/hybrid-fbs-data-engineer-with-qa-automation-in-pune-at-capgemini",
+    "url": "https://www.shine.com/jobs/manual-tester/capgemini/20385042",
     "weight": 5
    },
    {
@@ -24,7 +24,7 @@
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "9d8c66b641",
+  "sig": "1672874131",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
@@ -32,7 +32,7 @@
  "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/630895/logo",
  "name": "Capgemini",
  "slug": "capgemini",
- "tier": 1,
+ "tier": 3,
  "tracks": [
   "software"
  ]
