@@ -255,6 +255,10 @@
    "at": "2026-12-19T17:38:23Z",
    "ats": null
   },
+  "cgi": {
+   "at": "2026-12-23T01:41:55Z",
+   "ats": null
+  },
   "cittasolutions": {
    "at": "2026-11-19T00:24:58Z",
    "ats": null
@@ -1541,9 +1545,10 @@
   }
  },
  "counts": {
-  "keep": 69,
-  "live": 241,
-  "stale": 136
+  "closed": 11,
+  "keep": 76,
+  "live": 212,
+  "stale": 148
  },
- "updated_at": "2026-12-22T21:26:16Z"
+ "updated_at": "2026-12-23T01:44:03Z"
 }

@@ -1,14 +1,14 @@
 {
- "avg": 7071324,
+ "avg": 7095989,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8787183,
+ "high": 8817833,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 5179813,
+ "low": 5197881,
  "market": "Remote (global)",
- "n": 19,
- "retrieved_at": "2026-12-22",
+ "n": 18,
+ "retrieved_at": "2026-12-23",
  "samples": [
   {
    "company": "Kwanii",
@@ -63,15 +63,6 @@
    "min": 60000,
    "title": "Image Quality Analyst - Expert",
    "url": "https://himalayas.app/companies/mercor/jobs/image-quality-analyst-expert?utm_source=api"
-  },
-  {
-   "company": "Lavendo",
-   "currency": "USD",
-   "location": "United States",
-   "max": 70000,
-   "min": 50000,
-   "title": "QA Tester, Data Privacy Platform (DC)",
-   "url": "https://himalayas.app/companies/lavendo/jobs/qa-tester-data-privacy-platform-dc?utm_source=api"
   },
   {
    "company": "Jobgether",
