@@ -412,7 +412,7 @@
    "ats": null
   },
   "dsource": {
-   "at": "2026-11-27T09:06:39Z",
+   "at": "2026-12-23T16:33:59Z",
    "ats": null
   },
   "dynamicnext": {
@@ -659,6 +659,10 @@
   },
   "indium": {
    "at": "2026-11-03T20:52:26Z",
+   "ats": null
+  },
+  "indovance": {
+   "at": "2026-12-23T16:33:59Z",
    "ats": null
   },
   "infosys": {
@@ -1561,9 +1565,10 @@
   }
  },
  "counts": {
-  "keep": 58,
-  "live": 257,
-  "stale": 136
+  "closed": 1,
+  "keep": 33,
+  "live": 267,
+  "stale": 156
  },
- "updated_at": "2026-12-23T08:43:39Z"
+ "updated_at": "2026-12-23T16:36:55Z"
 }

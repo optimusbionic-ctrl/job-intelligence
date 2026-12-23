@@ -1,29 +1,29 @@
 {
- "category": "Fintech",
+ "category": "Other",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-21T18:53:15Z",
+  "changed_at": "2026-12-23T16:33:59Z",
   "evidence": [
    {
-    "detail": "Manual Tester - Manual Testing, Bancassurance, Reinsurance — Mumbai City, India",
+    "detail": "Quality Assurance Tester - Functional Testing, Smoke Testing, Manual Testing — Mumbai City, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/manual-tester-manual-testing-bancassurance-reinsurance/excelon-solutions-private-limited/20318777",
+    "url": "https://www.shine.com/jobs/quality-assurance-tester-functional-testing-smoke-testing-manual-testing/excelon-solutions-private-limited/20189400",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-28T11:44:36Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "e5e7071ea9",
+  "sig": "e749f3fa95",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "EXCELON SOLUTIONS PRIVATE LIMITED",
  "slug": "excelon-solutions-private-limited",
- "tier": 1,
+ "tier": 3,
  "tracks": [
   "software"
  ]

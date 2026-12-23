@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-23T16:33:59Z",
+  "evidence": [
+   {
+    "detail": "Automation Testing — Hyderabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/automation-testing/tectoro/20391161",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-23T16:33:59Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "e8dcdbdbea",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Tectoro",
+ "slug": "tectoro",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

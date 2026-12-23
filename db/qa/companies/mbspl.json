@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-23T16:33:59Z",
+  "evidence": [
+   {
+    "detail": "Playwright Automation Tester (JavaScript/TypeScript) — Telangana, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/playwright-automation-tester-javascript-typescript/mbspl/20421885",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-23T16:33:59Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "002115f376",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "MBSPL",
+ "slug": "mbspl",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

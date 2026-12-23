@@ -1,13 +1,13 @@
 {
- "avg": 6964292,
+ "avg": 6373205,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8817833,
+ "high": 8632195,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
  "low": 5197881,
  "market": "Remote (global)",
- "n": 19,
+ "n": 18,
  "retrieved_at": "2026-12-23",
  "samples": [
   {
@@ -171,15 +171,6 @@
    "min": 100000,
    "title": "QA Engineer",
    "url": "https://himalayas.app/companies/xperteez-technology/jobs/qa-engineer?utm_source=api"
-  },
-  {
-   "company": "Discord",
-   "currency": "USD",
-   "location": "USA",
-   "max": 175500,
-   "min": 156000,
-   "title": "QA Automation Engineer, Oracle ERP",
-   "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp"
   }
  ],
  "source_name": "QA Intelligence dataset",
