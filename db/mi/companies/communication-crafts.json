@@ -1,0 +1,27 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-23T12:08:31Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphic Artist — Ahmedabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphic-artist/communication-crafts/20412539",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-23T12:08:31Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "36d6c8a9d3",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Communication Crafts",
+ "slug": "communication-crafts",
+ "tier": 1
+}

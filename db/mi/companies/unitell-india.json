@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-23T12:08:31Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphics Artist - Video Editing, Video Creation, Video Designing — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphics-artist-video-editing-video-creation-video-designing/unitell-india/20395389",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-23T12:08:31Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "1a2ca3feb3",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "UNITELL INDIA",
+ "slug": "unitell-india",
+ "tier": 3
+}
