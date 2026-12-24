@@ -1,0 +1,115 @@
+{
+ "apply_url": null,
+ "board_apply": "https://himalayas.app/companies/abn-innovations/jobs/quality-analyst-with-akeneo?utm_source=api",
+ "category": "Other",
+ "comp_potential": "listed_global",
+ "company": "ABN Innovations",
+ "company_slug": "abn-innovations",
+ "concerns": [
+  "Listed range is for another country",
+  "Contract role"
+ ],
+ "contacts_count": 0,
+ "content_hash": "b2be962c0a03",
+ "date_quality": "exact",
+ "deadline": "2027-02-04T17:18:12Z",
+ "employment": "contract",
+ "first_seen": "2026-12-24T08:42:18Z",
+ "fit": 79,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "f846926fe287d2",
+ "include_reason": "QA / test engineer title",
+ "india": {
+  "cities": [],
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
+  "visa": false
+ },
+ "kind": "qa-engineer",
+ "last_verified": "2026-12-24T08:42:18Z",
+ "location": "India",
+ "logo": "https://cdn-images.himalayas.app/1t6ug9b34tplp8gx1k86zwutt9nl",
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2026-12-06T17:18:12Z",
+ "repost": false,
+ "requirements": [
+  "Backend Testing: Strong experience validating data migration and ETL processes.",
+  "XML/JSON Literacy: Comfortable opening large XML files to trace a specific SKU’s data structure.",
+  "PIM Experience: Experience with Akeneo (preferred), Salsify, or similar PIM systems.",
+  "SFCC Knowledge: Familiarity with SFCC Business Manager (specifically the Site Development > Operations module for checking logs).",
+  "Defect Triage: Ability to distinguish between \"Source Data Errors\" (Client needs to fix the CSV) vs. \"Transformation Bugs\" (Developer needs to fix the code)."
+ ],
+ "responsibilities": [
+  "1. Inbound Data Validation (ERP & Cloudinary -> PIM)",
+  "ERP Data Ingestion: Validate that raw product data (CSVs/Excel) extracted from the ERP is correctly normalized and loaded into Akeneo.",
+  "Check: Identify truncation issues, character encoding errors, or data type mismatches (e.g., ensuring numeric fields don't contain text).",
+  "Asset Mapping (Cloudinary): Verify that digital assets (Images, PDFs) from Cloudinary are correctly linked to SKUs in Akeneo via the API/Connector.",
+  "Completeness Rules: Test Akeneo \"Families\" to ensure data validation rules function correctly (e.g., products should not be marked \"Complete\" if missing a required ERP attribute).",
+  "2. Akeneo System Configuration",
+  "Schema Verification: Verify that Attributes, Categories, and Option Lists in Akeneo match the approved Data Dictionary."
+ ],
+ "salary": {
+  "applies_india": false,
+  "basis": "listed",
+  "currency": "USD",
+  "fx_at": "Thu, 24 Dec 2026 00:02:31 +0000",
+  "fx_rate": 92.9134,
+  "inr_max": 2229922,
+  "inr_min": 1486615,
+  "max": 24000,
+  "min": 16000,
+  "note": "Range listed for a non-India location",
+  "original_period": "hourly",
+  "period": "annual",
+  "source_name": "Himalayas",
+  "source_url": "https://himalayas.app/companies/abn-innovations/jobs/quality-analyst-with-akeneo?utm_source=api",
+  "state": "verified",
+  "verified_at": "2026-12-24T08:42:18Z"
+ },
+ "scores": {
+  "ai": 58,
+  "comp": 96,
+  "company": 66,
+  "location": 100,
+  "seniority": 84,
+  "skill": 72
+ },
+ "seniority": "unspecified",
+ "snippet": "Role Details\n We are looking for a technical Data QA Analyst to manage the data migration for a new Akeneo PIM implementation.\n This role is strictly focused on Backend Data Integrity. You will validate the end-to-end flow of product data from legacy systems (ERP & Cloudinary) into Akeneo, and verify the export schema into Salesforce Commerce Cloud (SFCC).\n Key Responsibilities\n 1. Inbound Data Validation (ERP & Clou",
+ "source_primary": "Himalayas",
+ "sources": [
+  {
+   "id": "himalayas",
+   "job_id": "https://himalayas.app/companies/abn-innovations/jobs/quality-analyst-with-akeneo",
+   "kind": "board",
+   "name": "Himalayas",
+   "posted_at": "2026-12-06T17:18:12Z",
+   "seen_at": "2026-12-24T08:42:18Z",
+   "url": "https://himalayas.app/companies/abn-innovations/jobs/quality-analyst-with-akeneo?utm_source=api"
+  }
+ ],
+ "specializations": [],
+ "status": "active",
+ "tier": 3,
+ "title": "Quality Analyst with Akeneo",
+ "tools": [
+  "Bug reporting",
+  "Google Sheets / Excel"
+ ],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://himalayas.app/companies/abn-innovations/jobs/quality-analyst-with-akeneo?utm_source=api",
+ "why": [
+  "QA / test engineer role",
+  "Already on your resume: Bug reporting, Google Sheets / Excel",
+  "Pay is listed in the posting",
+  "Location lists India"
+ ],
+ "work_mode": "remote",
+ "years_max": null,
+ "years_min": null
+}

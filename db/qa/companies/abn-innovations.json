@@ -1,0 +1,31 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-24T08:42:18Z",
+  "evidence": [
+   {
+    "detail": "Quality Analyst with Akeneo — India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://himalayas.app/companies/abn-innovations/jobs/quality-analyst-with-akeneo?utm_source=api",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-24T08:42:18Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "87834c09c9",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://cdn-images.himalayas.app/1t6ug9b34tplp8gx1k86zwutt9nl",
+ "name": "ABN Innovations",
+ "slug": "abn-innovations",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
