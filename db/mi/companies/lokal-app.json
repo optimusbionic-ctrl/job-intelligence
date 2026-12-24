@@ -1,0 +1,28 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-24T10:58:26Z",
+  "evidence": [
+   {
+    "detail": "Senior Motion Designer — Bengaluru, Karnataka, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://jobs.workable.com/view/qksnH5CP8wZbbGHMeiLeb2/senior-motion-designer-in-bengaluru-at-lokal-app",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-24T10:58:26Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "4b522b6603",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/682953/logo",
+ "name": "Lokal App",
+ "slug": "lokal-app",
+ "tier": 1
+}

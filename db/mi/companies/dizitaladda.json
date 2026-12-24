@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-24T10:58:26Z",
+  "evidence": [
+   {
+    "detail": "Senior Graphic Designer, VFX, Motion Graphics, Animation Artist & Trainer — Delhi, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-graphic-designer-vfx-motion-graphics-animation-artist-trainer/dizitaladda/20432127",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-24T10:58:26Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "73124d47bc",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "DizitalAdda",
+ "slug": "dizitaladda",
+ "tier": 3
+}
