@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-23T21:29:56Z",
+  "changed_at": "2026-12-24T16:25:07Z",
   "evidence": [
    {
-    "detail": "QA Executive — Pune, India",
+    "detail": "Software Test Engineer - Software Testing, QA Engineer, Quality Analyst — Navi Mumbai, Mumbai City, Panvel, Vasai, Bhiwandi, Thane, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-executive/shinecom/20370825",
+    "url": "https://www.shine.com/jobs/software-test-engineer-software-testing-qa-engineer-quality-analyst/shinecom/20213567",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-24T02:43:25Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "2753ac9d1f",
+  "sig": "f2442b07c9",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

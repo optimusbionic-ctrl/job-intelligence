@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-24T16:25:07Z",
+  "evidence": [
+   {
+    "detail": "Test Engineer- Windows application — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/test-engineer-windows-application/emerson-process-management/20402042",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-24T16:25:07Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "93d0f8882f",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Emerson Process Management",
+ "slug": "emerson-process-management",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

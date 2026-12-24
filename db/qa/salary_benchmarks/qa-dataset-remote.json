@@ -7,7 +7,7 @@
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
  "low": 5159122,
  "market": "Remote (global)",
- "n": 21,
+ "n": 22,
  "retrieved_at": "2026-12-24",
  "samples": [
   {
@@ -144,6 +144,15 @@
    "min": 70000,
    "title": "Test Automation Engineer",
    "url": "https://jobs.lever.co/jobgether/0c2a6a49-f75c-4170-8b62-3484c76c3601"
+  },
+  {
+   "company": "Guidehouse",
+   "currency": "USD",
+   "location": "United States",
+   "max": 116000,
+   "min": 70000,
+   "title": "Manual Tester",
+   "url": "https://himalayas.app/companies/guidehouse/jobs/manual-tester?utm_source=api"
   },
   {
    "company": "Jobgether",

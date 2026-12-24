@@ -1,0 +1,30 @@
+{
+ "category": "Recruiter (client not named)",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-24T16:25:07Z",
+  "evidence": [
+   {
+    "detail": "Tester- Remote work — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/tester-remote-work/dc-consultants/20401913",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-24T16:25:07Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "9f5aa1e9d5",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "DC Consultants",
+ "slug": "dc-consultants",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

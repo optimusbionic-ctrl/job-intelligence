@@ -902,6 +902,10 @@
     "type": "ashby"
    }
   },
+  "templatenet": {
+   "at": "2026-12-24T16:28:30Z",
+   "ats": null
+  },
   "testhiring": {
    "at": "2026-12-14T10:59:59Z",
    "ats": null
@@ -1031,10 +1035,9 @@
   }
  },
  "counts": {
-  "closed": 1,
-  "keep": 19,
+  "keep": 24,
   "live": 111,
-  "stale": 133
+  "stale": 128
  },
- "updated_at": "2026-12-24T11:00:08Z"
+ "updated_at": "2026-12-24T16:30:35Z"
 }
