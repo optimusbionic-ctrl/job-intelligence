@@ -1,13 +1,13 @@
 {
- "avg": 6379667,
+ "avg": 6225198,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8640947,
+ "high": 8826774,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 5159122,
+ "low": 2973229,
  "market": "Remote (global)",
- "n": 22,
+ "n": 19,
  "retrieved_at": "2026-12-24",
  "samples": [
   {
@@ -101,15 +101,6 @@
    "url": "https://jobs.lever.co/jobgether/7378bc57-3814-4657-82b2-d1a13a05dff5"
   },
   {
-   "company": "Jobgether",
-   "currency": "USD",
-   "location": "US",
-   "max": 75250,
-   "min": 62075,
-   "title": "Manual/Automation Tester",
-   "url": "https://jobs.lever.co/jobgether/a322603c-5ffa-42eb-afcb-759f6af785b9"
-  },
-  {
    "company": "Alimentiv",
    "currency": "CAD",
    "location": "Canada",
@@ -137,15 +128,6 @@
    "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-5958948292?utm_source=api"
   },
   {
-   "company": "Jobgether",
-   "currency": "USD",
-   "location": "Canada",
-   "max": 95000,
-   "min": 70000,
-   "title": "Test Automation Engineer",
-   "url": "https://jobs.lever.co/jobgether/0c2a6a49-f75c-4170-8b62-3484c76c3601"
-  },
-  {
    "company": "Guidehouse",
    "currency": "USD",
    "location": "United States",
@@ -153,15 +135,6 @@
    "min": 70000,
    "title": "Manual Tester",
    "url": "https://himalayas.app/companies/guidehouse/jobs/manual-tester?utm_source=api"
-  },
-  {
-   "company": "Jobgether",
-   "currency": "USD",
-   "location": "US",
-   "max": 116000,
-   "min": 70000,
-   "title": "Manual Tester",
-   "url": "https://jobs.lever.co/jobgether/fd6c72ff-be44-440c-ac64-560f5dbc18aa"
   },
   {
    "company": "SpaceCoast AV Consultants, LLC",
