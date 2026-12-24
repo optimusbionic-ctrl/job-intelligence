@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-24T01:48:00Z",
+  "evidence": [
+   {
+    "detail": "Manual Tester — Jaipur, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/manual-tester/programmates/20418733",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-24T01:48:00Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "54a7c995f1",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Programmates",
+ "slug": "programmates",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

@@ -16,8 +16,8 @@
   "board": {
    "apac": 0,
    "countries": [
-    "Japan",
     "Australia",
+    "Japan",
     "Philippines"
    ],
    "india": 1,
@@ -29,42 +29,37 @@
     }
    ],
    "open_samples": [],
-   "remote": 18,
-   "restricted_remote": 17,
+   "remote": 4,
+   "restricted_remote": 3,
    "restricted_samples": [
     {
      "location": "Tokyo, Tokyo, Japan",
-     "title": "3D キャラクターアーティスト",
-     "url": "https://jobs.smartrecruiters.com/keywordsstudios/744000112678832"
+     "title": "Video Game Engine Programmer",
+     "url": "https://jobs.smartrecruiters.com/keywordsstudios/744000146666791"
     },
     {
      "location": "Tokyo, Tokyo, Japan",
-     "title": "3D 背景アーティスト",
-     "url": "https://jobs.smartrecruiters.com/keywordsstudios/744000149246099"
+     "title": "ゲームエンジンプログラマー",
+     "url": "https://jobs.smartrecruiters.com/keywordsstudios/744000146665815"
     },
     {
      "location": "Tokyo, Tokyo, Japan",
-     "title": "Lighting Artist",
-     "url": "https://jobs.smartrecruiters.com/keywordsstudios/744000138022509"
-    },
-    {
-     "location": "Tokyo, Tokyo, Japan",
-     "title": "Software Engineer",
-     "url": "https://jobs.smartrecruiters.com/keywordsstudios/744000138021024"
+     "title": "ライティングアーティスト",
+     "url": "https://jobs.smartrecruiters.com/keywordsstudios/744000112677183"
     }
    ],
    "slug": "keywordsstudios",
-   "total": 31,
+   "total": 17,
    "type": "smartrecruiters",
    "url": "https://jobs.smartrecruiters.com/keywordsstudios",
    "worldwide": 0
   },
-  "changed_at": "2026-12-17T03:29:35Z",
+  "changed_at": "2026-12-24T01:48:00Z",
   "evidence": [
    {
     "detail": "Subtitling Project Coordinator - TEST TEST TEST DO NOT APPLY (Manila, NCR, Philippines)",
     "kind": "board",
-    "label": "1 of 31 open roles is located in India",
+    "label": "1 of 17 open roles is located in India",
     "url": "https://jobs.smartrecruiters.com/keywordsstudios",
     "weight": 5
    },
@@ -79,8 +74,8 @@
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "9ac37ac74a",
-  "summary": "1 of 31 open roles is located in India.",
+  "sig": "21bf5d6599",
+  "summary": "1 of 17 open roles is located in India.",
   "verdict": "yes"
  },
  "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/239938/logo",

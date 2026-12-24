@@ -1,29 +1,29 @@
 {
- "category": "Other",
+ "category": "Fintech",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-23T21:29:56Z",
+  "changed_at": "2026-12-24T01:48:00Z",
   "evidence": [
    {
-    "detail": "Automation tester - Playwright, Python, Typescript — Pune, India",
+    "detail": "Test Engineer — Pune, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/automation-tester-playwright-python-typescript/xoriant/20385852",
+    "url": "https://www.shine.com/jobs/test-engineer/xoriant/20383842",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-23T08:40:41Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "6f08713092",
+  "sig": "067f88cfcd",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "Xoriant",
  "slug": "xoriant",
- "tier": 3,
+ "tier": 1,
  "tracks": [
   "software"
  ]

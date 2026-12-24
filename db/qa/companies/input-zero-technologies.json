@@ -1,0 +1,31 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "domain": "inputzero.com",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-24T01:48:00Z",
+  "evidence": [
+   {
+    "detail": "Performance Tester - BMC — Gurgaon, Uttar Pradesh, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://jobs.workable.com/view/2xZE9hNoPXjhXyfWtUZvkh/hybrid-performance-tester---bmc-in-gurgaon-at-input-zero-technologies",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-24T01:48:00Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "5e33431f80",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Input Zero Technologies",
+ "slug": "input-zero-technologies",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

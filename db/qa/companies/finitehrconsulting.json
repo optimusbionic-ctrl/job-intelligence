@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-23T16:33:59Z",
+  "changed_at": "2026-12-24T01:48:00Z",
   "evidence": [
    {
-    "detail": "QA-Manual Testing — Navi Mumbai, Mumbai City, India",
+    "detail": "Manual Automation Test Engineer — Mumbai City, Thane, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-manual-testing/finitehrconsulting/20252043",
+    "url": "https://www.shine.com/jobs/manual-automation-test-engineer/finitehrconsulting/20261717",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-16T06:28:07Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "34bee0f621",
+  "sig": "b3883baa68",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

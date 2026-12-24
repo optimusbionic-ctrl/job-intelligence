@@ -1,0 +1,101 @@
+{
+ "apply_url": null,
+ "board_apply": "https://www.shine.com/jobs/qa-engineer-manual-automation/clann-staffing/20410708",
+ "category": "Recruiter (client not named)",
+ "comp_potential": "unknown",
+ "company": "Clann Staffing",
+ "company_slug": "clann-staffing",
+ "concerns": [
+  "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
+  "Also asks for: API testing, Programming",
+  "Asks for 4+ years — you have about 2.5",
+  "Pay not disclosed — ask for the range early"
+ ],
+ "contacts_count": 0,
+ "content_hash": "6117044a2e5f",
+ "date_quality": "exact",
+ "deadline": null,
+ "employment": "full-time",
+ "first_seen": "2026-12-24T01:48:00Z",
+ "fit": 63,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "c7647f6ec9a014",
+ "include_reason": "Automation-heavy QA (SDET)",
+ "india": {
+  "cities": [
+   "Mumbai"
+  ],
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
+  "visa": false
+ },
+ "kind": "automation",
+ "last_verified": "2026-12-24T01:48:00Z",
+ "location": "Mumbai City, India",
+ "logo": null,
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2026-12-23T05:26:52Z",
+ "repost": false,
+ "requirements": [],
+ "responsibilities": [],
+ "salary": {
+  "state": "unavailable"
+ },
+ "scores": {
+  "ai": 62,
+  "comp": 60,
+  "company": 66,
+  "location": 100,
+  "seniority": 72,
+  "skill": 38
+ },
+ "seniority": "unspecified",
+ "snippet": "Experience: 4 to 8 Yrs\nSkills: Python, JavaScript, API Testing, JMeter, Playwright, API Automation, Postman, Swagger, Locust, k6, CI CD pipelines, BrowserStack, Sauce Labs\n(Summary from the Shine.com listing; open the posting for the full description.)",
+ "source_primary": "Shine.com",
+ "sources": [
+  {
+   "id": "shine",
+   "job_id": "20410708",
+   "kind": "board",
+   "name": "Shine.com",
+   "posted_at": "2026-12-23T05:37:25Z",
+   "seen_at": "2026-12-24T01:48:00Z",
+   "url": "https://www.shine.com/jobs/qa-engineer-manual-automation/clann-staffing/20410708"
+  },
+  {
+   "id": "shine",
+   "job_id": "20410225",
+   "kind": "board",
+   "name": "Shine.com",
+   "posted_at": "2026-12-23T05:26:52Z",
+   "seen_at": "2026-12-24T01:48:00Z",
+   "url": "https://www.shine.com/jobs/qa-automation-engineer/clann-staffing/20410225"
+  }
+ ],
+ "specializations": [
+  "Web apps"
+ ],
+ "status": "active",
+ "tier": 3,
+ "title": "QA Engineer (Manual + Automation)",
+ "tools": [
+  "Stress / load testing",
+  "API testing",
+  "Test automation",
+  "Programming"
+ ],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://www.shine.com/jobs/qa-engineer-manual-automation/clann-staffing/20410708",
+ "why": [
+  "Already on your resume: Stress / load testing",
+  "Location lists India"
+ ],
+ "work_mode": "onsite",
+ "years_max": 8,
+ "years_min": 4
+}

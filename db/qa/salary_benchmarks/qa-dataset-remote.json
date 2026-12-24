@@ -1,14 +1,14 @@
 {
- "avg": 6964292,
+ "avg": 6960501,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8817833,
+ "high": 8640947,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 5197881,
+ "low": 5203151,
  "market": "Remote (global)",
- "n": 19,
- "retrieved_at": "2026-12-23",
+ "n": 20,
+ "retrieved_at": "2026-12-24",
  "samples": [
   {
    "company": "Kwanii",
@@ -45,6 +45,15 @@
    "min": 30500,
    "title": "Release of Information Quality Assurance Review Specialist I",
    "url": "https://jobs.lever.co/jobgether/7714fbfb-b5e3-4e27-a1d3-76e863a565b5"
+  },
+  {
+   "company": "Altia",
+   "currency": "EUR",
+   "location": "Belgium",
+   "max": 52000,
+   "min": 52000,
+   "title": "59770 - QA Tester Normal",
+   "url": "https://himalayas.app/companies/altia/jobs/59770-qa-tester-normal?utm_source=api"
   },
   {
    "company": "PRC-Saltillo",
