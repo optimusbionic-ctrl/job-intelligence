@@ -21,8 +21,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-20T07:13:21Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 20 Nov 2026"
+   "r": "Not returned by its job board for 28 days",
+   "s": "stale"
   },
   "01839ab6e1cfd9": {
    "ca": "2026-11-03T22:52:36Z",
@@ -62,13 +62,13 @@
   },
   "02761f2a9f12d8": {
    "lv": "2026-12-05T23:59:36Z",
-   "pc": "2026-12-24T01:48:00Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
   },
   "02a5322c415385": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-18T21:51:58Z",
    "pd": "2026-12-11T13:57:20Z",
    "pr": "live",
@@ -80,8 +80,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-23T06:28:48Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 23 Nov 2026"
+   "r": "Not returned by its job board for 8 days",
+   "s": "stale"
   },
   "0324fb5e18d5e0": {
    "lv": "2026-12-05T09:01:21Z",
@@ -96,18 +96,18 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-17T22:30:55Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "037cb9980fb2a3": {
    "lv": "2026-12-24T01:50:31Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-23T10:55:24Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "038875240ae417": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-11-15T15:46:00Z",
    "pd": "2026-11-05T08:29:42Z",
    "pr": "live",
@@ -143,8 +143,8 @@
    "pc": "2026-12-24T01:48:00Z",
    "pd": "2026-10-29T23:00:35Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 30 Oct 2026"
+   "r": "Not returned by its job board for 24 days",
+   "s": "stale"
   },
   "06bfcbc2652e58": {
    "ca": "2026-11-22T16:22:45Z",
@@ -292,7 +292,7 @@
    "vb": "Listing page open, posted 02 Dec 2026"
   },
   "0a64e9750d0c40": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-25T01:42:38Z",
    "pr": "unknown",
    "s": "active"
@@ -361,16 +361,16 @@
    "pc": "2026-12-23T01:41:55Z",
    "pd": "2026-10-24T02:05:56Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 24 Oct 2026"
+   "r": "Not returned by its job board for 58 days",
+   "s": "stale"
   },
   "0cc25a74fc375d": {
    "lv": "2026-11-21T23:17:24Z",
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-16T14:16:07Z",
    "pr": "live",
-   "r": "Not returned by its job board for 33 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 16 Nov 2026"
   },
   "0cdbe96f1a2525": {
    "lv": "2026-10-24T18:46:50Z",
@@ -396,7 +396,7 @@
    "s": "closed"
   },
   "0d6dd39d0d6289": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-17T16:58:40Z",
    "pr": "unknown",
@@ -404,7 +404,7 @@
    "vb": "Returned by Shine.com this run"
   },
   "0d81e149ca1619": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-16T17:34:46Z",
    "pd": "2026-12-15T18:57:57Z",
    "pr": "live",
@@ -416,18 +416,18 @@
    "pc": "2026-12-23T01:41:55Z",
    "pd": "2026-10-26T22:01:45Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 27 Oct 2026"
+   "r": "Not returned by its job board for 48 days",
+   "s": "stale"
   },
   "0dd3e561fc4a3d": {
    "lv": "2026-12-15T13:08:20Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
   },
   "0dea9616bcd699": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-03T15:29:39Z",
    "pr": "unknown",
    "s": "active",
@@ -467,7 +467,7 @@
    "s": "closed"
   },
   "0f3d2a31bab4dc": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -521,12 +521,12 @@
    "s": "stale"
   },
   "13454102245bcf": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
   "1379031cbe49c0": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -545,11 +545,11 @@
   },
   "144541ebf26f39": {
    "lv": "2026-12-18T17:55:45Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-16T14:49:25Z",
    "pr": "live",
-   "r": "Not returned by its job board for 6 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 16 Nov 2026"
   },
   "14534936584435": {
    "lv": "2026-12-14T16:22:30Z",
@@ -627,8 +627,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-05T20:53:53Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 06 Nov 2026"
+   "r": "Not returned by its job board for 24 days",
+   "s": "stale"
   },
   "178f7cafc252e5": {
    "lv": "2026-12-23T16:36:55Z",
@@ -656,7 +656,7 @@
    "s": "closed"
   },
   "180054646185d5": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -674,8 +674,7 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-22T06:44:29Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "19ad624bbcb81e": {
    "ca": "2026-12-24T21:29:11Z",
@@ -712,14 +711,14 @@
    "s": "closed"
   },
   "1a856365c4066c": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-11-27T20:29:43Z",
    "pr": "unknown",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
   "1abbdd364d36fd": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T16:25:07Z",
    "pd": "2026-12-12T06:47:41Z",
    "pr": "live",
@@ -746,8 +745,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-23T04:07:59Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 20 Nov 2026"
+   "r": "Not returned by its job board for 5 days",
+   "s": "stale"
   },
   "1b9e904b2b1faf": {
    "ca": "2026-11-29T14:54:49Z",
@@ -778,11 +777,11 @@
   },
   "1bcf004dea8f4a": {
    "lv": "2026-12-12T05:49:06Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-08T03:13:09Z",
    "pr": "live",
-   "r": "Not returned by its job board for 12 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 08 Nov 2026"
   },
   "1c56d7086c7b3b": {
    "ca": "2026-11-03T20:54:28Z",
@@ -794,31 +793,32 @@
   },
   "1c68496e414f85": {
    "lv": "2026-12-15T13:08:20Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-12T12:56:33Z",
    "pr": "live",
-   "r": "Not returned by its job board for 9 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 12 Nov 2026"
   },
   "1c90e7ad979a37": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
   "1c991b78518421": {
    "lv": "2026-12-24T01:50:31Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-23T18:06:35Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "1c9dac211d063a": {
    "lv": "2026-12-20T08:43:49Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-02T23:54:24Z",
    "pr": "live",
-   "r": "Not returned by its job board for 4 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 03 Nov 2026"
   },
   "1cdff896677a31": {
    "ca": "2026-12-02T09:10:04Z",
@@ -845,7 +845,7 @@
    "s": "closed"
   },
   "1d28fd4c7fa18f": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-18T21:51:58Z",
    "pd": "2026-12-16T15:59:06Z",
    "pr": "live",
@@ -877,7 +877,7 @@
    "s": "closed"
   },
   "1e0841d3c3152c": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "r": "Older than window",
    "s": "excluded"
   },
@@ -891,7 +891,7 @@
    "s": "closed"
   },
   "1e369d08b26e6b": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-22T10:04:31Z",
    "pr": "live",
@@ -899,7 +899,7 @@
    "vb": "Returned by Shine.com this run"
   },
   "1ea360ee46830b": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -908,11 +908,11 @@
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-11-03T00:20:29Z",
    "pr": "live",
-   "r": "Not returned by its job board for 24 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 03 Nov 2026"
   },
   "1f1cc7f2533ab6": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T16:25:07Z",
    "pd": "2026-12-19T19:56:44Z",
    "pr": "live",
@@ -970,7 +970,7 @@
    "s": "closed"
   },
   "1fc8e768cc2f3c": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-22T14:52:52Z",
    "pr": "live",
@@ -995,7 +995,7 @@
    "s": "closed"
   },
   "20ad61759eb860": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-11-15T15:46:00Z",
    "pd": "2026-09-25T10:38:26Z",
    "pr": "live",
@@ -1004,7 +1004,7 @@
   },
   "20dcc236eab48b": {
    "lv": "2026-12-05T23:59:36Z",
-   "pc": "2026-12-24T01:48:00Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -1028,7 +1028,7 @@
    "s": "closed"
   },
   "2146a63265ce47": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-04T08:49:06Z",
    "pr": "unknown",
    "s": "active",
@@ -1077,7 +1077,7 @@
    "s": "closed"
   },
   "2306af8b8b8f01": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -1113,7 +1113,7 @@
    "s": "closed"
   },
   "2412c27141264b": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-11-27T13:53:29Z",
    "pd": "2026-11-25T22:11:07Z",
    "pr": "live",
@@ -1191,7 +1191,7 @@
    "s": "closed"
   },
   "24abb2da3b67b2": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -1227,11 +1227,10 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-10T14:13:49Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "258b0ed7a76962": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "verified",
    "vb": "Open on the employer's own careers page (checked this run)"
   },
@@ -1240,11 +1239,11 @@
    "pc": "2026-12-23T01:41:55Z",
    "pd": "2026-11-11T00:51:06Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 22 Oct 2026"
+   "r": "Not returned by its job board for 6 days",
+   "s": "stale"
   },
   "2665d0d232929e": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-12-23T08:23:18Z",
    "pr": "live",
@@ -1263,8 +1262,7 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-18T03:34:09Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "278ea56c444c2b": {
    "lv": "2026-12-22T15:52:18Z",
@@ -1278,8 +1276,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-03T00:27:02Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 03 Nov 2026"
+   "r": "Not returned by its job board for 34 days",
+   "s": "stale"
   },
   "27d149739ef892": {
    "ca": "2026-11-17T21:56:17Z",
@@ -1296,7 +1294,7 @@
    "s": "closed"
   },
   "28406116deca38": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -1309,7 +1307,7 @@
   },
   "28ff65472ff8d1": {
    "lv": "2026-12-20T02:20:05Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-15T20:17:32Z",
    "pr": "live",
    "s": "lead",
@@ -1317,37 +1315,38 @@
   },
   "2915ca1cf201a2": {
    "lv": "2026-12-15T13:08:20Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-16T13:10:45Z",
    "pr": "live",
-   "r": "Not returned by its job board for 9 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 16 Nov 2026"
   },
   "29823a0734fb4b": {
    "lv": "2026-11-23T06:44:23Z",
    "pc": "2026-12-23T01:41:55Z",
    "pd": "2026-10-24T02:54:56Z",
    "pr": "live",
-   "r": "Not returned by its job board for 31 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 24 Oct 2026"
   },
   "29af7ebcfab94a": {
    "lv": "2026-12-09T02:10:56Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-08T03:13:14Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 08 Nov 2026"
+   "r": "Not returned by its job board for 16 days",
+   "s": "stale"
   },
   "29f6f5043c6386": {
    "lv": "2026-12-22T15:52:18Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-08T04:16:00Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "2a13aaf17ebf6c": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T16:33:59Z",
    "pd": "2026-12-21T09:36:43Z",
    "pr": "live",
@@ -1359,8 +1358,8 @@
    "pc": "2026-12-23T01:41:55Z",
    "pd": "2026-10-27T08:36:54Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 26 Oct 2026"
+   "r": "Not returned by its job board for 57 days",
+   "s": "stale"
   },
   "2a4972f4817af3": {
    "lv": "2026-12-20T08:43:49Z",
@@ -1375,8 +1374,8 @@
    "pc": "2026-12-23T01:41:55Z",
    "pd": "2026-10-26T22:18:58Z",
    "pr": "live",
-   "r": "Not returned by its job board for 28 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 27 Oct 2026"
   },
   "2a83da300b84a3": {
    "lv": "2026-12-22T15:52:18Z",
@@ -1395,11 +1394,12 @@
    "s": "closed"
   },
   "2c97c5aed19abe": {
-   "lv": "2026-12-24T08:44:19Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T16:25:07Z",
    "pd": "2026-12-16T07:33:05Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Returned by Shine.com this run"
   },
   "2d0539659012ae": {
    "lv": "2026-12-09T14:46:49Z",
@@ -1418,14 +1418,15 @@
    "s": "closed"
   },
   "2d4e0ef735cbb4": {
-   "lv": "2026-12-25T01:44:40Z",
-   "pc": "2026-12-24T08:42:18Z",
-   "pd": "2026-12-23T16:01:43Z",
+   "lv": "2026-12-25T08:57:12Z",
+   "pc": "2026-12-25T08:53:51Z",
+   "pd": "2026-12-23T18:48:41Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "2d7afb97314117": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -1439,7 +1440,7 @@
    "s": "closed"
   },
   "2e4eb3fa96bc8a": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-01T19:22:00Z",
    "pr": "unknown",
    "s": "active",
@@ -1450,11 +1451,11 @@
    "pc": "2026-12-23T01:41:55Z",
    "pd": "2026-10-23T03:21:28Z",
    "pr": "live",
-   "r": "Not returned by its job board for 31 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 23 Oct 2026"
   },
   "2e9419fc7606b5": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "verified",
    "vb": "Open on the employer's own careers page (checked this run)"
   },
@@ -1482,7 +1483,7 @@
    "s": "closed"
   },
   "2f7fa1d80d4440": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-12-07T12:44:48Z",
    "pr": "live",
@@ -1494,8 +1495,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-10-29T22:53:14Z",
    "pr": "live",
-   "r": "Not returned by its job board for 30 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 30 Oct 2026"
   },
   "2fe45ca00763ee": {
    "ca": "2026-11-03T23:46:11Z",
@@ -1532,7 +1533,7 @@
    "s": "closed"
   },
   "300da4e2b5e245": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T16:25:07Z",
    "pd": "2026-12-15T12:13:38Z",
    "pr": "live",
@@ -1556,7 +1557,7 @@
    "s": "stale"
   },
   "3074aa3f51a425": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
@@ -1624,8 +1625,7 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-23T04:16:19Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "329b3308924002": {
    "lv": "2026-11-14T16:47:59Z",
@@ -1635,7 +1635,7 @@
    "s": "stale"
   },
   "32a832ce0961a6": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T01:48:00Z",
    "pd": "2026-12-22T18:30:00Z",
    "pr": "live",
@@ -1647,8 +1647,7 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-22T12:02:12Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "32b640bedcd48c": {
    "ca": "2026-11-05T12:47:56Z",
@@ -1660,7 +1659,7 @@
    "s": "closed"
   },
   "32b97335b64f4c": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T16:25:07Z",
    "pd": "2026-12-23T08:29:44Z",
    "pr": "live",
@@ -1711,10 +1710,11 @@
   },
   "341ab77ae8fdb1": {
    "lv": "2026-12-23T21:32:45Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-17T22:51:50Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "34670590dc776b": {
    "ca": "2026-11-03T21:37:19Z",
@@ -1737,8 +1737,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-10-13T11:29:25Z",
    "pr": "live",
-   "r": "Not returned by its job board for 51 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 13 Oct 2026"
   },
   "34cbcbc5bff738": {
    "lv": "2026-12-16T17:36:40Z",
@@ -1753,8 +1753,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-26T00:46:24Z",
    "pr": "live",
-   "r": "Not returned by its job board for 25 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 26 Nov 2026"
   },
   "351fe39a678f81": {
    "ca": "2026-11-09T18:50:03Z",
@@ -1766,7 +1766,7 @@
    "s": "closed"
   },
   "3565be8ef6a1b5": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -1775,8 +1775,8 @@
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-11-29T01:33:20Z",
    "pr": "live",
-   "r": "Not returned by its job board for 19 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 29 Nov 2026"
   },
   "360f68c1249f20": {
    "ca": "2026-11-16T16:47:14Z",
@@ -1882,7 +1882,7 @@
    "s": "closed"
   },
   "3a3591405ac310": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -1911,7 +1911,7 @@
    "s": "closed"
   },
   "3b3b8a340675fb": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-17T00:44:01Z",
    "pr": "live",
@@ -1927,7 +1927,7 @@
    "s": "stale"
   },
   "3bf1c6cc2fffbd": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
@@ -1941,10 +1941,11 @@
   },
   "3c28564760c2b0": {
    "lv": "2026-12-21T02:00:27Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-15T20:17:32Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "3c47add8efad06": {
    "ca": "2026-11-03T20:54:28Z",
@@ -2005,8 +2006,8 @@
    "pc": "2026-12-21T01:58:07Z",
    "pd": "2026-09-29T13:08:06Z",
    "pr": "live",
-   "r": "Not returned by its job board for 49 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 29 Sep 2026"
   },
   "3d6f633cee7f4b": {
    "lv": "2026-12-22T07:56:59Z",
@@ -2033,7 +2034,7 @@
    "s": "closed"
   },
   "3e5330d0d8722c": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "r": "Older than window",
    "s": "excluded"
   },
@@ -2073,8 +2074,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-05T21:18:36Z",
    "pr": "live",
-   "r": "Not returned by its job board for 33 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 06 Nov 2026"
   },
   "3f907ca6ded4f1": {
    "ca": "2026-11-09T23:46:30Z",
@@ -2085,11 +2086,12 @@
    "s": "closed"
   },
   "3fd3942a5628d6": {
-   "lv": "2026-12-25T01:44:40Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "lv": "2026-12-25T08:57:12Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-19T00:52:04Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "4012a46ffd14b7": {
    "ca": "2026-12-01T23:20:18Z",
@@ -2120,8 +2122,7 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-22T19:11:56Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "4219238ebd1672": {
    "ca": "2026-12-03T19:28:36Z",
@@ -2164,7 +2165,7 @@
   },
   "4466af6c561f49": {
    "lv": "2026-12-05T23:59:36Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -2195,7 +2196,7 @@
    "s": "closed"
   },
   "44fcd8018f4ed4": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-15T20:12:20Z",
    "pr": "live",
@@ -2229,7 +2230,7 @@
    "s": "closed"
   },
   "466843b3f3cfef": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-03T15:29:39Z",
    "pr": "unknown",
    "s": "active",
@@ -2245,7 +2246,7 @@
   },
   "4681be5b04b31e": {
    "lv": "2026-12-04T17:55:20Z",
-   "pc": "2026-12-24T01:48:00Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -2261,11 +2262,11 @@
   },
   "472ddbe60c2fa6": {
    "lv": "2026-12-10T05:45:09Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-11T00:10:53Z",
    "pr": "live",
-   "r": "Not returned by its job board for 14 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 11 Nov 2026"
   },
   "47314b719f12d0": {
    "ca": "2026-12-02T09:10:04Z",
@@ -2294,7 +2295,7 @@
    "s": "closed"
   },
   "47ee24a9ba1cd1": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-17T16:56:27Z",
    "pd": "2026-12-08T04:45:52Z",
    "pr": "live",
@@ -2306,8 +2307,8 @@
    "pc": "2026-12-24T01:48:00Z",
    "pd": "2026-11-02T11:38:15Z",
    "pr": "live",
-   "r": "Not returned by its job board for 32 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 02 Nov 2026"
   },
   "48c864fc0d49fb": {
    "ca": "2026-11-03T21:37:19Z",
@@ -2328,22 +2329,23 @@
   },
   "494f6589ea9952": {
    "lv": "2026-12-05T23:59:36Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "skip",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
   },
   "49e598b356e384": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
   "49f3437cc93eca": {
    "lv": "2026-12-23T01:44:03Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-20T04:59:13Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "4a006b6ee2c518": {
    "ca": "2026-12-02T09:10:04Z",
@@ -2362,7 +2364,7 @@
    "s": "stale"
   },
   "4bb9ae2528abfb": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-07T16:05:51Z",
    "pr": "unknown",
    "s": "active",
@@ -2402,7 +2404,7 @@
    "s": "closed"
   },
   "4d5e5d7f22eb51": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -2439,7 +2441,7 @@
    "s": "closed"
   },
   "4f620eb2c3f515": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
@@ -2489,7 +2491,7 @@
    "s": "stale"
   },
   "514db67fd8619a": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-18T21:51:58Z",
    "pd": "2026-11-25T21:48:53Z",
    "pr": "live",
@@ -2498,7 +2500,7 @@
   },
   "51c398d712fa25": {
    "lv": "2026-12-05T23:59:36Z",
-   "pc": "2026-12-24T01:48:00Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -2508,8 +2510,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-23T04:48:02Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 23 Nov 2026"
+   "r": "Not returned by its job board for 27 days",
+   "s": "stale"
   },
   "5259da54eccfc9": {
    "ca": "2026-11-16T15:12:29Z",
@@ -2554,13 +2556,13 @@
   },
   "53caae60fc83e0": {
    "lv": "2026-12-05T23:59:36Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
   },
   "53d40f617b8894": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -2578,8 +2580,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-03T00:14:22Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 03 Nov 2026"
+   "r": "Not returned by its job board for 27 days",
+   "s": "stale"
   },
   "556a43d975784a": {
    "ca": "2026-11-27T21:33:47Z",
@@ -2617,7 +2619,7 @@
    "s": "closed"
   },
   "56a48980d256c9": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-17T16:56:27Z",
    "pd": "2026-11-30T11:06:34Z",
    "pr": "live",
@@ -2634,10 +2636,11 @@
   },
   "57196c53e1b72a": {
    "lv": "2026-12-24T01:50:31Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-18T16:13:12Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "571abf89950129": {
    "ca": "2026-12-06T16:35:12Z",
@@ -2688,7 +2691,7 @@
    "vb": "Listing page open, posted 28 Nov 2026"
   },
   "5a6238c531fa3e": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-20T02:17:19Z",
    "pd": "2026-12-19T08:39:00Z",
    "pr": "live",
@@ -2704,7 +2707,7 @@
    "s": "closed"
   },
   "5b1b443d76a46a": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-22T06:10:35Z",
    "pr": "live",
@@ -2723,8 +2726,8 @@
    "pc": "2026-12-21T01:58:07Z",
    "pd": "2026-11-13T15:49:06Z",
    "pr": "live",
-   "r": "Not returned by its job board for 6 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 05 Oct 2026"
   },
   "5cbcec02766cea": {
    "ca": "2026-11-16T15:12:29Z",
@@ -2753,11 +2756,11 @@
   },
   "5cecf6a0428814": {
    "lv": "2026-11-22T03:56:41Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-16T15:55:26Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 16 Nov 2026"
+   "r": "Not returned by its job board for 33 days",
+   "s": "stale"
   },
   "5cedd15d87eba0": {
    "lv": "2026-12-19T13:09:40Z",
@@ -2773,13 +2776,13 @@
    "s": "stale"
   },
   "5d7a89f605736c": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
   "5de66897fb60a0": {
    "lv": "2026-12-18T00:31:57Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-07T10:24:44Z",
    "pr": "live",
    "s": "lead",
@@ -2787,11 +2790,11 @@
   },
   "5ec70e7fc514eb": {
    "lv": "2026-12-19T20:34:45Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-11T01:24:08Z",
    "pr": "live",
-   "r": "Not returned by its job board for 5 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 11 Nov 2026"
   },
   "5efe00492f6cf3": {
    "ca": "2026-12-06T07:19:47Z",
@@ -2806,11 +2809,11 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-09-26T18:35:11Z",
    "pr": "live",
-   "r": "Not returned by its job board for 51 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 26 Sep 2026"
   },
   "5fda545d1eabf2": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -2862,8 +2865,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-05T21:44:36Z",
    "pr": "live",
-   "r": "Not returned by its job board for 24 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 06 Nov 2026"
   },
   "611245f17c7ccb": {
    "ca": "2026-11-06T03:28:50Z",
@@ -2878,8 +2881,8 @@
    "pc": "2026-12-24T01:48:00Z",
    "pd": "2026-11-02T07:50:46Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 02 Nov 2026"
+   "r": "Not returned by its job board for 21 days",
+   "s": "stale"
   },
   "6193a31a0ae942": {
    "ca": "2026-11-16T18:08:31Z",
@@ -2895,8 +2898,7 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-15T12:27:11Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "6221cd0e37df11": {
    "ca": "2026-11-03T19:58:54Z",
@@ -2932,11 +2934,11 @@
   },
   "62b291aae67786": {
    "lv": "2026-11-03T21:56:22Z",
-   "pc": "2026-12-24T01:48:00Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-10-12T07:42:22Z",
    "pr": "live",
-   "r": "Not returned by its job board for 51 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 12 Oct 2026"
   },
   "6311071c5ade66": {
    "lv": "2026-12-23T08:43:39Z",
@@ -2946,7 +2948,7 @@
    "s": "active"
   },
   "63173ebe110b3d": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-12-15T14:17:32Z",
    "pr": "live",
@@ -2987,7 +2989,7 @@
    "s": "closed"
   },
   "64580f77647df2": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "verified",
    "vb": "Open on the employer's own careers page (checked this run)"
   },
@@ -2999,7 +3001,7 @@
    "s": "stale"
   },
   "64ebf1350ca8be": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-21T08:45:12Z",
    "pd": "2026-10-12T05:51:12Z",
    "pr": "live",
@@ -3027,8 +3029,7 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-22T00:42:37Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "660a8017082ec4": {
    "ca": "2026-12-19T06:57:26Z",
@@ -3065,10 +3066,11 @@
   },
   "68898818fb5ec4": {
    "lv": "2026-12-22T01:20:38Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-17T08:10:03Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "696e40687a5444": {
    "ca": "2026-11-03T18:58:34Z",
@@ -3130,11 +3132,11 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-20T05:04:29Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 20 Nov 2026"
+   "r": "Not returned by its job board for 5 days",
+   "s": "stale"
   },
   "6bcf5b4e7205d8": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-17T16:56:27Z",
    "pd": "2026-11-26T09:10:02Z",
    "pr": "live",
@@ -3161,8 +3163,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-20T03:31:08Z",
    "pr": "live",
-   "r": "Not returned by its job board for 23 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 20 Nov 2026"
   },
   "6d33da7f8e93d6": {
    "ca": "2026-11-03T21:37:19Z",
@@ -3200,11 +3202,11 @@
   },
   "6f173a46bf09a3": {
    "lv": "2026-11-20T11:04:11Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-10-29T23:06:12Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 30 Oct 2026"
+   "r": "Not returned by its job board for 34 days",
+   "s": "stale"
   },
   "6f31703ee4c0b4": {
    "ca": "2026-11-20T17:32:45Z",
@@ -3229,8 +3231,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-26T00:31:30Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 26 Nov 2026"
+   "r": "Not returned by its job board for 5 days",
+   "s": "stale"
   },
   "70f33b261075de": {
    "lv": "2026-12-24T08:44:19Z",
@@ -3241,7 +3243,7 @@
   },
   "71396be744d2c4": {
    "lv": "2026-12-05T23:59:36Z",
-   "pc": "2026-12-24T01:48:00Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -3264,7 +3266,7 @@
    "vb": "Listing page open, posted 02 Dec 2026"
   },
   "71cdb82fe9abc4": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -3314,8 +3316,7 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-19T07:41:57Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "7311fa95ab6089": {
    "ca": "2026-12-06T07:19:47Z",
@@ -3334,10 +3335,11 @@
   },
   "73757c2daa0870": {
    "lv": "2026-12-22T01:20:38Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-19T14:21:27Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "73b3bca7df7f71": {
    "ca": "2026-11-07T15:30:58Z",
@@ -3358,15 +3360,15 @@
   },
   "742b543f308ad3": {
    "lv": "2026-12-20T02:20:05Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-11T01:24:30Z",
    "pr": "live",
-   "r": "Not returned by its job board for 4 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 11 Nov 2026"
   },
   "74504043d2c5f1": {
    "lv": "2026-12-05T23:59:36Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -3407,7 +3409,7 @@
   },
   "75fe690ba2cbb4": {
    "lv": "2026-12-05T23:59:36Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -3439,7 +3441,7 @@
    "s": "closed"
   },
   "7712e004351297": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T08:42:18Z",
    "pd": "2026-12-23T09:57:52Z",
    "pr": "live",
@@ -3456,20 +3458,20 @@
    "s": "closed"
   },
   "77253695674ae5": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-17T10:27:51Z",
    "pr": "unknown",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
   "77620623c84823": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-21T01:58:07Z",
    "pr": "unknown",
    "s": "active"
   },
   "7831983e130b63": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
@@ -3478,18 +3480,17 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-16T23:46:18Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "78acc6e61be59a": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-20T08:41:48Z",
    "pr": "unknown",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
   "79ec5e84619856": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-11-15T15:46:00Z",
    "pd": "2026-10-30T04:02:12Z",
    "pr": "live",
@@ -3509,8 +3510,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-20T05:03:15Z",
    "pr": "live",
-   "r": "Not returned by its job board for 29 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 20 Nov 2026"
   },
   "7a7757ce2e8240": {
    "ca": "2026-12-12T22:06:31Z",
@@ -3523,8 +3524,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-25T21:33:14Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "r": "Not returned by its job board for 5 days",
+   "s": "stale"
   },
   "7b150818583747": {
    "lv": "2026-12-08T05:04:57Z",
@@ -3566,8 +3567,7 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-22T06:50:05Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "7ba437e5fc77f6": {
    "ca": "2026-11-03T21:37:19Z",
@@ -3600,8 +3600,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-23T04:09:13Z",
    "pr": "live",
-   "r": "Not returned by its job board for 9 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 23 Nov 2026"
   },
   "7c43294e8db445": {
    "lv": "2026-12-10T05:45:09Z",
@@ -3640,7 +3640,8 @@
    "pc": "2026-12-24T16:25:07Z",
    "pd": "2026-12-17T16:52:13Z",
    "pr": "live",
-   "s": "active"
+   "r": "Not returned by its job board for 4 days",
+   "s": "stale"
   },
   "7d0db43e1e04cb": {
    "lv": "2026-12-15T13:08:20Z",
@@ -3651,33 +3652,33 @@
    "vb": "Listing page open, posted 07 Dec 2026"
   },
   "7d57bbe201c240": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "r": "Older than window",
    "s": "excluded"
   },
   "7d663cde04bc25": {
    "lv": "2026-11-20T11:04:11Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-02T23:31:04Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 03 Nov 2026"
+   "r": "Not returned by its job board for 34 days",
+   "s": "stale"
   },
   "7dc5fa07a713b1": {
    "lv": "2026-11-29T04:40:17Z",
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-23T04:16:18Z",
    "pr": "live",
-   "r": "Not returned by its job board for 25 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 23 Nov 2026"
   },
   "7e28bdcb369ca4": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "r": "Older than window",
    "s": "excluded"
   },
   "7f0f8059d38320": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-12-02T00:45:19Z",
    "pr": "live",
@@ -3700,7 +3701,7 @@
    "s": "closed"
   },
   "7f278eda3e0978": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Workable job marketplace this run"
   },
@@ -3746,7 +3747,7 @@
    "s": "closed"
   },
   "80c7fd0e264e0c": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
@@ -3792,11 +3793,11 @@
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-11-25T22:59:08Z",
    "pr": "live",
-   "r": "Not returned by its job board for 18 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 26 Nov 2026"
   },
   "823d2234d0307f": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "verified",
    "vb": "Open on the employer's own careers page (checked this run)"
   },
@@ -3841,7 +3842,7 @@
    "s": "closed"
   },
   "84b467b2ce30cf": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T16:25:07Z",
    "pd": "2026-12-15T08:52:14Z",
    "pr": "live",
@@ -3864,7 +3865,7 @@
    "s": "closed"
   },
   "86816edc12cbc3": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-11-15T15:46:00Z",
    "pd": "2026-10-15T12:51:06Z",
    "pr": "live",
@@ -3881,7 +3882,7 @@
    "s": "closed"
   },
   "86e95f7674747e": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-17T16:56:27Z",
    "pd": "2026-12-09T11:31:19Z",
    "pr": "live",
@@ -3889,7 +3890,7 @@
    "vb": "Returned by Workable job marketplace this run"
   },
   "86ee58c0c24c19": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T16:25:07Z",
    "pd": "2026-12-17T06:37:03Z",
    "pr": "live",
@@ -3900,8 +3901,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-10-15T09:10:15Z",
    "pr": "live",
-   "r": "Not returned by its job board for 51 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 15 Oct 2026"
   },
   "87b3ff12626679": {
    "ca": "2026-11-30T10:52:01Z",
@@ -3930,7 +3931,7 @@
    "s": "closed"
   },
   "88b6d2c4f190f8": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T21:26:49Z",
    "pr": "live",
    "s": "lead",
@@ -3945,7 +3946,7 @@
    "s": "closed"
   },
   "89715311b365de": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-21T23:44:08Z",
    "pr": "live",
@@ -4066,7 +4067,7 @@
    "s": "closed"
   },
   "8d57cefb1604c0": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Workable job marketplace this run"
   },
@@ -4092,8 +4093,7 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-14T21:44:27Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "8e9e3cc96bab16": {
    "ca": "2026-11-08T22:44:13Z",
@@ -4130,7 +4130,7 @@
    "s": "closed"
   },
   "8f6ac99f540922": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T16:25:07Z",
    "pd": "2026-12-11T16:14:20Z",
    "pr": "live",
@@ -4163,7 +4163,7 @@
   },
   "8ff6daf9a2d0fa": {
    "lv": "2026-12-05T23:59:36Z",
-   "pc": "2026-12-24T01:48:00Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -4176,12 +4176,12 @@
    "s": "stale"
   },
   "906da2c74a3fe1": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
   "90e0538184c5cc": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -4252,15 +4252,14 @@
    "s": "closed"
   },
   "92c7c47cc79db0": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-23T09:11:53Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "92c9c9c99add7f": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-17T17:50:55Z",
    "pr": "live",
@@ -4276,7 +4275,7 @@
   },
   "92fe562949d560": {
    "lv": "2026-12-14T01:25:08Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -4290,7 +4289,7 @@
    "s": "closed"
   },
   "938dbcda0e0bf0": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -4318,7 +4317,7 @@
    "s": "closed"
   },
   "94b4e691ab42ba": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-17T16:56:27Z",
    "pd": "2026-11-17T09:24:28Z",
    "pr": "live",
@@ -4337,12 +4336,12 @@
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-11-25T21:32:53Z",
    "pr": "live",
-   "r": "Not returned by its job board for 4 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 26 Nov 2026"
   },
   "952253993eb41b": {
    "lv": "2026-12-05T23:59:36Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -4356,14 +4355,14 @@
   },
   "95656995457965": {
    "lv": "2026-11-22T03:56:41Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-13T15:04:05Z",
    "pr": "live",
-   "r": "Not returned by its job board for 32 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 13 Nov 2026"
   },
   "95eb3f41dfaf18": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-17T14:56:37Z",
    "pr": "live",
@@ -4371,7 +4370,7 @@
    "vb": "Returned by Shine.com this run"
   },
   "963f3fdf7a8b99": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-12-17T18:13:57Z",
    "pr": "live",
@@ -4386,7 +4385,7 @@
    "s": "closed"
   },
   "96cf07186d586b": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-11-29T12:26:22Z",
    "pd": "2026-09-29T04:19:07Z",
    "pr": "closed",
@@ -4409,7 +4408,7 @@
    "s": "closed"
   },
   "98123972c022c4": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
@@ -4424,7 +4423,7 @@
   },
   "988dfec0639c44": {
    "lv": "2026-12-05T23:59:36Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -4434,11 +4433,10 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-22T07:02:59Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "98c73fef4f7664": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "r": "Not open to India: Restricted to Serbia",
    "s": "excluded"
   },
@@ -4453,8 +4451,8 @@
    "pc": "2026-12-23T01:41:55Z",
    "pd": "2026-10-24T02:35:02Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 24 Oct 2026"
+   "r": "Not returned by its job board for 33 days",
+   "s": "stale"
   },
   "99d41a8111b780": {
    "ca": "2026-12-06T07:19:47Z",
@@ -4470,8 +4468,8 @@
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-11-25T21:42:32Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 26 Nov 2026"
+   "r": "Not returned by its job board for 15 days",
+   "s": "stale"
   },
   "9b4dec954f5e2a": {
    "ca": "2026-11-05T09:07:12Z",
@@ -4512,7 +4510,7 @@
    "s": "closed"
   },
   "9c92877960c7df": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -4533,7 +4531,7 @@
    "s": "closed"
   },
   "9ccf4465afb61b": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-11-15T15:46:00Z",
    "pd": "2026-10-22T14:24:48Z",
    "pr": "live",
@@ -4556,14 +4554,14 @@
   },
   "9d6124e91ea64d": {
    "lv": "2026-12-02T11:19:28Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-10-29T22:46:20Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 30 Oct 2026"
+   "r": "Not returned by its job board for 22 days",
+   "s": "stale"
   },
   "9db03465fd076d": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -4602,12 +4600,12 @@
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-10-29T23:03:53Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 30 Oct 2026"
+   "r": "Not returned by its job board for 24 days",
+   "s": "stale"
   },
   "a004bb938e8353": {
    "lv": "2026-12-01T23:20:18Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -4633,8 +4631,8 @@
    "pc": "2026-12-24T08:42:18Z",
    "pd": "2026-10-29T23:00:08Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 30 Oct 2026"
+   "r": "Not returned by its job board for 24 days",
+   "s": "stale"
   },
   "a17bc7141c689e": {
    "lv": "2026-12-24T08:44:19Z",
@@ -4664,11 +4662,11 @@
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-11-25T23:38:05Z",
    "pr": "live",
-   "r": "Not returned by its job board for 9 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 26 Nov 2026"
   },
   "a32e601a942a3b": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -4691,7 +4689,7 @@
   },
   "a3da88ee6eb846": {
    "lv": "2026-11-06T05:01:56Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -4713,11 +4711,11 @@
   },
   "a437f0bb217055": {
    "lv": "2026-11-03T21:56:22Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-10-19T12:00:51Z",
    "pr": "live",
-   "r": "Not returned by its job board for 51 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 19 Oct 2026"
   },
   "a46c17fdd06800": {
    "lv": "2026-10-27T10:52:24Z",
@@ -4735,7 +4733,7 @@
    "vb": "Listing page open, posted 14 Dec 2026"
   },
   "a48097b1f330ec": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-12-02T01:57:39Z",
    "pr": "live",
@@ -4769,7 +4767,7 @@
   },
   "a6185166bf7b07": {
    "lv": "2026-11-24T22:32:44Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -4791,13 +4789,13 @@
    "s": "closed"
   },
   "a6c9b19e90661d": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
   "a732940304c397": {
    "lv": "2026-12-15T13:08:20Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -4810,7 +4808,7 @@
    "s": "active"
   },
   "a7ad57ed9615b9": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-11-15T15:46:00Z",
    "pd": "2026-11-08T10:28:58Z",
    "pr": "live",
@@ -4819,11 +4817,11 @@
   },
   "a8339c632f9214": {
    "lv": "2026-12-16T17:36:40Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-05T21:18:01Z",
    "pr": "live",
-   "r": "Not returned by its job board for 8 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 06 Nov 2026"
   },
   "a8393f47aaf3b2": {
    "lv": "2026-12-08T05:04:57Z",
@@ -4865,7 +4863,7 @@
    "s": "closed"
   },
   "aa709b72ad1861": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-01T07:21:39Z",
    "pd": "2026-11-30T15:36:33Z",
    "pr": "live",
@@ -4932,7 +4930,7 @@
    "s": "stale"
   },
   "acc50ddbfe071c": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-02T01:13:42Z",
    "pr": "closed",
    "s": "active",
@@ -4947,13 +4945,14 @@
   },
   "ad38c7b11700d6": {
    "lv": "2026-12-23T01:44:03Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-19T17:42:04Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "ad5c6e5fc0e56e": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -4999,7 +4998,7 @@
    "s": "closed"
   },
   "ae6780ba3ad158": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -5033,8 +5032,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-10-29T11:23:03Z",
    "pr": "live",
-   "r": "Not returned by its job board for 51 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 29 Oct 2026"
   },
   "b02f1281f51f41": {
    "ca": "2026-11-29T12:27:45Z",
@@ -5078,7 +5077,7 @@
    "s": "closed"
   },
   "b1a8ed4341b033": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -5101,12 +5100,12 @@
    "s": "closed"
   },
   "b2cff537ee4aa1": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
   "b31426c211872b": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -5115,16 +5114,16 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-10-27T05:56:20Z",
    "pr": "live",
-   "r": "Not returned by its job board for 51 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 27 Oct 2026"
   },
   "b35c0dfc0fa1f4": {
    "lv": "2026-12-14T16:22:30Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-05T20:46:43Z",
    "pr": "live",
-   "r": "Not returned by its job board for 10 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 06 Nov 2026"
   },
   "b37c4f6ed9d957": {
    "ca": "2026-11-03T18:58:34Z",
@@ -5161,11 +5160,12 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-20T05:58:38Z",
    "pr": "live",
-   "r": "Not returned by its job board for 32 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 20 Nov 2026"
   },
   "b665a1aa907287": {
-   "lv": "2026-12-24T21:29:11Z",
+   "lv": "2026-12-25T08:57:12Z",
+   "r": "Not open to India: Restricted to Armenia",
    "s": "excluded"
   },
   "b67826c71c15e5": {
@@ -5194,7 +5194,7 @@
    "s": "closed"
   },
   "b6dfc2e239c6ba": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-17T10:27:51Z",
    "pr": "closed",
    "s": "active",
@@ -5209,11 +5209,11 @@
   },
   "b7e64a0c5fb3c9": {
    "lv": "2026-12-15T13:08:20Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-16T13:25:33Z",
    "pr": "live",
-   "r": "Not returned by its job board for 9 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 16 Nov 2026"
   },
   "b823e71fe6153f": {
    "ca": "2026-12-17T21:09:41Z",
@@ -5226,11 +5226,11 @@
   },
   "b838db108b774a": {
    "lv": "2026-11-15T23:52:31Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-11T01:05:42Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 11 Nov 2026"
+   "r": "Not returned by its job board for 39 days",
+   "s": "stale"
   },
   "b87ca1bd743fb3": {
    "ca": "2026-12-17T21:09:41Z",
@@ -5277,7 +5277,7 @@
   },
   "b9c1d4f50b27f3": {
    "lv": "2026-12-01T23:20:18Z",
-   "pc": "2026-12-24T01:48:00Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -5327,11 +5327,10 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-19T16:49:40Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "babdf655cabb10": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T08:42:18Z",
    "pd": "2026-12-23T14:02:34Z",
    "pr": "live",
@@ -5343,8 +5342,8 @@
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-11-29T01:33:27Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 29 Nov 2026"
+   "r": "Not returned by its job board for 9 days",
+   "s": "stale"
   },
   "bb57b56f18bfde": {
    "ca": "2026-11-27T01:21:21Z",
@@ -5383,11 +5382,11 @@
   },
   "bd3993367a18fa": {
    "lv": "2026-12-20T08:43:49Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-05T22:18:57Z",
    "pr": "live",
-   "r": "Not returned by its job board for 4 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 06 Nov 2026"
   },
   "bd6c6f7f98086d": {
    "ca": "2026-12-23T01:44:03Z",
@@ -5410,8 +5409,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-26T00:15:09Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 26 Nov 2026"
+   "r": "Not returned by its job board for 5 days",
+   "s": "stale"
   },
   "be39180cb9f3c4": {
    "ca": "2026-11-08T22:44:13Z",
@@ -5439,7 +5438,7 @@
    "s": "stale"
   },
   "bed7af098ee0eb": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-17T16:56:27Z",
    "pd": "2026-12-09T10:23:44Z",
    "pr": "live",
@@ -5447,7 +5446,7 @@
    "vb": "Returned by Workable job marketplace this run"
   },
   "befeb082d223f3": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -5480,8 +5479,7 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-07T10:14:46Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "c0659a7d849e5d": {
    "lv": "2026-12-14T01:25:08Z",
@@ -5496,8 +5494,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-26T00:29:38Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 26 Nov 2026"
+   "r": "Not returned by its job board for 10 days",
+   "s": "stale"
   },
   "c0b0c18fab87b4": {
    "ca": "2026-11-16T15:12:29Z",
@@ -5535,7 +5533,7 @@
    "s": "closed"
   },
   "c2fe7af6440512": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-11-30T10:50:18Z",
    "pr": "unknown",
    "s": "active",
@@ -5576,7 +5574,7 @@
    "s": "closed"
   },
   "c43ebf8c8363d3": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-18T21:51:58Z",
    "pd": "2026-12-07T12:08:08Z",
    "pr": "live",
@@ -5604,8 +5602,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-20T05:46:50Z",
    "pr": "live",
-   "r": "Not returned by its job board for 33 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 20 Nov 2026"
   },
   "c595221d057f69": {
    "ca": "2026-11-14T08:09:31Z",
@@ -5618,21 +5616,21 @@
   },
   "c5be7a0e1f2c39": {
    "lv": "2026-12-24T01:50:31Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-21T15:47:52Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "c5c544a23a48e4": {
    "lv": "2026-12-24T21:29:11Z",
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-14T07:29:55Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "c5d33d3056ba87": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "r": "Not open to India: Restricted to United States",
    "s": "excluded"
   },
@@ -5641,8 +5639,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-20T04:51:53Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 20 Nov 2026"
+   "r": "Not returned by its job board for 5 days",
+   "s": "stale"
   },
   "c61abfbf1e2705": {
    "ca": "2026-12-20T15:17:15Z",
@@ -5669,7 +5667,7 @@
    "s": "stale"
   },
   "c7647f6ec9a014": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T08:42:18Z",
    "pd": "2026-12-23T00:07:25Z",
    "pr": "live",
@@ -5681,8 +5679,8 @@
    "pc": "2026-12-23T01:41:55Z",
    "pd": "2026-10-29T23:06:08Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 30 Oct 2026"
+   "r": "Not returned by its job board for 26 days",
+   "s": "stale"
   },
   "c9403cd37b9a98": {
    "ca": "2026-12-17T21:09:41Z",
@@ -5694,29 +5692,29 @@
    "s": "closed"
   },
   "c96f50056f9b46": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
   "c971369aac236c": {
    "lv": "2026-12-02T23:57:49Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "skip",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
   },
   "c9912a6b59a5df": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
   "ca6aef606513fe": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "verified",
    "vb": "Open on the employer's own careers page (checked this run)"
   },
   "ca76589f75e7b2": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "verified",
    "vb": "Open on the employer's own careers page (checked this run)"
   },
@@ -5738,19 +5736,19 @@
   },
   "cb243fa68c0a74": {
    "lv": "2026-11-28T12:25:26Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-16T15:47:32Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 16 Nov 2026"
+   "r": "Not returned by its job board for 26 days",
+   "s": "stale"
   },
   "cb7b72919f06d1": {
    "lv": "2026-12-20T02:20:05Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-08T02:38:53Z",
    "pr": "live",
-   "r": "Not returned by its job board for 4 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 08 Nov 2026"
   },
   "cbe189d89504a8": {
    "lv": "2026-12-23T16:36:55Z",
@@ -5786,7 +5784,7 @@
    "s": "closed"
   },
   "cd20d48c6a4071": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-11-19T20:04:01Z",
    "pd": "2026-10-26T23:22:08Z",
    "pr": "live",
@@ -5806,8 +5804,8 @@
    "pc": "2026-12-24T21:26:49Z",
    "pd": "2026-11-26T00:34:33Z",
    "pr": "live",
-   "r": "Not returned by its job board for 23 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 26 Nov 2026"
   },
   "ce086e29324da4": {
    "ca": "2026-11-14T08:57:13Z",
@@ -5818,7 +5816,7 @@
    "s": "closed"
   },
   "ce5397c76ab298": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-11-29T21:49:36Z",
    "pr": "unknown",
    "s": "active",
@@ -5836,16 +5834,16 @@
    "pc": "2026-12-23T01:41:55Z",
    "pd": "2026-10-23T03:25:53Z",
    "pr": "live",
-   "r": "Not returned by its job board for 32 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 23 Oct 2026"
   },
   "cf14f88804a4c8": {
    "lv": "2026-11-20T11:04:11Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-10-26T22:25:09Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 27 Oct 2026"
+   "r": "Not returned by its job board for 34 days",
+   "s": "stale"
   },
   "cf2775f5caf863": {
    "lv": "2026-12-05T23:59:36Z",
@@ -5906,11 +5904,11 @@
   },
   "d13109fdb9b09e": {
    "lv": "2026-11-09T20:58:45Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-02T23:32:14Z",
    "pr": "live",
-   "r": "Not returned by its job board for 45 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 03 Nov 2026"
   },
   "d15a737bca3078": {
    "ca": "2026-11-03T21:37:19Z",
@@ -5978,7 +5976,7 @@
    "s": "closed"
   },
   "d2de4910f916a2": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -5999,11 +5997,12 @@
    "s": "closed"
   },
   "d3c13669373e3b": {
-   "lv": "2026-12-25T01:44:40Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "lv": "2026-12-25T08:57:12Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-12-17T22:54:08Z",
    "pr": "live",
-   "s": "active"
+   "s": "active",
+   "vb": "Listing page still open"
   },
   "d47211fc89d0e8": {
    "ca": "2026-11-03T20:54:28Z",
@@ -6037,7 +6036,7 @@
    "s": "closed"
   },
   "d6110de80e0cb4": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-22T10:02:50Z",
    "pr": "live",
@@ -6053,7 +6052,7 @@
    "vb": "Listing page open, posted 10 Dec 2026"
   },
   "d890f731e2edcf": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
@@ -6065,11 +6064,11 @@
   },
   "d9670e341ce439": {
    "lv": "2026-11-23T09:58:32Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-13T14:45:12Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 13 Nov 2026"
+   "r": "Not returned by its job board for 31 days",
+   "s": "stale"
   },
   "d9a7a6344ac3b6": {
    "lv": "2026-10-21T22:45:49Z",
@@ -6079,7 +6078,7 @@
    "s": "stale"
   },
   "d9f3b3c2011118": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -6096,8 +6095,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-20T05:51:39Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 20 Nov 2026"
+   "r": "Not returned by its job board for 9 days",
+   "s": "stale"
   },
   "da74ee344c28fd": {
    "ca": "2026-11-05T14:29:03Z",
@@ -6113,8 +6112,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-02T23:30:04Z",
    "pr": "live",
-   "r": "Not returned by its job board for 24 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 03 Nov 2026"
   },
   "db2578254d1652": {
    "ca": "2026-11-11T18:00:40Z",
@@ -6177,7 +6176,7 @@
    "s": "stale"
   },
   "df90292d4c8fc9": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-22T00:41:55Z",
    "pr": "live",
@@ -6185,7 +6184,7 @@
    "vb": "Returned by Shine.com this run"
   },
   "dfc73f2340f640": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -6203,11 +6202,10 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-23T04:07:52Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "e029b4bc2ab055": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-22T12:21:51Z",
    "pr": "live",
@@ -6274,7 +6272,7 @@
    "s": "closed"
   },
   "e1b24f9ab9bf4f": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-24T16:25:07Z",
    "pd": "2026-12-15T01:23:47Z",
    "pr": "live",
@@ -6290,7 +6288,7 @@
   },
   "e21c2f441079ee": {
    "lv": "2026-12-19T13:09:40Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -6304,7 +6302,7 @@
    "s": "closed"
   },
   "e276f7b3c49296": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-02T09:08:30Z",
    "pr": "unknown",
    "s": "active",
@@ -6384,7 +6382,7 @@
    "s": "closed"
   },
   "e6e2a5b8819030": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "verified",
    "vb": "Open on the employer's own careers page (checked this run)"
   },
@@ -6460,7 +6458,7 @@
    "s": "stale"
   },
   "e9faaa2eec1656": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-21T19:36:23Z",
    "pr": "live",
@@ -6501,11 +6499,11 @@
   },
   "eb6ebbefa566e3": {
    "lv": "2026-11-15T21:47:50Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-08T05:01:47Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 08 Nov 2026"
+   "r": "Not returned by its job board for 39 days",
+   "s": "stale"
   },
   "eb984932c4d09b": {
    "ca": "2026-12-14T16:22:30Z",
@@ -6531,7 +6529,7 @@
    "s": "stale"
   },
   "ecf3be6eda361d": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Shine.com this run"
   },
@@ -6540,8 +6538,7 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-02T01:38:48Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "edac58ee0f399a": {
    "lv": "2026-10-24T18:46:50Z",
@@ -6551,7 +6548,7 @@
    "s": "stale"
   },
   "ee35bd0732343c": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-02T06:08:12Z",
    "pr": "unknown",
    "s": "active",
@@ -6583,11 +6580,11 @@
   },
   "f0a4ac81f24d6b": {
    "lv": "2026-12-15T13:08:20Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-05T21:26:47Z",
    "pr": "live",
-   "r": "Not returned by its job board for 9 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 06 Nov 2026"
   },
   "f1157c9ee95a50": {
    "ca": "2026-11-26T02:41:38Z",
@@ -6642,7 +6639,7 @@
    "s": "closed"
   },
   "f2f8b4cb414488": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Workable job marketplace this run"
   },
@@ -6664,7 +6661,7 @@
    "s": "closed"
   },
   "f36c99256d9a23": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-22T15:49:25Z",
    "pr": "live",
@@ -6711,7 +6708,7 @@
    "s": "stale"
   },
   "f4f65b101542cd": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "s": "active",
    "vb": "Returned by Himalayas this run"
   },
@@ -6720,11 +6717,11 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-20T05:04:46Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page open, posted 20 Nov 2026"
+   "r": "Not returned by its job board for 13 days",
+   "s": "stale"
   },
   "f59742e574546d": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T16:33:59Z",
    "pd": "2026-12-22T06:50:18Z",
    "pr": "live",
@@ -6745,11 +6742,11 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-20T05:00:11Z",
    "pr": "live",
-   "r": "Not returned by its job board for 30 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 20 Nov 2026"
   },
   "f6a6e9fd33ebaa": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-02T09:08:30Z",
    "pr": "unknown",
    "s": "active",
@@ -6788,8 +6785,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-11T02:01:46Z",
    "pr": "live",
-   "r": "Not returned by its job board for 33 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 11 Nov 2026"
   },
   "f8317f3a2c7001": {
    "ca": "2026-11-26T04:02:35Z",
@@ -6844,11 +6841,11 @@
   },
   "f9e4f96723b219": {
    "lv": "2026-12-15T13:08:20Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-02T23:16:35Z",
    "pr": "live",
-   "r": "Not returned by its job board for 9 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 03 Nov 2026"
   },
   "fa1ad289bf6792": {
    "ca": "2026-11-16T18:08:31Z",
@@ -6901,7 +6898,7 @@
    "s": "active"
   },
   "fc4b527c92e7c3": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-12-23T21:29:56Z",
    "pd": "2026-12-21T03:56:03Z",
    "pr": "live",
@@ -6913,7 +6910,8 @@
    "pc": "2026-12-24T16:25:07Z",
    "pd": "2026-12-18T20:15:18Z",
    "pr": "live",
-   "s": "active"
+   "r": "Not returned by its job board for 4 days",
+   "s": "stale"
   },
   "fc901b9cf16f72": {
    "lv": "2026-10-28T14:51:52Z",
@@ -6943,8 +6941,7 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-12-19T16:30:45Z",
    "pr": "live",
-   "s": "active",
-   "vb": "Listing page still open"
+   "s": "active"
   },
   "fd95d3c2ccb821": {
    "ca": "2026-11-03T18:05:49Z",
@@ -6960,7 +6957,7 @@
   },
   "fda806d709168a": {
    "lv": "2026-12-14T01:25:08Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pr": "unknown",
    "r": "Found on one source only, without the employer confirming it — hidden until a second source or the employer's own page confirms it",
    "s": "stale"
@@ -7002,8 +6999,8 @@
    "pc": "2026-12-25T01:42:38Z",
    "pd": "2026-11-23T04:33:20Z",
    "pr": "live",
-   "r": "Not returned by its job board for 9 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 23 Nov 2026"
   },
   "ffaec662247a14": {
    "lv": "2026-12-15T13:08:20Z",
@@ -7015,19 +7012,19 @@
   },
   "ffb71d5bfcfe31": {
    "lv": "2026-12-15T13:08:20Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-16T15:50:14Z",
    "pr": "live",
-   "r": "Not returned by its job board for 9 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 16 Nov 2026"
   },
   "ffc2da21fd0f6b": {
    "lv": "2026-12-18T00:31:57Z",
-   "pc": "2026-12-24T08:42:18Z",
+   "pc": "2026-12-25T08:53:51Z",
    "pd": "2026-11-23T04:20:10Z",
    "pr": "live",
-   "r": "Not returned by its job board for 7 days",
-   "s": "stale"
+   "s": "active",
+   "vb": "Listing page open, posted 23 Nov 2026"
   },
   "ffd74d993c2d34": {
    "lv": "2026-12-22T07:56:59Z",
@@ -7037,7 +7034,7 @@
    "s": "active"
   },
   "ffde4eea6fe570": {
-   "lv": "2026-12-25T01:44:40Z",
+   "lv": "2026-12-25T08:57:12Z",
    "pc": "2026-11-15T15:46:00Z",
    "pd": "2026-11-10T05:46:56Z",
    "pr": "live",
@@ -7052,5 +7049,5 @@
    "s": "active"
   }
  },
- "updated_at": "2026-12-25T01:44:40Z"
+ "updated_at": "2026-12-25T08:57:12Z"
 }
