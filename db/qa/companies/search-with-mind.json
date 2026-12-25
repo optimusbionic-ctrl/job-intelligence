@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-24T16:25:07Z",
+  "changed_at": "2026-12-25T21:33:11Z",
   "evidence": [
    {
-    "detail": "Quality Assurance Engineer - QC, QA — Mumbai City, Vasai, Mira Bhayandar, India",
+    "detail": "Quality Engineer - QC, Quality Control, QA — Mumbai City, Vasai, Mira Bhayandar, Palghar, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/quality-assurance-engineer-qc-qa/search-with-mind/20309144",
+    "url": "https://www.shine.com/jobs/quality-engineer-qc-quality-control-qa/search-with-mind/20231168",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-20T13:44:34Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "da02fa765d",
+  "sig": "03735cdb97",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

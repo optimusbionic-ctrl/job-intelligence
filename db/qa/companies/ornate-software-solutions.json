@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-10-23T08:44:07Z",
+  "changed_at": "2026-12-25T21:33:11Z",
   "evidence": [
    {
-    "detail": "Software Tester (Functional Tester) — Mumbai City, India",
+    "detail": "Software Tester (Functional Tester) — All India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/software-tester-functional-tester/ornate-software-solutions/19568701",
+    "url": "https://www.shine.com/jobs/software-tester-functional-tester/ornate-software-solutions/20451875",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-23T08:44:07Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "057b66f44c",
+  "sig": "0e4fdf0376",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

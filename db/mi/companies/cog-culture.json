@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-25T21:35:37Z",
+  "evidence": [
+   {
+    "detail": "Senior Motion Graphic Artist — Gurugram, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-motion-graphic-artist/cog-culture/20453844",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-25T21:35:37Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "2076ecc211",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Cog Culture",
+ "slug": "cog-culture",
+ "tier": 3
+}

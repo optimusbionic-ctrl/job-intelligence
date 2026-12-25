@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-25T21:33:11Z",
+  "evidence": [
+   {
+    "detail": "Test Engineer (Playwright) — Tamil Nadu, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/test-engineer-playwright/prosperous-tech/20432171",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-25T21:33:11Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "ae8f4cf153",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Prosperous Tech",
+ "slug": "prosperous-tech",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-25T21:35:37Z",
+  "evidence": [
+   {
+    "detail": "Motion Design Lead BLR — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-design-lead-blr/clevertize/20451083",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-25T21:35:37Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "050474004b",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Clevertize",
+ "slug": "clevertize",
+ "tier": 3
+}

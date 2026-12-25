@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-10T05:43:11Z",
+  "changed_at": "2026-12-25T21:33:11Z",
   "evidence": [
    {
-    "detail": "QA Engineer - QA Testing — Ahmedabad, India",
+    "detail": "QA Engineer - Automation Testing, Manual Testing — Ahmedabad, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-engineer-qa-testing/harry-international-private-limited/20212145",
+    "url": "https://www.shine.com/jobs/qa-engineer-automation-testing-manual-testing/harry-international-private-limited/20445753",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-10T05:43:11Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "489ef1490a",
+  "sig": "94309d1dcf",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

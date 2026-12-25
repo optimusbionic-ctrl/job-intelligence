@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-25T21:33:11Z",
+  "evidence": [
+   {
+    "detail": "Qa Test Engineer (Bengaluru) — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-test-engineer-bengaluru/kushalscom/20450604",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-25T21:33:11Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "a63bc444e6",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Kushals.com",
+ "slug": "kushals-com",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

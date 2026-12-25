@@ -1,27 +1,27 @@
 {
- "category": "Agency / studio",
+ "category": "AI",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-23T21:32:46Z",
+  "changed_at": "2026-12-25T21:35:37Z",
   "evidence": [
    {
-    "detail": "Integrated Designer (with Motion) — India",
+    "detail": "Sr. AI Motion Graphics Designer — India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://jobs.lever.co/jobgether/5edcffd8-0b00-4158-936d-d646fd5f47c4",
+    "url": "https://jobs.lever.co/jobgether/e7acad88-4af6-4105-89e9-0744b4b7d3db",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-19T20:06:27Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "714228ed9e",
+  "sig": "a368dcff59",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "Jobgether",
  "slug": "jobgether",
- "tier": 2
+ "tier": 1
 }

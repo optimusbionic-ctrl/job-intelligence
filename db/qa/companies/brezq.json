@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-25T21:33:11Z",
+  "evidence": [
+   {
+    "detail": "Manual QA Tester (Remote) — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/manual-qa-tester-remote/brezq/20452984",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-25T21:33:11Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "5657b4a6b0",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "BrezQ",
+ "slug": "brezq",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

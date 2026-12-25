@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-25T21:35:37Z",
+  "evidence": [
+   {
+    "detail": "Senior Motion Graphics Designer — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-motion-graphics-designer/indegene/20449897",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-25T21:35:37Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "343fa1a6b9",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Indegene",
+ "slug": "indegene",
+ "tier": 3
+}

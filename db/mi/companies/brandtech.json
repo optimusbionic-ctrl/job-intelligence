@@ -3,14 +3,22 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-21T00:24:41Z",
-  "evidence": [],
+  "changed_at": "2026-12-25T21:35:37Z",
+  "evidence": [
+   {
+    "detail": "Sr Motion Designer Remote (Mumbai) — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/sr-motion-designer-remote-mumbai/brandtech/20452373",
+    "weight": 5
+   }
+  ],
   "first_checked_at": "2026-10-27T10:26:45Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "54391d7cdf",
-  "summary": "No public evidence yet about hiring from India.",
-  "verdict": "unclear"
+  "sig": "dfff5b57c3",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
  },
  "inferred": true,
  "name": "Brandtech+",

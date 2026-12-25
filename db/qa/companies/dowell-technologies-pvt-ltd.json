@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-25T21:33:11Z",
+  "evidence": [
+   {
+    "detail": "QC,QA — Chennai, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qcqa/dowell-technologies-pvt-ltd/20459569",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-25T21:33:11Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "a1ce397556",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Dowell Technologies Pvt. Ltd",
+ "slug": "dowell-technologies-pvt-ltd",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

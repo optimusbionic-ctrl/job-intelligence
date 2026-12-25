@@ -1,22 +1,65 @@
 {
+ "ats": {
+  "slug": "confidential",
+  "type": "ashby"
+ },
  "category": "Recruiter (client not named)",
  "classification": "Inferred from job description",
  "india_hiring": {
-  "board": null,
-  "changed_at": "2026-10-23T14:44:10Z",
+  "board": {
+   "apac": 0,
+   "countries": [
+    "Colombia"
+   ],
+   "india": 0,
+   "india_samples": [],
+   "open_samples": [],
+   "remote": 3,
+   "restricted_remote": 3,
+   "restricted_samples": [
+    {
+     "location": "Colombia",
+     "title": "Arquitecto CRM",
+     "url": "https://jobs.ashbyhq.com/Confidential/8348b380-6807-4b34-993b-d44a97efb85d"
+    },
+    {
+     "location": "Colombia",
+     "title": "Arquitecto de Software ",
+     "url": "https://jobs.ashbyhq.com/Confidential/bc51d61c-3083-4920-86d9-99d1fa699398"
+    },
+    {
+     "location": "Colombia",
+     "title": "Developer Full Stack ",
+     "url": "https://jobs.ashbyhq.com/Confidential/9ce073af-7857-4154-95f4-f754bb488931"
+    }
+   ],
+   "slug": "confidential",
+   "total": 3,
+   "type": "ashby",
+   "url": "https://jobs.ashbyhq.com/confidential",
+   "worldwide": 0
+  },
+  "changed_at": "2026-12-25T21:33:11Z",
   "evidence": [
    {
-    "detail": "Testing Qa — Ahmedabad, India",
+    "detail": "Software Tester (No experience required) — All India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/testing-qa/confidential/19886105",
+    "url": "https://www.shine.com/jobs/software-tester-no-experience-required/confidential/20452967",
     "weight": 5
+   },
+   {
+    "detail": "None are located in India or open worldwide; 3 remote roles are limited to named countries",
+    "kind": "board",
+    "label": "All 3 open roles are in Colombia",
+    "url": "https://jobs.ashbyhq.com/confidential",
+    "weight": -3
    }
   ],
   "first_checked_at": "2026-10-23T14:44:10Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "04eb2d5214",
+  "sig": "1393838f87",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
