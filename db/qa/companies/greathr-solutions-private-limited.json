@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-25T08:53:51Z",
+  "changed_at": "2026-12-25T16:31:58Z",
   "evidence": [
    {
-    "detail": "Automation Engineer - QA Tester, Master Data Governance — All India",
+    "detail": "QA Tester - MDG — All India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/automation-engineer-qa-tester-master-data-governance/greathr-solutions-private-limited/20388010",
+    "url": "https://www.shine.com/jobs/qa-tester-mdg/greathr-solutions-private-limited/20388144",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-19T20:04:01Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "4912d732df",
+  "sig": "8d2ea20a06",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

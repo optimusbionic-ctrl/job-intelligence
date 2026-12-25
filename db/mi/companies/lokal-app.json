@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-25T08:57:13Z",
+  "changed_at": "2026-12-25T16:34:43Z",
   "evidence": [
    {
-    "detail": "Senior Visual Designer — Bengaluru, Karnataka, India",
+    "detail": "Senior Motion Designer — Bengaluru, Karnataka, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://jobs.workable.com/view/9AUbzPKnsJnuHwwezwRHhw/senior-visual-designer-in-bengaluru-at-lokal-app",
+    "url": "https://jobs.workable.com/view/qksnH5CP8wZbbGHMeiLeb2/senior-motion-designer-in-bengaluru-at-lokal-app",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-24T10:58:26Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "8563e6bad4",
+  "sig": "4b522b6603",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-25T08:53:51Z",
+  "changed_at": "2026-12-25T16:31:58Z",
   "evidence": [
    {
-    "detail": "QA Specialist — Pune, India",
+    "detail": "QA Analyst — Pune, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-specialist/ptc/20263903",
+    "url": "https://www.shine.com/jobs/qa-analyst/ptc/20263904",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-18T05:50:42Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "5a3a91dbda",
+  "sig": "450a732c40",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

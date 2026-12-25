@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-24T16:25:07Z",
+  "changed_at": "2026-12-25T16:31:58Z",
   "evidence": [
    {
-    "detail": "QA Engineer (Manual + Automation) — Mumbai City, India",
+    "detail": "manual tester — Mumbai City, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-engineer-manual-automation/clann-staffing/20410708",
+    "url": "https://www.shine.com/jobs/manual-tester/clann-staffing/20263583",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-18T05:50:42Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "5418e3fd63",
+  "sig": "17546e980b",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

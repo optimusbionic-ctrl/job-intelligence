@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-25T16:34:43Z",
+  "evidence": [
+   {
+    "detail": "Video Editor and Motion Graphics Designer — Chennai, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/video-editor-and-motion-graphics-designer/nologo-communications/20453818",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-25T16:34:43Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "55f282ab38",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "nologo communications",
+ "slug": "nologo-communications",
+ "tier": 3
+}
