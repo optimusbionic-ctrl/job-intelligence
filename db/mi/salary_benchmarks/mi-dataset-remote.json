@@ -1,14 +1,14 @@
 {
- "avg": 9430711,
+ "avg": 12223542,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 17885831,
+ "high": 17893778,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 8146987,
+ "low": 8161904,
  "market": "Remote (global)",
- "n": 18,
- "retrieved_at": "2026-12-24",
+ "n": 16,
+ "retrieved_at": "2026-12-25",
  "samples": [
   {
    "company": "Intagono",
@@ -65,15 +65,6 @@
    "url": "https://himalayas.app/companies/barnstorm-vfx/jobs/new-york-motion-graphics-artist?utm_source=api"
   },
   {
-   "company": "College Board",
-   "currency": "USD",
-   "location": "United States",
-   "max": 120000,
-   "min": 72000,
-   "title": "Senior Visual Designer",
-   "url": "https://himalayas.app/companies/college-board/jobs/senior-visual-designer?utm_source=api"
-  },
-  {
    "company": "Silverback Strategies",
    "currency": "USD",
    "location": "United States",
@@ -90,15 +81,6 @@
    "min": 85000,
    "title": "Principal, Motion Design  - Creative - US Remote",
    "url": "https://himalayas.app/companies/dept/jobs/principal-motion-design-creative-us-remote?utm_source=api"
-  },
-  {
-   "company": "Reflex Media, Inc.",
-   "currency": "USD",
-   "location": "United States",
-   "max": 120000,
-   "min": 90000,
-   "title": "Integrated Designer, Motion & OOH",
-   "url": "https://himalayas.app/companies/reflex-media-inc/jobs/integrated-designer-motion-ooh?utm_source=api"
   },
   {
    "company": "Consensys",

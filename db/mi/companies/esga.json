@@ -1,0 +1,27 @@
+{
+ "category": "Agency / studio",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-25T01:44:41Z",
+  "evidence": [
+   {
+    "detail": "Visual Designer — Noida, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://cutshort.io/job/Visual-Designer-Noida-ESGA-jiAFwFLi",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-25T01:44:41Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "2f6472fea3",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "ESGA",
+ "slug": "esga",
+ "tier": 2
+}

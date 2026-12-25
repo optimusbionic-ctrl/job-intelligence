@@ -1,14 +1,14 @@
 {
- "avg": 6225198,
+ "avg": 6227964,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8826774,
+ "high": 8830696,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 2973229,
+ "low": 5173701,
  "market": "Remote (global)",
- "n": 19,
- "retrieved_at": "2026-12-24",
+ "n": 18,
+ "retrieved_at": "2026-12-25",
  "samples": [
   {
    "company": "Kwanii",
@@ -36,15 +36,6 @@
    "min": 10800,
    "title": "Manual QA Engineer",
    "url": "https://himalayas.app/companies/aida-recruitment/jobs/manual-qa-engineer?utm_source=api"
-  },
-  {
-   "company": "ABN Innovations",
-   "currency": "USD",
-   "location": "India",
-   "max": 24000,
-   "min": 16000,
-   "title": "Quality Analyst with Akeneo",
-   "url": "https://himalayas.app/companies/abn-innovations/jobs/quality-analyst-with-akeneo?utm_source=api"
   },
   {
    "company": "Jobgether",
