@@ -168,6 +168,10 @@
    "at": "2026-12-20T15:14:35Z",
    "ats": null
   },
+  "avphrsolutions": {
+   "at": "2026-12-26T08:30:59Z",
+   "ats": null
+  },
   "awinmoindiamarketing": {
    "at": "2026-11-19T01:51:56Z",
    "ats": null
@@ -948,7 +952,7 @@
    "ats": null
   },
   "nephroplusdialysis": {
-   "at": "2026-12-10T22:28:14Z",
+   "at": "2026-12-26T08:30:59Z",
    "ats": null
   },
   "neuiq": {
@@ -1275,6 +1279,10 @@
   },
   "shardaconsultancyservices": {
    "at": "2026-12-20T02:17:19Z",
+   "ats": null
+  },
+  "sharppointhrconsulting": {
+   "at": "2026-12-26T08:30:59Z",
    "ats": null
   },
   "shashwathsolution": {
@@ -1645,9 +1653,10 @@
   }
  },
  "counts": {
-  "keep": 96,
-  "live": 235,
-  "stale": 160
+  "closed": 1,
+  "keep": 105,
+  "live": 239,
+  "stale": 146
  },
- "updated_at": "2026-12-26T01:42:06Z"
+ "updated_at": "2026-12-26T08:33:07Z"
 }
