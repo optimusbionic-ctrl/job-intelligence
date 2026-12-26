@@ -1,14 +1,14 @@
 {
- "avg": 6227964,
+ "avg": 5576788,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8830696,
+ "high": 8829915,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 5173701,
+ "low": 5112056,
  "market": "Remote (global)",
  "n": 18,
- "retrieved_at": "2026-12-25",
+ "retrieved_at": "2026-12-26",
  "samples": [
   {
    "company": "Kwanii",
@@ -45,6 +45,15 @@
    "min": 30500,
    "title": "Release of Information Quality Assurance Review Specialist I",
    "url": "https://jobs.lever.co/jobgether/7714fbfb-b5e3-4e27-a1d3-76e863a565b5"
+  },
+  {
+   "company": "Integrity Management Services, Inc.",
+   "currency": "USD",
+   "location": "United States",
+   "max": 65000,
+   "min": 45000,
+   "title": "Tester: Data Analytics & Technology (Full-time, Remote)",
+   "url": "https://himalayas.app/companies/integrity-management-services-inc/jobs/tester-data-analytics-technology-full-time-remote-6065364025?utm_source=api"
   },
   {
    "company": "Altia",
@@ -108,15 +117,6 @@
    "min": 65499,
    "title": "Oracle Health IT Quality Assurance Tester",
    "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/oracle-health-it-quality-assurance-tester?utm_source=api"
-  },
-  {
-   "company": "Global App Testing",
-   "currency": "USD",
-   "location": "Singapore",
-   "max": 78000,
-   "min": 78000,
-   "title": "QA Tester: Test Real Apps, Flexible Hours",
-   "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-5958948292?utm_source=api"
   },
   {
    "company": "Guidehouse",

@@ -6,16 +6,15 @@
  "company": "Sharp Point Hr Consulting",
  "company_slug": "sharp-point-hr-consulting",
  "concerns": [
-  "Asks for 4+ years — you have about 2.5",
-  "Office outside Mumbai — relocation within India"
+  "Asks for 4+ years — you have about 2.5"
  ],
  "contacts_count": 0,
- "content_hash": "3d536695514f",
+ "content_hash": "6a2ff501009a",
  "date_quality": "exact",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-12-24T16:25:07Z",
- "fit": 65,
+ "fit": 68,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -23,6 +22,7 @@
  "include_reason": "QA / test engineer title",
  "india": {
   "cities": [
+   "Mumbai",
    "Pune"
   ],
   "company": "yes",
@@ -31,8 +31,8 @@
   "visa": false
  },
  "kind": "qa-engineer",
- "last_verified": "2026-12-25T21:33:11Z",
- "location": "Pune, Nashik, Ahmednagar, Ratnagiri, Satara, Sangli, India",
+ "last_verified": "2026-12-26T01:39:49Z",
+ "location": "Pune, Nashik, Ahmednagar, Thane, Ratnagiri, Sangli, India",
  "logo": null,
  "needs_review": false,
  "official": false,
@@ -46,7 +46,7 @@
   "applies_india": true,
   "basis": "listed",
   "currency": "INR",
-  "fx_at": "Fri, 25 Dec 2026 00:02:31 +0000",
+  "fx_at": "Sat, 26 Dec 2026 00:02:31 +0000",
   "fx_rate": 1.0,
   "inr_max": 900000,
   "inr_min": 300000,
@@ -58,13 +58,13 @@
   "source_name": "Shine.com",
   "source_url": "https://www.shine.com/jobs/test-engineer-fat-ifat-cfat/sharp-point-hr-consulting/20436302",
   "state": "verified",
-  "verified_at": "2026-12-25T21:33:11Z"
+  "verified_at": "2026-12-26T01:39:49Z"
  },
  "scores": {
   "ai": 58,
   "comp": 100,
   "company": 66,
-  "location": 78,
+  "location": 100,
   "seniority": 72,
   "skill": 43
  },
@@ -78,7 +78,7 @@
    "kind": "board",
    "name": "Shine.com",
    "posted_at": "2026-12-24T10:53:22Z",
-   "seen_at": "2026-12-25T21:33:11Z",
+   "seen_at": "2026-12-26T01:39:49Z",
    "url": "https://www.shine.com/jobs/test-engineer-fat-ifat-cfat/sharp-point-hr-consulting/20436302"
   }
  ],

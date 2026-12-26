@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-26T01:39:49Z",
+  "evidence": [
+   {
+    "detail": "QA Engineer — Hyderabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-engineer/aria-technologies/20442056",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-26T01:39:49Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "b708a37584",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Aria Technologies",
+ "slug": "aria-technologies",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

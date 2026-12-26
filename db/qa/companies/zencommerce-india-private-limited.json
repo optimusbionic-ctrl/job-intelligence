@@ -1,0 +1,30 @@
+{
+ "category": "Product / SaaS",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-26T01:39:49Z",
+  "evidence": [
+   {
+    "detail": "Junior Software Tester — Navi Mumbai, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/junior-software-tester/zencommerce-india-private-limited/20404110",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-26T01:39:49Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "a43797c843",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Zencommerce India Private Limited",
+ "slug": "zencommerce-india-private-limited",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}
