@@ -11,7 +11,7 @@
   "Pay not disclosed — ask for the range early"
  ],
  "contacts_count": 0,
- "content_hash": "9aa0c11f1d3f",
+ "content_hash": "e3a5469ec46c",
  "date_quality": "exact",
  "deadline": "2027-02-24T03:04:56Z",
  "employment": "full-time",
@@ -23,15 +23,17 @@
  "id": "b613521cb0cd03",
  "include_reason": "Automation-heavy QA (SDET)",
  "india": {
-  "cities": [],
+  "cities": [
+   "Bengaluru"
+  ],
   "company": "yes",
   "reason": "Location lists India",
   "status": "confirmed",
   "visa": false
  },
  "kind": "automation",
- "last_verified": "2026-12-26T15:16:37Z",
- "location": "India",
+ "last_verified": "2026-12-26T19:39:14Z",
+ "location": "Bengaluru (India)",
  "logo": null,
  "needs_review": false,
  "official": true,
@@ -64,7 +66,7 @@
   "skill": 49
  },
  "seniority": "unspecified",
- "snippet": "About the role\n We're looking for a Senior SDET to own test automation across our platform, connectors and internal tools. You'll work with product and engineering to set the test strategy, build reliable automation and help us release with confidence.\n What you'll do\n\n• Define and own test strategy and end-to-end test plans.\n\n• Build and maintain automation suites using Playwright or Selenium.\n\n• Test APIs and third",
+ "snippet": "About the role\nWe're looking for a Senior SDET to own test automation across our platform, connectors and internal tools. You'll work with product and engineering to set the test strategy, build reliable automation and help us release with confidence.\n\nWhat you'll do\n\n - Define and own test strategy and end-to-end test plans.\n\n - Build and maintain automation suites using Playwright or Selenium.\n\n - Test APIs and thi",
  "source_primary": "Refold AI careers (Ashby)",
  "sources": [
   {
@@ -73,7 +75,7 @@
    "kind": "ats",
    "name": "Refold AI careers (Ashby)",
    "posted_at": "2026-12-24T06:03:52Z",
-   "seen_at": "2026-12-26T15:16:37Z",
+   "seen_at": "2026-12-26T19:39:14Z",
    "url": "https://jobs.ashbyhq.com/refoldai/2db31504-41c3-49dd-9749-e0633fb63152"
   },
   {
@@ -82,7 +84,7 @@
    "kind": "board",
    "name": "Himalayas",
    "posted_at": "2026-12-26T03:04:56Z",
-   "seen_at": "2026-12-26T15:16:37Z",
+   "seen_at": "2026-12-26T19:39:14Z",
    "url": "https://himalayas.app/companies/refold-ai/jobs/sdet-automation?utm_source=api"
   }
  ],
