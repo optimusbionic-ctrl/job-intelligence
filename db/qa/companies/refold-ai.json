@@ -1,0 +1,102 @@
+{
+ "ats": {
+  "slug": "refoldai",
+  "type": "ashby"
+ },
+ "category": "Product / SaaS",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": {
+   "apac": 0,
+   "countries": [
+    "India",
+    "United States",
+    "Argentina",
+    "Brazil"
+   ],
+   "india": 10,
+   "india_samples": [
+    {
+     "location": "Bengaluru",
+     "title": "Customer Success Engineer",
+     "url": "https://jobs.ashbyhq.com/refoldai/ca9f4efa-d19e-4c8c-9084-bc72965a81cd"
+    },
+    {
+     "location": "Bengaluru",
+     "title": "Forward Deployed Engineer",
+     "url": "https://jobs.ashbyhq.com/refoldai/c37ea990-850c-4cc2-a4fb-d3066f08d952"
+    },
+    {
+     "location": "Bengaluru",
+     "title": "Head of Engineering",
+     "url": "https://jobs.ashbyhq.com/refoldai/fb50560d-8cde-4221-acab-bbf585a01006"
+    },
+    {
+     "location": "Bengaluru",
+     "title": "Product Manager (B2B)",
+     "url": "https://jobs.ashbyhq.com/refoldai/3b92617e-1f22-4f3c-9a33-d283da49ccc1"
+    }
+   ],
+   "open_samples": [],
+   "remote": 14,
+   "restricted_remote": 4,
+   "restricted_samples": [
+    {
+     "location": "United States • East Coast",
+     "title": "Account Executive",
+     "url": "https://jobs.ashbyhq.com/refoldai/6361f632-5c6a-4297-9fba-304688c28f50"
+    },
+    {
+     "location": "San Francisco",
+     "title": "Business Development Representative",
+     "url": "https://jobs.ashbyhq.com/refoldai/e791af0d-3337-479a-9321-cfd2a90a6c8e"
+    },
+    {
+     "location": "Brazil • Argentina",
+     "title": "Customer Success Engineer",
+     "url": "https://jobs.ashbyhq.com/refoldai/4dda9544-ee7e-44ea-8373-ee6d936ebcd1"
+    },
+    {
+     "location": "San Francisco",
+     "title": "Senior Solutions Engineer",
+     "url": "https://jobs.ashbyhq.com/refoldai/1a50960e-5655-4c77-b17d-4478513e3cca"
+    }
+   ],
+   "slug": "refoldai",
+   "total": 14,
+   "type": "ashby",
+   "url": "https://jobs.ashbyhq.com/refoldai",
+   "worldwide": 0
+  },
+  "changed_at": "2026-12-26T15:16:37Z",
+  "evidence": [
+   {
+    "detail": "Customer Success Engineer (Bengaluru); Forward Deployed Engineer (Bengaluru); Head of Engineering (Bengaluru)",
+    "kind": "board",
+    "label": "10 of 14 open roles are located in India",
+    "url": "https://jobs.ashbyhq.com/refoldai",
+    "weight": 5
+   },
+   {
+    "detail": "SDET - Automation — India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://jobs.ashbyhq.com/refoldai/2db31504-41c3-49dd-9749-e0633fb63152",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-26T15:16:37Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "17504a7e6d",
+  "summary": "10 of 14 open roles are located in India.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Refold AI",
+ "slug": "refold-ai",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}
