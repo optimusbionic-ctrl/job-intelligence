@@ -224,7 +224,7 @@
    "ats": null
   },
   "bmcoder": {
-   "at": "2026-12-11T11:50:43Z",
+   "at": "2026-12-27T21:23:01Z",
    "ats": null
   },
   "bootupnexware": {
@@ -439,6 +439,10 @@
    "at": "2026-12-10T05:43:11Z",
    "ats": null
   },
+  "diraahrservices": {
+   "at": "2026-12-27T21:23:01Z",
+   "ats": null
+  },
   "diraahrserviceshiringforclientcompanies": {
    "at": "2026-12-17T16:56:27Z",
    "ats": null
@@ -589,6 +593,10 @@
   },
   "fortanix": {
    "at": "2026-12-25T08:53:51Z",
+   "ats": null
+  },
+  "fortune4": {
+   "at": "2026-12-27T21:23:01Z",
    "ats": null
   },
   "fountane": {
@@ -1693,10 +1701,10 @@
   }
  },
  "counts": {
-  "closed": 2,
-  "keep": 66,
-  "live": 267,
-  "stale": 150
+  "closed": 10,
+  "keep": 69,
+  "live": 243,
+  "stale": 161
  },
- "updated_at": "2026-12-27T17:00:55Z"
+ "updated_at": "2026-12-27T21:25:18Z"
 }
