@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-27T16:58:32Z",
+  "evidence": [
+   {
+    "detail": "QA Test Engineer — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-test-engineer/ng-global-it-services-india-private-limited/20475378",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-27T16:58:32Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "8adb1a98df",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "NG GLOBAL (IT) SERVICES INDIA PRIVATE LIMITED",
+ "slug": "ng-global-it-services-india-private-limited",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

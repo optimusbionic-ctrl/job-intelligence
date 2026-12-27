@@ -1,0 +1,30 @@
+{
+ "category": "Product / SaaS",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-27T16:58:32Z",
+  "evidence": [
+   {
+    "detail": "QA Engineer (Solidworks PDM) — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-engineer-solidworks-pdm/solidworks/20474916",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-27T16:58:32Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "95f2fc1ef6",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "SolidWorks",
+ "slug": "solidworks",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}

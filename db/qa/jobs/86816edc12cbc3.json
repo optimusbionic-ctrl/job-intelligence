@@ -1,29 +1,30 @@
 {
  "apply_url": null,
- "board_apply": "https://jobs.workable.com/view/aZ4dPr8At8w2imyGaRw8eh/quality-engineering-(contract---1-month)-in-bengaluru-at-side",
- "category": "Game studio",
+ "board_apply": "https://www.shine.com/jobs/quality-engineering-contract-1-month/side/20470980",
+ "category": "Other",
  "comp_potential": "unknown",
- "company": "Side",
+ "company": "SIDE",
  "company_slug": "side",
  "concerns": [
   "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
-  "Also asks for: API testing, Programming, Localization",
+  "Also asks for: API testing, Programming",
   "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
-  "Contract role"
+  "Contract role",
+  "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "8dc70956754a",
+ "content_hash": "a96b49173fe4",
  "date_quality": "exact",
  "deadline": null,
  "employment": "contract",
  "first_seen": "2026-10-19T13:24:59Z",
- "fit": 69,
+ "fit": 62,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
  "id": "86816edc12cbc3",
- "include_reason": "Game QA with test automation",
+ "include_reason": "Automation-heavy QA (SDET)",
  "india": {
   "cities": [
    "Bengaluru"
@@ -33,83 +34,69 @@
   "status": "confirmed",
   "visa": false
  },
- "kind": "game-automation",
- "last_verified": "2026-10-29T15:09:55Z",
- "location": "Bengaluru, Karnataka, India",
+ "kind": "automation",
+ "last_verified": "2026-12-27T16:58:32Z",
+ "location": "Bangalore, India",
  "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/302673/logo",
  "needs_review": false,
  "official": false,
  "posted_at": "2026-10-15T12:51:06Z",
- "repost": false,
- "requirements": [
-  "Proven experience of 2 to 4 years as an SDET, Automation Engineer, QA Engineer or Quality Engineer within a software engineering environment.",
-  "Strong experience developing and maintaining automation frameworks .",
-  "Hands-on programming expertise in C#, Java, and/or Python .",
-  "Solid understanding of backend testing, API testing, and client-server architectures .",
-  "Experience integrating automated testing into CI/CD pipelines .",
-  "Hands-on experience with mobile application testing and automation .",
-  "Strong scripting and coding capabilities with a developer mindset."
- ],
- "responsibilities": [
-  "Design, develop, and maintain robust automation frameworks for web, mobile, API, and backend testing.",
-  "Build scalable automated test solutions integrated into CI/CD pipelines.",
-  "Collaborate closely with software engineers, product teams, and QA teams to identify quality risks early in the development lifecycle.",
-  "Develop automated test scripts and reusable testing components using modern programming languages.",
-  "Validate backend services, APIs, client-server interactions, and distributed systems.",
-  "Improve test coverage, execution efficiency, and release confidence through automation best practices.",
-  "Investigate, troubleshoot, and resolve complex quality issues across multiple platforms."
- ],
+ "repost": true,
+ "requirements": [],
+ "responsibilities": [],
  "salary": {
   "state": "unavailable"
  },
  "scores": {
-  "ai": 74,
+  "ai": 58,
   "comp": 60,
-  "company": 96,
+  "company": 66,
   "location": 60,
-  "seniority": 84,
-  "skill": 51
+  "seniority": 100,
+  "skill": 38
  },
  "seniority": "unspecified",
- "snippet": "PS:- This is a 1-month contract position with a work-from-office requirement in Bangalore. Please apply only if you are willing and able to meet both conditions.\n\n At Side , we help bring some of the world's most exciting games to life. As a global video game development and services partner, we work with leading studios and publishers across the gaming industry, supporting the creation, quality, and delivery of next",
- "source_primary": "Workable job marketplace",
+ "snippet": "Experience: 2 to 6 Yrs\nSkills: automation frameworks, API testing, Java, Python, Cypress, Selenium, JUnit, NUnit, backend testing, CI CD pipelines, automated test scripts, reusable testing components, Playwright, Postman, REST APIs\n(Summary from the Shine.com listing; open the posting for the full description.)",
+ "source_primary": "Shine.com",
  "sources": [
+  {
+   "id": "shine",
+   "job_id": "20470980",
+   "kind": "board",
+   "name": "Shine.com",
+   "posted_at": "2026-12-27T13:12:24Z",
+   "seen_at": "2026-12-27T16:58:32Z",
+   "url": "https://www.shine.com/jobs/quality-engineering-contract-1-month/side/20470980"
+  },
   {
    "id": "workable",
    "job_id": "50d9a0ba-1a6b-4d01-a556-e95ed60c4e5e",
    "kind": "board",
    "name": "Workable job marketplace",
    "posted_at": "2026-10-15T12:51:06Z",
-   "seen_at": "2026-10-29T15:09:55Z",
+   "seen_at": "2026-12-27T16:58:32Z",
    "url": "https://jobs.workable.com/view/aZ4dPr8At8w2imyGaRw8eh/quality-engineering-(contract---1-month)-in-bengaluru-at-side"
   }
  ],
- "specializations": [
-  "Mobile apps",
-  "Unity / Unreal"
- ],
+ "specializations": [],
  "status": "active",
- "tier": 1,
+ "tier": 3,
  "title": "Quality Engineering (Contract - 1 month)",
  "tools": [
-  "Stress / load testing",
   "Test cases & scenarios",
   "API testing",
   "Test automation",
-  "Programming",
-  "Agile / Scrum",
-  "Localization"
+  "Programming"
  ],
- "track": "game",
- "updated_at": null,
- "url": "https://jobs.workable.com/view/aZ4dPr8At8w2imyGaRw8eh/quality-engineering-(contract---1-month)-in-bengaluru-at-side",
+ "track": "software",
+ "updated_at": "2026-12-27T13:12:24Z",
+ "url": "https://www.shine.com/jobs/quality-engineering-contract-1-month/side/20470980",
  "why": [
-  "Already on your resume: Stress / load testing, Test cases & scenarios",
-  "Platforms you test on: Mobile apps",
-  "Game studio company",
+  "Already on your resume: Test cases & scenarios",
+  "Asks for 2–6 years — you have about 2.5",
   "Location lists India"
  ],
  "work_mode": "onsite",
- "years_max": 4,
- "years_min": null
+ "years_max": 6,
+ "years_min": 2
 }

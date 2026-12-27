@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-27T16:58:32Z",
+  "evidence": [
+   {
+    "detail": "QA Engineer — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-engineer/sevaheycom/20474032",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-27T16:58:32Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "b4101baebc",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "sevahey.com",
+ "slug": "sevahey-com",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
