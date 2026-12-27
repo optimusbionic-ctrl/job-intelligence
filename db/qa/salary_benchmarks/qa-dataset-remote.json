@@ -2,12 +2,12 @@
  "avg": 5577079,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8644472,
+ "high": 8830375,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 5112322,
+ "low": 2974442,
  "market": "Remote (global)",
- "n": 17,
+ "n": 19,
  "retrieved_at": "2026-12-27",
  "samples": [
   {
@@ -36,6 +36,15 @@
    "min": 10800,
    "title": "Manual QA Engineer",
    "url": "https://himalayas.app/companies/aida-recruitment/jobs/manual-qa-engineer?utm_source=api"
+  },
+  {
+   "company": "ABN Innovations",
+   "currency": "USD",
+   "location": "India",
+   "max": 24000,
+   "min": 16000,
+   "title": "Quality Analyst with Akeneo",
+   "url": "https://himalayas.app/companies/abn-innovations/jobs/quality-analyst-with-akeneo?utm_source=api"
   },
   {
    "company": "Jobgether",
@@ -126,6 +135,15 @@
    "min": 70000,
    "title": "Manual Tester",
    "url": "https://himalayas.app/companies/guidehouse/jobs/manual-tester?utm_source=api"
+  },
+  {
+   "company": "Aretum",
+   "currency": "USD",
+   "location": "United States",
+   "max": 110000,
+   "min": 80000,
+   "title": "Junior Software QA Tester - Contingent",
+   "url": "https://himalayas.app/companies/aretum/jobs/junior-software-qa-tester-contingent?utm_source=api"
   },
   {
    "company": "SpaceCoast AV Consultants, LLC",
