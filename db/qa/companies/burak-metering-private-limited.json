@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-28T01:36:29Z",
+  "evidence": [
+   {
+    "detail": "Software QA Engineer — Thane, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-qa-engineer/burak-metering-private-limited/20476031",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-28T01:36:29Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "9f93d5515d",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "BURAK METERING PRIVATE LIMITED",
+ "slug": "burak-metering-private-limited",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

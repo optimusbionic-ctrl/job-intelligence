@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-28T01:36:29Z",
+  "evidence": [
+   {
+    "detail": "Quality Assurance Engineer — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/quality-assurance-engineer/baker-hughes/20476932",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-28T01:36:29Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "0d5bf47f8a",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Baker Hughes",
+ "slug": "baker-hughes",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

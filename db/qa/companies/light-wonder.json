@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-22T15:49:25Z",
+  "changed_at": "2026-12-28T01:36:29Z",
   "evidence": [
    {
-    "detail": "QA Engineer , Software — Bangalore, India",
+    "detail": "QA Engineer ,Software — Bangalore, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-engineer-software/light-wonder/20367591",
+    "url": "https://www.shine.com/jobs/qa-engineer-software/light-wonder/20476792",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-04T03:45:48Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "0a3fed3c59",
+  "sig": "a99bf1c26b",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

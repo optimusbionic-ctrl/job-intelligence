@@ -1,21 +1,22 @@
 {
  "apply_url": null,
- "board_apply": "https://www.shine.com/jobs/qa-engineer-software/light-wonder/20367591",
+ "board_apply": "https://www.shine.com/jobs/qa-engineer-software/light-wonder/20476792",
  "category": "Other",
  "comp_potential": "unknown",
  "company": "Light & Wonder",
  "company_slug": "light-wonder",
  "concerns": [
   "Office outside Mumbai — relocation within India",
-  "Pay not disclosed — ask for the range early"
+  "Pay not disclosed — ask for the range early",
+  "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "369a38ea8765",
+ "content_hash": "67308a25c96d",
  "date_quality": "exact",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-12-22T15:49:25Z",
- "fit": 64,
+ "fit": 68,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -31,16 +32,14 @@
   "visa": false
  },
  "kind": "qa-engineer",
- "last_verified": "2026-12-22T15:49:25Z",
+ "last_verified": "2026-12-28T01:36:29Z",
  "location": "Bangalore, India",
  "logo": null,
  "needs_review": false,
  "official": false,
  "posted_at": "2026-12-20T01:26:44Z",
- "repost": false,
- "requirements": [
-  "(Summary from the Shine.com listing; open the posting for the full description.)"
- ],
+ "repost": true,
+ "requirements": [],
  "responsibilities": [],
  "salary": {
   "state": "unavailable"
@@ -51,19 +50,28 @@
   "company": 66,
   "location": 60,
   "seniority": 100,
-  "skill": 43
+  "skill": 57
  },
  "seniority": "unspecified",
- "snippet": "Experience: 0 to 4 Yrs\nSkills: Communication Skills\n(Summary from the Shine.com listing; open the posting for the full description.)",
+ "snippet": "Experience: 0 to 4 Yrs\nSkills: quality standards, data privacy, Data acquisition, Content, software test plans, technology products, Test Results, Automated Scripts\n(Summary from the Shine.com listing; open the posting for the full description.)",
  "source_primary": "Shine.com",
  "sources": [
+  {
+   "id": "shine",
+   "job_id": "20476792",
+   "kind": "board",
+   "name": "Shine.com",
+   "posted_at": "2026-12-27T22:32:03Z",
+   "seen_at": "2026-12-28T01:36:29Z",
+   "url": "https://www.shine.com/jobs/qa-engineer-software/light-wonder/20476792"
+  },
   {
    "id": "shine",
    "job_id": "20367591",
    "kind": "board",
    "name": "Shine.com",
    "posted_at": "2026-12-21T09:26:03Z",
-   "seen_at": "2026-12-22T15:49:25Z",
+   "seen_at": "2026-12-28T01:36:29Z",
    "url": "https://www.shine.com/jobs/qa-engineer-software/light-wonder/20367591"
   },
   {
@@ -72,20 +80,23 @@
    "kind": "board",
    "name": "Shine.com",
    "posted_at": "2026-12-20T01:26:44Z",
-   "seen_at": "2026-12-22T15:49:25Z",
+   "seen_at": "2026-12-28T01:36:29Z",
    "url": "https://www.shine.com/jobs/associate-qa-engineer-software/light-wonder/20352101"
   }
  ],
  "specializations": [],
  "status": "active",
  "tier": 3,
- "title": "QA Engineer , Software",
- "tools": [],
+ "title": "QA Engineer ,Software",
+ "tools": [
+  "Test cases & scenarios"
+ ],
  "track": "software",
- "updated_at": null,
- "url": "https://www.shine.com/jobs/qa-engineer-software/light-wonder/20367591",
+ "updated_at": "2026-12-27T22:32:03Z",
+ "url": "https://www.shine.com/jobs/qa-engineer-software/light-wonder/20476792",
  "why": [
   "QA / test engineer role",
+  "Already on your resume: Test cases & scenarios",
   "Asks for 0–4 years — you have about 2.5",
   "Location lists India"
  ],

@@ -1,6 +1,6 @@
 {
- "apply_url": "https://apply.workable.com/keywords-intl1/jobs/view/5ED9F71BC6.md",
- "board_apply": null,
+ "apply_url": null,
+ "board_apply": "https://www.shine.com/jobs/video-game-tester-bengaluru/keywords-studios/20473382",
  "category": "Game services / QA",
  "comp_potential": "unknown",
  "company": "Keywords Studios",
@@ -9,15 +9,15 @@
   "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
   "Game services / QA company (client projects)",
-  "Full description not available from this source"
+  "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 1,
- "content_hash": "a7bc2c235b0e",
- "date_quality": "unknown",
+ "content_hash": "bccbfb0e35b1",
+ "date_quality": "exact",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-10-19T15:45:44Z",
- "fit": 78,
+ "fit": 79,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -33,71 +33,67 @@
   "visa": false
  },
  "kind": "game-tester",
- "last_verified": "2026-10-30T00:44:29Z",
- "location": "Bengaluru, India",
- "logo": null,
+ "last_verified": "2026-12-28T01:36:29Z",
+ "location": "Bangalore, India",
+ "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/239938/logo",
  "needs_review": false,
- "official": true,
- "posted_at": null,
- "repost": false,
+ "official": false,
+ "posted_at": "2026-12-10T13:25:44Z",
+ "repost": true,
  "requirements": [],
  "responsibilities": [],
  "salary": {
   "state": "unavailable"
  },
  "scores": {
-  "ai": 55,
+  "ai": 58,
   "comp": 60,
   "company": 96,
   "location": 60,
-  "seniority": 84,
-  "skill": 86
+  "seniority": 100,
+  "skill": 79
  },
  "seniority": "unspecified",
- "snippet": "",
- "source_primary": "Workable (via search index)",
+ "snippet": "Experience: 0 to 4 Yrs\nSkills: JIRA, Test cases, Quality assurance, Test plans, Issue tracking, Game design, Requirements documents, Functionality bugs, Information security policy, Process controls\n(Summary from the Shine.com listing; open the posting for the full description.)",
+ "source_primary": "Shine.com",
  "sources": [
   {
-   "id": "workable",
-   "job_id": "https://apply.workable.com/keywords-intl1/jobs/view/5ED9F71BC6.md",
-   "kind": "search",
-   "name": "Workable (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-10-30T00:44:29Z",
-   "url": "https://apply.workable.com/keywords-intl1/jobs/view/5ED9F71BC6.md"
+   "id": "shine",
+   "job_id": "20473382",
+   "kind": "board",
+   "name": "Shine.com",
+   "posted_at": "2026-12-27T16:22:06Z",
+   "seen_at": "2026-12-28T01:36:29Z",
+   "url": "https://www.shine.com/jobs/video-game-tester-bengaluru/keywords-studios/20473382"
   },
   {
    "id": "workable",
-   "job_id": "https://apply.workable.com/keywords-intl1/jobs/view/32B10AE4F9.md",
-   "kind": "search",
-   "name": "Workable (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-10-30T00:44:29Z",
-   "url": "https://apply.workable.com/keywords-intl1/jobs/view/32B10AE4F9.md"
-  },
-  {
-   "id": "web",
-   "job_id": "https://hitmarker.net/jobs/keywords-studios-video-game-tester-gurgaon-4500183",
-   "kind": "search",
-   "name": "Web (via search index)",
-   "posted_at": null,
-   "seen_at": "2026-10-30T00:44:29Z",
-   "url": "https://hitmarker.net/jobs/keywords-studios-video-game-tester-gurgaon-4500183"
+   "job_id": "d4e90b87-bb94-4fcf-bd7b-fa9f40a14e39",
+   "kind": "board",
+   "name": "Workable job marketplace",
+   "posted_at": "2026-12-10T13:25:44Z",
+   "seen_at": "2026-12-28T01:36:29Z",
+   "url": "https://jobs.workable.com/view/shTbjLZJmMmfgC8XBQkCG2/video-game-tester---gurgaon-in-gurgaon-at-keywords-studios"
   }
  ],
  "specializations": [],
- "status": "verified",
+ "status": "active",
  "tier": 2,
  "title": "Video Game Tester - Bengaluru",
- "tools": [],
+ "tools": [
+  "Test cases & scenarios",
+  "Jira"
+ ],
  "track": "game",
- "updated_at": null,
- "url": "https://apply.workable.com/keywords-intl1/jobs/view/5ED9F71BC6.md",
+ "updated_at": "2026-12-27T16:22:06Z",
+ "url": "https://www.shine.com/jobs/video-game-tester-bengaluru/keywords-studios/20473382",
  "why": [
   "Game tester role — matches your game QA work at Webmobril and Golden Horde",
+  "Already on your resume: Test cases & scenarios, Jira",
+  "Asks for 0–4 years — you have about 2.5",
   "Location lists India"
  ],
  "work_mode": "onsite",
- "years_max": null,
- "years_min": null
+ "years_max": 4,
+ "years_min": 0
 }
