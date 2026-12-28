@@ -1,0 +1,58 @@
+{
+ "ats": {
+  "slug": "scangroup",
+  "type": "greenhouse"
+ },
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": {
+   "apac": 0,
+   "countries": [
+    "Kenya",
+    "Ghana"
+   ],
+   "india": 0,
+   "india_samples": [],
+   "open_samples": [],
+   "remote": 0,
+   "restricted_remote": 0,
+   "restricted_samples": [],
+   "slug": "scangroup",
+   "total": 16,
+   "type": "greenhouse",
+   "url": "https://boards.greenhouse.io/scangroup",
+   "worldwide": 0
+  },
+  "changed_at": "2026-12-28T08:50:15Z",
+  "evidence": [
+   {
+    "detail": "Associate - Quality Assurance — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/associate-quality-assurance/scan-group/20482061",
+    "weight": 5
+   },
+   {
+    "detail": "None are located in India or open worldwide",
+    "kind": "board",
+    "label": "All 16 open roles are in Kenya and Ghana",
+    "url": "https://boards.greenhouse.io/scangroup",
+    "weight": -3
+   }
+  ],
+  "first_checked_at": "2026-12-28T08:50:15Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "dda2cfdee8",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "SCAN GROUP",
+ "slug": "scan-group",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

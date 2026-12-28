@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-28T08:52:49Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphics Designer / Video Editor — Panchkula, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphics-designer-video-editor/vibcare-pharma/20476713",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-28T08:52:49Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "57cd4548f6",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Vibcare Pharma",
+ "slug": "vibcare-pharma",
+ "tier": 3
+}
