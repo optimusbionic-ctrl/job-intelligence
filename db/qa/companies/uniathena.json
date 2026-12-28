@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-10T05:43:11Z",
+  "changed_at": "2026-12-28T19:59:42Z",
   "evidence": [
    {
-    "detail": "Junior Software Test Engineer — Mumbai City, India",
+    "detail": "Junior Software Test Engineer — Pune, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/junior-software-test-engineer/uniathena/20204676",
+    "url": "https://www.shine.com/jobs/junior-software-test-engineer/uniathena/20479488",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-10T05:43:11Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "bbb66651cc",
+  "sig": "a8516aa5fa",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

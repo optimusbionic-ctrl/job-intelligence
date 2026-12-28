@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-28T19:59:42Z",
+  "evidence": [
+   {
+    "detail": "Software QA Tester (Coimbatore) — Coimbatore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-qa-tester-coimbatore/quenoxa-global-technologies/20486423",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-28T19:59:42Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "e04d87171f",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Quenoxa Global Technologies",
+ "slug": "quenoxa-global-technologies",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

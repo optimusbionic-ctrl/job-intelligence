@@ -2,12 +2,12 @@
  "avg": 5579855,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8834771,
+ "high": 8648775,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 2975923,
+ "low": 1859952,
  "market": "Remote (global)",
- "n": 19,
+ "n": 13,
  "retrieved_at": "2026-12-28",
  "samples": [
   {
@@ -47,15 +47,6 @@
    "url": "https://himalayas.app/companies/abn-innovations/jobs/quality-analyst-with-akeneo?utm_source=api"
   },
   {
-   "company": "Jobgether",
-   "currency": "USD",
-   "location": "US",
-   "max": 33500,
-   "min": 30500,
-   "title": "Release of Information Quality Assurance Review Specialist I",
-   "url": "https://jobs.lever.co/jobgether/7714fbfb-b5e3-4e27-a1d3-76e863a565b5"
-  },
-  {
    "company": "Integrity Management Services, Inc.",
    "currency": "USD",
    "location": "United States",
@@ -72,15 +63,6 @@
    "min": 52000,
    "title": "59770 - QA Tester Normal",
    "url": "https://himalayas.app/companies/altia/jobs/59770-qa-tester-normal?utm_source=api"
-  },
-  {
-   "company": "PRC-Saltillo",
-   "currency": "USD",
-   "location": "United States",
-   "max": 62000,
-   "min": 50000,
-   "title": "Technical Tester",
-   "url": "https://himalayas.app/companies/prc-saltillo/jobs/technical-tester?utm_source=api"
   },
   {
    "company": "Mercor",
@@ -101,15 +83,6 @@
    "url": "https://himalayas.app/companies/lavendo/jobs/qa-tester-data-privacy-platform-dc?utm_source=api"
   },
   {
-   "company": "Jobgether",
-   "currency": "USD",
-   "location": "US",
-   "max": 84000,
-   "min": 50000,
-   "title": "Financial Crimes Quality Assurance (QA) Analyst II",
-   "url": "https://jobs.lever.co/jobgether/7378bc57-3814-4657-82b2-d1a13a05dff5"
-  },
-  {
    "company": "Alimentiv",
    "currency": "CAD",
    "location": "Canada",
@@ -119,15 +92,6 @@
    "url": "https://jobicy.com/jobs/170722-quality-assurance-specialist-2"
   },
   {
-   "company": "General Dynamics Information Technology",
-   "currency": "USD",
-   "location": "United States",
-   "max": 87400,
-   "min": 65499,
-   "title": "Oracle Health IT Quality Assurance Tester",
-   "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/oracle-health-it-quality-assurance-tester?utm_source=api"
-  },
-  {
    "company": "Guidehouse",
    "currency": "USD",
    "location": "United States",
@@ -135,15 +99,6 @@
    "min": 70000,
    "title": "Manual Tester",
    "url": "https://himalayas.app/companies/guidehouse/jobs/manual-tester?utm_source=api"
-  },
-  {
-   "company": "Aretum",
-   "currency": "USD",
-   "location": "United States",
-   "max": 110000,
-   "min": 80000,
-   "title": "Junior Software QA Tester - Contingent",
-   "url": "https://himalayas.app/companies/aretum/jobs/junior-software-qa-tester-contingent?utm_source=api"
   },
   {
    "company": "SpaceCoast AV Consultants, LLC",
@@ -162,15 +117,6 @@
    "min": 85000,
    "title": "Software Tester",
    "url": "https://himalayas.app/companies/trinzic/jobs/software-tester?utm_source=api"
-  },
-  {
-   "company": "Cherokee Federal",
-   "currency": "USD",
-   "location": "United States",
-   "max": 120000,
-   "min": 110000,
-   "title": "Salesforce Quality Assurance Tester",
-   "url": "https://himalayas.app/companies/cherokeefederal/jobs/salesforce-quality-assurance-tester?utm_source=api"
   },
   {
    "company": "OpenDataJobs",

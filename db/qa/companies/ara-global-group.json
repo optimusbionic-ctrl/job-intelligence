@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-28T19:59:42Z",
+  "evidence": [
+   {
+    "detail": "QA Tester — Delhi, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-tester/ara-global-group/20485847",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-28T19:59:42Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "0c1cf47fef",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "ARA Global Group",
+ "slug": "ara-global-group",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

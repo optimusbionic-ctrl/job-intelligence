@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-28T20:03:47Z",
+  "evidence": [
+   {
+    "detail": "Senior Graphic and Motion designer — Hyderabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-graphic-and-motion-designer/cittaai/20486757",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-28T20:03:47Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "b19730161d",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "CittaAI",
+ "slug": "cittaai",
+ "tier": 3
+}

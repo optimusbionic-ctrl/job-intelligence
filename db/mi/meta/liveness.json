@@ -746,7 +746,7 @@
    "ats": null
   },
   "rapido": {
-   "at": "2026-12-13T09:39:26Z",
+   "at": "2026-12-28T20:03:47Z",
    "ats": null
   },
   "realatte": {
@@ -958,6 +958,10 @@
    "at": "2026-12-23T08:43:53Z",
    "ats": null
   },
+  "trinexsolutions": {
+   "at": "2026-12-28T20:03:47Z",
+   "ats": null
+  },
   "ungrammary": {
    "at": "2026-12-04T08:51:35Z",
    "ats": null
@@ -1047,9 +1051,10 @@
   }
  },
  "counts": {
-  "keep": 30,
-  "live": 102,
-  "stale": 141
+  "closed": 1,
+  "keep": 5,
+  "live": 124,
+  "stale": 145
  },
- "updated_at": "2026-12-28T08:54:30Z"
+ "updated_at": "2026-12-28T20:05:55Z"
 }

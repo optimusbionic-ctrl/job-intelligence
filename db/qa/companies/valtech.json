@@ -42,14 +42,9 @@
     }
    ],
    "open_samples": [],
-   "remote": 42,
-   "restricted_remote": 32,
+   "remote": 41,
+   "restricted_remote": 31,
    "restricted_samples": [
-    {
-     "location": "Brazil - Remote",
-     "title": " CRM & Marketing Automation Consultant (Temporária)",
-     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5015276101"
-    },
     {
      "location": "Canada - Remote",
      "title": "AI Strategist",
@@ -64,20 +59,25 @@
      "location": "Brazil - Remote",
      "title": "Business Analyst Senior",
      "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5088031101"
+    },
+    {
+     "location": "United States - Remote",
+     "title": "Client Partner (IMDA) - Grand Rapids",
+     "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5021067101"
     }
    ],
    "slug": "valtech",
-   "total": 129,
+   "total": 126,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/valtech",
    "worldwide": 0
   },
-  "changed_at": "2026-12-28T08:50:15Z",
+  "changed_at": "2026-12-28T19:59:42Z",
   "evidence": [
    {
     "detail": " Akeneo PIM & SFCC L2 Support (Bengaluru); AEM - Developer / Senior Developer (Bengaluru); AI Tech Lead (Bengaluru)",
     "kind": "board",
-    "label": "30 of 129 open roles are located in India",
+    "label": "30 of 126 open roles are located in India",
     "url": "https://boards.greenhouse.io/valtech",
     "weight": 5
    },
@@ -92,8 +92,8 @@
   "first_checked_at": "2026-11-13T15:44:28Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "206dc3adc5",
-  "summary": "30 of 129 open roles are located in India.",
+  "sig": "f7fc655888",
+  "summary": "30 of 126 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,

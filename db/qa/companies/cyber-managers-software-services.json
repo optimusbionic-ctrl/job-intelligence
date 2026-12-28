@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-28T19:59:42Z",
+  "evidence": [
+   {
+    "detail": "Functional Test Engineer | Mahape| LOS Experience (Navi Mumbai) — Navi Mumbai, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/functional-test-engineer-mahape-los-experience-navi-mumbai/cyber-managers-software-services/20495631",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-28T19:59:42Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "c5ecf4a5e5",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Cyber Managers Software Services",
+ "slug": "cyber-managers-software-services",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

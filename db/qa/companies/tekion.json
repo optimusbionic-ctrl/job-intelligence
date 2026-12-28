@@ -19,7 +19,7 @@
     "India",
     "Canada"
    ],
-   "india": 20,
+   "india": 19,
    "india_samples": [
     {
      "location": "Bangalore HQ",
@@ -43,8 +43,8 @@
     }
    ],
    "open_samples": [],
-   "remote": 17,
-   "restricted_remote": 17,
+   "remote": 16,
+   "restricted_remote": 16,
    "restricted_samples": [
     {
      "location": "Virtual - United States",
@@ -68,17 +68,17 @@
     }
    ],
    "slug": "tekion",
-   "total": 45,
+   "total": 43,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/tekion",
    "worldwide": 0
   },
-  "changed_at": "2026-12-22T07:54:39Z",
+  "changed_at": "2026-12-28T19:59:42Z",
   "evidence": [
    {
     "detail": "Architect, Software Engineering - Frontend - Integration  (Bangalore HQ); Associate Architect Fullstack (Bangalore HQ • Chennai Regional Office); Associate Principal Graphic Designer (Bangalore HQ)",
     "kind": "board",
-    "label": "20 of 45 open roles are located in India",
+    "label": "19 of 43 open roles are located in India",
     "url": "https://jobs.ashbyhq.com/tekion",
     "weight": 5
    },
@@ -93,8 +93,8 @@
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "59cb14acae",
-  "summary": "20 of 45 open roles are located in India.",
+  "sig": "635cde4ad9",
+  "summary": "19 of 43 open roles are located in India.",
   "verdict": "yes"
  },
  "name": "Tekion",

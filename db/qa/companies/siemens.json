@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-28T19:59:42Z",
+  "evidence": [
+   {
+    "detail": "SW QA Engineer Nastran — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/sw-qa-engineer-nastran/siemens/20479593",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-28T19:59:42Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "fa17890740",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Siemens",
+ "slug": "siemens",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

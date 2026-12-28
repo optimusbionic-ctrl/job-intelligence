@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-28T19:59:42Z",
+  "evidence": [
+   {
+    "detail": "QA Engineer — Hosur, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-engineer/gwc-dataai/20484855",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-28T19:59:42Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "652425cefc",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "GWC Data.ai",
+ "slug": "gwc-data-ai",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

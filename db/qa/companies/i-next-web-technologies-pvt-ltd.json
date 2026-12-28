@@ -1,0 +1,30 @@
+{
+ "category": "Product / SaaS",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-28T19:59:42Z",
+  "evidence": [
+   {
+    "detail": "QA Manual Tester(1 to 2 yrs) — Chandigarh, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-manual-tester1-to-2-yrs/i-next-web-technologies-pvt-ltd/20488669",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-28T19:59:42Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "b345b44897",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "i-Next Web Technologies Pvt Ltd",
+ "slug": "i-next-web-technologies-pvt-ltd",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}

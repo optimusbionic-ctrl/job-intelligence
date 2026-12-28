@@ -1,21 +1,23 @@
 {
  "apply_url": null,
- "board_apply": "https://www.shine.com/jobs/junior-software-test-engineer/uniathena/20204676",
+ "board_apply": "https://www.shine.com/jobs/junior-software-test-engineer/uniathena/20479488",
  "category": "Other",
- "comp_potential": "unknown",
+ "comp_potential": "listed",
  "company": "UniAthena",
  "company_slug": "uniathena",
  "concerns": [
+  "Also asks for: SQL / databases",
   "Entry-level role — pay may be at the lower end",
-  "Pay not disclosed — ask for the range early"
+  "Office outside Mumbai — relocation within India",
+  "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "2d402c02a09a",
+ "content_hash": "c973c0ec0261",
  "date_quality": "exact",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-12-10T05:43:11Z",
- "fit": 79,
+ "fit": 82,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -23,7 +25,7 @@
  "include_reason": "QA / test engineer title",
  "india": {
   "cities": [
-   "Mumbai"
+   "Pune"
   ],
   "company": "yes",
   "reason": "Location lists India",
@@ -31,38 +33,53 @@
   "visa": false
  },
  "kind": "qa-engineer",
- "last_verified": "2026-12-10T05:43:11Z",
- "location": "Mumbai City, India",
+ "last_verified": "2026-12-28T19:59:42Z",
+ "location": "Pune, India",
  "logo": null,
  "needs_review": false,
  "official": false,
- "posted_at": "2026-12-08T08:34:00Z",
- "repost": false,
+ "posted_at": "2026-12-28T06:13:26Z",
+ "repost": true,
  "requirements": [],
  "responsibilities": [],
  "salary": {
-  "state": "unavailable"
+  "applies_india": true,
+  "basis": "listed",
+  "currency": "INR",
+  "fx_at": "Mon, 28 Dec 2026 00:02:31 +0000",
+  "fx_rate": 1.0,
+  "inr_max": 400000,
+  "inr_min": 300000,
+  "max": 400000,
+  "min": 300000,
+  "note": "Listed in the posting",
+  "original_period": "annual",
+  "period": "annual",
+  "source_name": "Shine.com",
+  "source_url": "https://www.shine.com/jobs/junior-software-test-engineer/uniathena/20479488",
+  "state": "verified",
+  "verified_at": "2026-12-28T19:59:42Z"
  },
  "scores": {
-  "ai": 62,
-  "comp": 60,
+  "ai": 68,
+  "comp": 78,
   "company": 66,
-  "location": 100,
-  "seniority": 100,
-  "skill": 72
+  "location": 78,
+  "seniority": 94,
+  "skill": 89
  },
  "seniority": "junior",
- "snippet": "Experience: 0 to 4 Yrs\nSkills: SDLC, STLC, test case design, defect life cycle, web applications, browsers, software testing fundamentals, manual testing techniques, defect management processes, clientserver architecture\n(Summary from the Shine.com listing; open the posting for the full description.)",
+ "snippet": "Experience: 3 to 7 Yrs\nSkills: SDLC, STLC, defect life cycle, web applications, browsers, browser compatibility, databases, SQL, JIRA, software testing fundamentals, manual testing techniques, structured test case design, defect management processes, client server architecture, UI UX validation principles\n(Summary from the Shine.com listing; open the posting for the full description.)",
  "source_primary": "Shine.com",
  "sources": [
   {
    "id": "shine",
-   "job_id": "20204676",
+   "job_id": "20479488",
    "kind": "board",
    "name": "Shine.com",
-   "posted_at": "2026-12-08T08:34:00Z",
-   "seen_at": "2026-12-10T05:43:11Z",
-   "url": "https://www.shine.com/jobs/junior-software-test-engineer/uniathena/20204676"
+   "posted_at": "2026-12-28T06:13:26Z",
+   "seen_at": "2026-12-28T19:59:42Z",
+   "url": "https://www.shine.com/jobs/junior-software-test-engineer/uniathena/20479488"
   }
  ],
  "specializations": [
@@ -72,19 +89,23 @@
  "tier": 3,
  "title": "Junior Software Test Engineer",
  "tools": [
+  "Compatibility testing",
   "Test cases & scenarios",
-  "Bug reporting"
+  "Bug reporting",
+  "Jira",
+  "SQL / databases"
  ],
  "track": "software",
  "updated_at": null,
- "url": "https://www.shine.com/jobs/junior-software-test-engineer/uniathena/20204676",
+ "url": "https://www.shine.com/jobs/junior-software-test-engineer/uniathena/20479488",
  "why": [
   "QA / test engineer role",
-  "Already on your resume: Test cases & scenarios, Bug reporting",
-  "Asks for 0–4 years — you have about 2.5",
+  "Already on your resume: Compatibility testing, Test cases & scenarios, Bug reporting, Jira",
+  "Asks for 3+ years — you have about 2.5",
+  "Pay is listed in the posting",
   "Location lists India"
  ],
  "work_mode": "onsite",
- "years_max": 4,
- "years_min": 0
+ "years_max": 7,
+ "years_min": 3
 }

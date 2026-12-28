@@ -1,29 +1,29 @@
 {
- "category": "Other",
+ "category": "Product / SaaS",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-28T08:50:15Z",
+  "changed_at": "2026-12-28T19:59:42Z",
   "evidence": [
    {
-    "detail": "Mobile Tester - Mobile Testing, Appium — Hyderabad, India",
+    "detail": "QA Tester - QA Testing, Mobile APP Testing — All India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/mobile-tester-mobile-testing-appium/alphacom-systems-and-solutions-pvt-ltd/20319208",
+    "url": "https://www.shine.com/jobs/qa-tester-qa-testing-mobile-app-testing/alphacom-systems-and-solutions-pvt-ltd/20499552",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-23T04:43:53Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "9848903f65",
+  "sig": "5ca7bd036f",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
  "name": "Alphacom Systems and Solutions Pvt Ltd",
  "slug": "alphacom-systems-and-solutions-pvt-ltd",
- "tier": 3,
+ "tier": 1,
  "tracks": [
   "software"
  ]

@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-28T20:03:47Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphics Artist - 2026 — Ahmedabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphics-artist/factual/20493503",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-28T20:03:47Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "8f951d613f",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Factual",
+ "slug": "factual",
+ "tier": 3
+}

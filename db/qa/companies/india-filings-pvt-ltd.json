@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-28T19:59:42Z",
+  "evidence": [
+   {
+    "detail": "Walk-in | QA Tester - Experienced Only - Immediate — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/walk-in-qa-tester-experienced-only-immediate/india-filings-pvt-ltd/20486069",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-28T19:59:42Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "575577919c",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "India Filings Pvt Ltd",
+ "slug": "india-filings-pvt-ltd",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

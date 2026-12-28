@@ -1,0 +1,60 @@
+{
+ "ats": {
+  "slug": "kayzen",
+  "type": "greenhouse"
+ },
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": {
+   "apac": 0,
+   "countries": [
+    "United States",
+    "Germany",
+    "Netherlands",
+    "United Kingdom"
+   ],
+   "india": 0,
+   "india_samples": [],
+   "open_samples": [],
+   "remote": 6,
+   "restricted_remote": 0,
+   "restricted_samples": [],
+   "slug": "kayzen",
+   "total": 10,
+   "type": "greenhouse",
+   "url": "https://boards.greenhouse.io/kayzen",
+   "worldwide": 0
+  },
+  "changed_at": "2026-12-28T19:59:42Z",
+  "evidence": [
+   {
+    "detail": "Software Development Engineer in Test — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-development-engineer-in-test/kayzen/20481319",
+    "weight": 5
+   },
+   {
+    "detail": "None are located in India or open worldwide",
+    "kind": "board",
+    "label": "All 10 open roles are in United States, Germany, Netherlands and United Kingdom",
+    "url": "https://boards.greenhouse.io/kayzen",
+    "weight": -3
+   }
+  ],
+  "first_checked_at": "2026-12-28T19:59:42Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "a9aa7e759b",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Kayzen",
+ "slug": "kayzen",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
