@@ -2,12 +2,12 @@
  "avg": 5611521,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 7149967,
+ "high": 8884909,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
  "low": 2992811,
  "market": "Remote (global)",
- "n": 15,
+ "n": 17,
  "retrieved_at": "2026-12-29",
  "samples": [
   {
@@ -74,6 +74,15 @@
    "url": "https://himalayas.app/companies/altia/jobs/59770-qa-tester-normal?utm_source=api"
   },
   {
+   "company": "Altia",
+   "currency": "EUR",
+   "location": "Belgium",
+   "max": 53000,
+   "min": 53000,
+   "title": "60370 - Software Test Automation Engineer",
+   "url": "https://himalayas.app/companies/altia/jobs/60370-software-test-automation-engineer?utm_source=api"
+  },
+  {
    "company": "Mercor",
    "currency": "USD",
    "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
@@ -126,6 +135,15 @@
    "min": 85000,
    "title": "Software Tester",
    "url": "https://himalayas.app/companies/trinzic/jobs/software-tester?utm_source=api"
+  },
+  {
+   "company": "Oddball",
+   "currency": "USD",
+   "location": "USA",
+   "max": 120000,
+   "min": 90000,
+   "title": "QA/Test Engineer",
+   "url": "https://jobicy.com/jobs/172963-qa-test-engineer"
   },
   {
    "company": "Cherokee Federal",
