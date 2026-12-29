@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-29T02:55:10Z",
+  "evidence": [
+   {
+    "detail": "HSE & QA Technician — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/hse-qa-technician/eurofragance/20483028",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-29T02:55:10Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "6fc8297cf0",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Eurofragance",
+ "slug": "eurofragance",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

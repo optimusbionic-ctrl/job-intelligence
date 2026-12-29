@@ -1,21 +1,22 @@
 {
  "apply_url": null,
- "board_apply": "https://www.shine.com/jobs/manual-tester/programmates/20418733",
+ "board_apply": "https://www.shine.com/jobs/manual-tester/programmates/20477601",
  "category": "Other",
  "comp_potential": "unknown",
  "company": "Programmates",
  "company_slug": "programmates",
  "concerns": [
   "Office outside Mumbai — relocation within India",
-  "Pay not disclosed — ask for the range early"
+  "Pay not disclosed — ask for the range early",
+  "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "0e1aee738259",
+ "content_hash": "26c7d2c39a85",
  "date_quality": "exact",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-12-24T01:48:00Z",
- "fit": 69,
+ "fit": 73,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -29,16 +30,14 @@
   "visa": false
  },
  "kind": "manual-qa",
- "last_verified": "2026-12-24T01:48:00Z",
+ "last_verified": "2026-12-29T02:55:10Z",
  "location": "Jaipur, India",
  "logo": null,
  "needs_review": false,
  "official": false,
- "posted_at": "2026-12-23T16:25:24Z",
- "repost": false,
- "requirements": [
-  "(Summary from the Shine.com listing; open the posting for the full description.)"
- ],
+ "posted_at": "2026-12-28T00:57:09Z",
+ "repost": true,
+ "requirements": [],
  "responsibilities": [],
  "salary": {
   "state": "unavailable"
@@ -49,20 +48,20 @@
   "company": 66,
   "location": 80,
   "seniority": 100,
-  "skill": 50
+  "skill": 64
  },
  "seniority": "unspecified",
- "snippet": "Experience: 0 to 4 Yrs\nSkills: Agile, Data Analysis, Databases, Project Management, Software Engineering\n(Summary from the Shine.com listing; open the posting for the full description.)",
+ "snippet": "Experience: 0 to 4 Yrs\nSkills: Project Management, problem solving, Quality Assurance, Test cases, attention to detail, cross functional teams, organizational skills, Test plans\n(Summary from the Shine.com listing; open the posting for the full description.)",
  "source_primary": "Shine.com",
  "sources": [
   {
    "id": "shine",
-   "job_id": "20418733",
+   "job_id": "20477601",
    "kind": "board",
    "name": "Shine.com",
-   "posted_at": "2026-12-23T16:25:24Z",
-   "seen_at": "2026-12-24T01:48:00Z",
-   "url": "https://www.shine.com/jobs/manual-tester/programmates/20418733"
+   "posted_at": "2026-12-28T00:57:09Z",
+   "seen_at": "2026-12-29T02:55:10Z",
+   "url": "https://www.shine.com/jobs/manual-tester/programmates/20477601"
   }
  ],
  "specializations": [],
@@ -70,13 +69,14 @@
  "tier": 3,
  "title": "Manual Tester",
  "tools": [
-  "Agile / Scrum"
+  "Test cases & scenarios"
  ],
  "track": "software",
  "updated_at": null,
- "url": "https://www.shine.com/jobs/manual-tester/programmates/20418733",
+ "url": "https://www.shine.com/jobs/manual-tester/programmates/20477601",
  "why": [
   "Manual / functional QA — the core of your resume",
+  "Already on your resume: Test cases & scenarios",
   "Asks for 0–4 years — you have about 2.5",
   "Location lists India"
  ],

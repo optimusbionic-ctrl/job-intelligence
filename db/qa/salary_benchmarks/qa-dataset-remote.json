@@ -1,14 +1,14 @@
 {
- "avg": 5579855,
+ "avg": 5611521,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8648775,
+ "high": 7149967,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 1859952,
+ "low": 2992811,
  "market": "Remote (global)",
- "n": 13,
- "retrieved_at": "2026-12-28",
+ "n": 15,
+ "retrieved_at": "2026-12-29",
  "samples": [
   {
    "company": "Kwanii",
@@ -45,6 +45,15 @@
    "min": 16000,
    "title": "Quality Analyst with Akeneo",
    "url": "https://himalayas.app/companies/abn-innovations/jobs/quality-analyst-with-akeneo?utm_source=api"
+  },
+  {
+   "company": "Jobgether",
+   "currency": "USD",
+   "location": "US",
+   "max": 33500,
+   "min": 30500,
+   "title": "Release of Information Quality Assurance Review Specialist I",
+   "url": "https://jobs.lever.co/jobgether/7714fbfb-b5e3-4e27-a1d3-76e863a565b5"
   },
   {
    "company": "Integrity Management Services, Inc.",
@@ -92,13 +101,13 @@
    "url": "https://jobicy.com/jobs/170722-quality-assurance-specialist-2"
   },
   {
-   "company": "Guidehouse",
+   "company": "General Dynamics Information Technology",
    "currency": "USD",
    "location": "United States",
-   "max": 116000,
-   "min": 70000,
-   "title": "Manual Tester",
-   "url": "https://himalayas.app/companies/guidehouse/jobs/manual-tester?utm_source=api"
+   "max": 87400,
+   "min": 65499,
+   "title": "Oracle Health IT Quality Assurance Tester",
+   "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/oracle-health-it-quality-assurance-tester?utm_source=api"
   },
   {
    "company": "SpaceCoast AV Consultants, LLC",
@@ -117,6 +126,15 @@
    "min": 85000,
    "title": "Software Tester",
    "url": "https://himalayas.app/companies/trinzic/jobs/software-tester?utm_source=api"
+  },
+  {
+   "company": "Cherokee Federal",
+   "currency": "USD",
+   "location": "United States",
+   "max": 120000,
+   "min": 110000,
+   "title": "Salesforce Quality Assurance Tester",
+   "url": "https://himalayas.app/companies/cherokeefederal/jobs/salesforce-quality-assurance-tester?utm_source=api"
   },
   {
    "company": "OpenDataJobs",
