@@ -347,6 +347,10 @@
    "at": "2026-12-05T08:59:10Z",
    "ats": null
   },
+  "commit": {
+   "at": "2026-12-29T18:50:41Z",
+   "ats": null
+  },
   "confidential": {
    "at": "2026-12-04T17:53:06Z",
    "ats": null
@@ -552,7 +556,7 @@
    "ats": null
   },
   "esko": {
-   "at": "2026-12-14T16:19:09Z",
+   "at": "2026-12-29T18:50:41Z",
    "ats": null
   },
   "esolutions": {
@@ -644,7 +648,7 @@
    "ats": null
   },
   "fuelerate": {
-   "at": "2026-12-14T16:19:09Z",
+   "at": "2026-12-29T18:50:41Z",
    "ats": null
   },
   "fullpotentialsolutions": {
@@ -940,7 +944,7 @@
    "ats": null
   },
   "kolhapuroxygenandacetylene": {
-   "at": "2026-12-14T16:19:09Z",
+   "at": "2026-12-29T18:50:41Z",
    "ats": null
   },
   "kombatindia": {
@@ -1052,7 +1056,7 @@
    "ats": null
   },
   "neuiq": {
-   "at": "2026-12-14T16:19:09Z",
+   "at": "2026-12-29T18:50:41Z",
    "ats": null
   },
   "neuraflash": {
@@ -1825,9 +1829,10 @@
   }
  },
  "counts": {
-  "keep": 86,
-  "live": 278,
-  "stale": 150
+  "closed": 1,
+  "keep": 92,
+  "live": 249,
+  "stale": 176
  },
- "updated_at": "2026-12-29T10:48:06Z"
+ "updated_at": "2026-12-29T18:53:12Z"
 }

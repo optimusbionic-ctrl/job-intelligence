@@ -1,0 +1,84 @@
+{
+ "aliases": [
+  "Voodoo"
+ ],
+ "ats": {
+  "slug": "voodoo",
+  "type": "ashby"
+ },
+ "careers": "https://jobs.ashbyhq.com/voodoo",
+ "category": "Game studio",
+ "classification": "QA Intelligence registry (curated)",
+ "domain": "voodoo.io",
+ "facts_note": "Category from public company information; funding not verified",
+ "hq": "Paris, FR",
+ "india_hiring": {
+  "board": {
+   "apac": 0,
+   "countries": [
+    "France",
+    "Turkey",
+    "China",
+    "Poland",
+    "Netherlands",
+    "Spain",
+    "Estonia",
+    "Finland"
+   ],
+   "india": 0,
+   "india_samples": [],
+   "open_samples": [],
+   "remote": 51,
+   "restricted_remote": 51,
+   "restricted_samples": [
+    {
+     "location": "Remote – CET (Paris time zone)",
+     "title": "2D Artist - Puzzle Unit",
+     "url": "https://jobs.ashbyhq.com/voodoo/44fbdad4-60c3-4794-9ab6-a34aba07ce5c"
+    },
+    {
+     "location": "Barcelona • Belgrade • Madrid • Warsaw • Prague • Tallinn • Karkiv • Malta • Bud",
+     "title": "2D/UI Artist - Midcore Game",
+     "url": "https://jobs.ashbyhq.com/voodoo/10328f4d-4dee-46b8-9c68-54b9fdacfe3f"
+    },
+    {
+     "location": "Paris",
+     "title": "3D Game Artist - Core - Puzzle Unit",
+     "url": "https://jobs.ashbyhq.com/voodoo/f8231db6-ec7c-47ad-86ae-7ba48b01f94e"
+    },
+    {
+     "location": "Paris",
+     "title": "AI Content Producer ",
+     "url": "https://jobs.ashbyhq.com/voodoo/d3d1a993-3a5b-41b1-95c0-9c4ea3642caa"
+    }
+   ],
+   "slug": "voodoo",
+   "total": 100,
+   "type": "ashby",
+   "url": "https://jobs.ashbyhq.com/voodoo",
+   "worldwide": 0
+  },
+  "changed_at": "2026-12-29T18:50:41Z",
+  "evidence": [
+   {
+    "detail": "None are located in India or open worldwide; 51 remote roles are limited to named countries",
+    "kind": "board",
+    "label": "All 100 open roles are in France, Turkey, China, Poland and 4 more",
+    "url": "https://jobs.ashbyhq.com/voodoo",
+    "weight": -3
+   }
+  ],
+  "first_checked_at": "2026-12-29T18:50:41Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "13623378b1",
+  "summary": "All 100 open roles are in France, Turkey, China, Poland and 4 more. None are located in India or open worldwide; 51 remote roles are limited to named countries.",
+  "verdict": "no"
+ },
+ "name": "Voodoo",
+ "slug": "voodoo",
+ "tier": 1,
+ "tracks": [
+  "game"
+ ]
+}

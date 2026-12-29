@@ -43,14 +43,9 @@
     }
    ],
    "open_samples": [],
-   "remote": 16,
-   "restricted_remote": 16,
+   "remote": 15,
+   "restricted_remote": 15,
    "restricted_samples": [
-    {
-     "location": "Virtual - United States",
-     "title": "Account Development Representative I",
-     "url": "https://jobs.ashbyhq.com/Tekion/c7db0289-baa8-490b-9e1f-4e4bae7f18b1"
-    },
     {
      "location": "Virtual - California (Bay Area)",
      "title": "Account Solutions Architect I ",
@@ -65,20 +60,25 @@
      "location": "Virtual - Texas",
      "title": "Customer Value Architect (Retail And Analytics)",
      "url": "https://jobs.ashbyhq.com/Tekion/efe15c5d-721b-4f57-bf11-4d6872a84d09"
+    },
+    {
+     "location": "Virtual - Texas",
+     "title": "Customer Value Manager (SMB - Texas)",
+     "url": "https://jobs.ashbyhq.com/Tekion/ebcf03c1-be80-4e27-85e5-d99fdf7cc870"
     }
    ],
    "slug": "tekion",
-   "total": 43,
+   "total": 42,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/tekion",
    "worldwide": 0
   },
-  "changed_at": "2026-12-28T19:59:42Z",
+  "changed_at": "2026-12-29T18:50:41Z",
   "evidence": [
    {
     "detail": "Architect, Software Engineering - Frontend - Integration  (Bangalore HQ); Associate Architect Fullstack (Bangalore HQ • Chennai Regional Office); Associate Principal Graphic Designer (Bangalore HQ)",
     "kind": "board",
-    "label": "19 of 43 open roles are located in India",
+    "label": "19 of 42 open roles are located in India",
     "url": "https://jobs.ashbyhq.com/tekion",
     "weight": 5
    },
@@ -93,8 +93,8 @@
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "635cde4ad9",
-  "summary": "19 of 43 open roles are located in India.",
+  "sig": "2f86917c8b",
+  "summary": "19 of 42 open roles are located in India.",
   "verdict": "yes"
  },
  "name": "Tekion",

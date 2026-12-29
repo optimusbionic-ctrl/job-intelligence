@@ -2,12 +2,12 @@
  "avg": 5611521,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8884909,
+ "high": 7149967,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
  "low": 2992811,
  "market": "Remote (global)",
- "n": 17,
+ "n": 16,
  "retrieved_at": "2026-12-29",
  "samples": [
   {
@@ -153,15 +153,6 @@
    "min": 110000,
    "title": "Salesforce Quality Assurance Tester",
    "url": "https://himalayas.app/companies/cherokeefederal/jobs/salesforce-quality-assurance-tester?utm_source=api"
-  },
-  {
-   "company": "OpenDataJobs",
-   "currency": "USD",
-   "location": "United States",
-   "max": 140000,
-   "min": 100000,
-   "title": "QA Tester",
-   "url": "https://himalayas.app/companies/opendatajobs/jobs/qa-tester?utm_source=api"
   }
  ],
  "source_name": "QA Intelligence dataset",
