@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-30T15:39:07Z",
+  "changed_at": "2026-12-30T21:38:19Z",
   "evidence": [
    {
-    "detail": "Manual Testing Engineer - API Testing — Mumbai City, India",
+    "detail": "Manual Tester - Manual Testing, Healthcare — Navi Mumbai, Mumbai City, Bhiwandi, Kalyan, Vasai, Panvel, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/manual-testing-engineer-api-testing/honeybee-tech-solutions-private-limited/20315007",
+    "url": "https://www.shine.com/jobs/manual-tester-manual-testing-healthcare/honeybee-tech-solutions-private-limited/20316495",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-25T11:33:45Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "79e4bc8afd",
+  "sig": "4961aa5ac1",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

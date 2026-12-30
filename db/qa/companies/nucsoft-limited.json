@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-30T15:39:07Z",
+  "changed_at": "2026-12-30T21:38:19Z",
   "evidence": [
    {
-    "detail": "Urgent | Nucsoft hiring QA Tester team | BFSI Domain — Thane, Navi Mumbai, Mumbai City, India",
+    "detail": "Urgent Opening For QA Tester- Mumbai Andheri Location — Navi Mumbai, Mumbai City, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/urgent-nucsoft-hiring-qa-tester-team-bfsi-domain/nucsoft-limited/20396971",
+    "url": "https://www.shine.com/jobs/urgent-opening-for-qa-tester-mumbai-andheri-location/nucsoft-limited/20248308",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-11T11:50:43Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "1e1334996f",
+  "sig": "bc6eb24d73",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

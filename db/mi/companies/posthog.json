@@ -23,13 +23,18 @@
    "india": 0,
    "india_samples": [],
    "open_samples": [],
-   "remote": 6,
-   "restricted_remote": 5,
+   "remote": 7,
+   "restricted_remote": 6,
    "restricted_samples": [
     {
      "location": "Hybrid (UK)",
      "title": "AI Research Engineer",
      "url": "https://jobs.ashbyhq.com/PostHog/8dc3f33a-b930-4c54-b4c4-3e6bd2ff28d3"
+    },
+    {
+     "location": "Remote",
+     "title": "Content Marketer (AEO & SEO)",
+     "url": "https://jobs.ashbyhq.com/PostHog/c4103ffb-e322-469a-9672-bb4587474bfd"
     },
     {
      "location": "Remote",
@@ -40,25 +45,20 @@
      "location": "Remote",
      "title": "Product Manager, Observability (ex-founder or ex-product engineer)",
      "url": "https://jobs.ashbyhq.com/PostHog/3c592b84-8b34-4ae4-ae23-cadce8f2212d"
-    },
-    {
-     "location": "Remote (US)",
-     "title": "Site Reliability Engineer (US - Pacific/mountain time)",
-     "url": "https://jobs.ashbyhq.com/PostHog/1464036f-94d5-4dbd-aef8-fe99246a26d4"
     }
    ],
    "slug": "posthog",
-   "total": 6,
+   "total": 7,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/posthog",
    "worldwide": 0
   },
-  "changed_at": "2026-12-21T17:48:47Z",
+  "changed_at": "2026-12-30T21:40:12Z",
   "evidence": [
    {
-    "detail": "None are located in India or open worldwide; 5 remote roles are limited to named countries",
+    "detail": "None are located in India or open worldwide; 6 remote roles are limited to named countries",
     "kind": "board",
-    "label": "All 6 open roles are in US | EU, United States and United Kingdom",
+    "label": "All 7 open roles are in US | EU, United States and United Kingdom",
     "url": "https://jobs.ashbyhq.com/posthog",
     "weight": -3
    }
@@ -66,8 +66,8 @@
   "first_checked_at": "2026-11-29T21:51:13Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "215c99c879",
-  "summary": "All 6 open roles are in US | EU, United States and United Kingdom. None are located in India or open worldwide; 5 remote roles are limited to named countries.",
+  "sig": "a68aca58ec",
+  "summary": "All 7 open roles are in US | EU, United States and United Kingdom. None are located in India or open worldwide; 6 remote roles are limited to named countries.",
   "verdict": "no"
  },
  "maturity": "Growth-stage private",
