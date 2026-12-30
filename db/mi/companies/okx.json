@@ -42,18 +42,18 @@
      "url": "https://job-boards.greenhouse.io/okx/jobs/7802446003"
     }
    ],
-   "remote": 45,
+   "remote": 44,
    "restricted_remote": 25,
    "restricted_samples": [
-    {
-     "location": "Brazil; LATAM; Remote Roles - LATAM; São Paulo, Brazil",
-     "title": "(Senior) Product Director, Local Growth",
-     "url": "https://job-boards.greenhouse.io/okx/jobs/7655632003"
-    },
     {
      "location": "LATAM; Mexico (Remote); Remote Roles - LATAM",
      "title": "(Senior) Product Director, Local Growth",
      "url": "https://job-boards.greenhouse.io/okx/jobs/7655633003"
+    },
+    {
+     "location": "Brazil; LATAM; Remote Roles - LATAM; São Paulo, Brazil",
+     "title": "(Senior) Product Director, Local Growth",
+     "url": "https://job-boards.greenhouse.io/okx/jobs/7655632003"
     },
     {
      "location": "Taiwan (Remote)",
@@ -67,12 +67,12 @@
     }
    ],
    "slug": "okx",
-   "total": 424,
+   "total": 421,
    "type": "greenhouse",
    "url": "https://boards.greenhouse.io/okx",
    "worldwide": 0
   },
-  "changed_at": "2026-12-29T10:48:16Z",
+  "changed_at": "2026-12-30T07:13:24Z",
   "evidence": [
    {
     "detail": "Affiliate Business Development Manager, Northeast Asia (Northeast Asia (Remote) ); Affiliate Manager (South Asia (Remote)); Data Engineering Director  (APAC)",
@@ -92,7 +92,7 @@
   "first_checked_at": "2026-12-03T19:28:37Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "cce185ca6c",
+  "sig": "d50eb1c19f",
   "summary": "No India-located roles found, but 20 open roles are open worldwide or to APAC.",
   "verdict": "likely"
  },
