@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-30T00:27:05Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphics Designer — Chennai, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphics-designer/vmg-group-services-india-private-limited/20515118",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-30T00:27:05Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "3cdf53c048",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "VMG Group Services India Private Limited",
+ "slug": "vmg-group-services-india-private-limited",
+ "tier": 3
+}

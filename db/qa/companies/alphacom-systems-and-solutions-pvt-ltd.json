@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-29T18:50:41Z",
+  "changed_at": "2026-12-30T00:24:33Z",
   "evidence": [
    {
-    "detail": "QA Tester - QA Testing — Hyderabad, India",
+    "detail": "QA Tester - QA Testing, Mobile APP Testing — All India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-tester-qa-testing/alphacom-systems-and-solutions-pvt-ltd/20401905",
+    "url": "https://www.shine.com/jobs/qa-tester-qa-testing-mobile-app-testing/alphacom-systems-and-solutions-pvt-ltd/20499552",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-23T04:43:53Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "2d0473e433",
+  "sig": "5ca7bd036f",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

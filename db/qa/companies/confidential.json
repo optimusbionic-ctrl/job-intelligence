@@ -14,7 +14,7 @@
    "india": 0,
    "india_samples": [],
    "open_samples": [],
-   "remote": 3,
+   "remote": 4,
    "restricted_remote": 3,
    "restricted_samples": [
     {
@@ -34,12 +34,12 @@
     }
    ],
    "slug": "confidential",
-   "total": 3,
+   "total": 4,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/confidential",
    "worldwide": 0
   },
-  "changed_at": "2026-12-29T10:45:36Z",
+  "changed_at": "2026-12-30T00:24:33Z",
   "evidence": [
    {
     "detail": "Software Tester (No experience required) — All India",
@@ -51,7 +51,7 @@
    {
     "detail": "None are located in India or open worldwide; 3 remote roles are limited to named countries",
     "kind": "board",
-    "label": "All 3 open roles are in Colombia",
+    "label": "All 4 open roles are in Colombia",
     "url": "https://jobs.ashbyhq.com/confidential",
     "weight": -3
    }
@@ -59,7 +59,7 @@
   "first_checked_at": "2026-10-23T14:44:10Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "1393838f87",
+  "sig": "2ee30c104b",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

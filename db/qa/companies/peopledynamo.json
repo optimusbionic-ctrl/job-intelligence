@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-30T00:24:33Z",
+  "evidence": [
+   {
+    "detail": "Software Tester  in Pune - Freshers Can Apply - 0 - 1 Year Experience - 2 — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-tester-jobs-in-pune-freshers-can-apply-0-1-year-experience-2/peopledynamo/20496392",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-30T00:24:33Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "165084dd14",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Peopledynamo",
+ "slug": "peopledynamo",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
