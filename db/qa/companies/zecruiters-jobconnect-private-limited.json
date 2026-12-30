@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-16T06:28:07Z",
+  "changed_at": "2026-12-30T15:39:07Z",
   "evidence": [
    {
-    "detail": "Automation Tester - Automation Testing — Pune, India",
+    "detail": "QA Engineer - API — Pune, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/automation-tester-automation-testing/zecruiters-jobconnect-private-limited/20249190",
+    "url": "https://www.shine.com/jobs/qa-engineer-api/zecruiters-jobconnect-private-limited/20249766",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-23T14:44:10Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "084f09bda2",
+  "sig": "48aa249dde",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

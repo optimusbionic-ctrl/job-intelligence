@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-29T10:45:36Z",
+  "changed_at": "2026-12-30T15:39:07Z",
   "evidence": [
    {
-    "detail": "QA Engineer for F2B Test Management, AS — Pune, India",
+    "detail": "Payments & Cards QA Engineer, AS — Pune, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-engineer-for-f2b-test-management-as/db/20510857",
+    "url": "https://www.shine.com/jobs/payments-cards-qa-engineer-as/db/20503432",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-29T02:55:10Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "6ec45367f8",
+  "sig": "8253a54d13",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

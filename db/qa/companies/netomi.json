@@ -13,12 +13,17 @@
     "India",
     "Canada"
    ],
-   "india": 6,
+   "india": 7,
    "india_samples": [
     {
      "location": "Gurugram",
      "title": "Agentic Product Manager",
      "url": "https://jobs.lever.co/netomi/a8cc0d22-25b4-48f4-a6b1-0d1fd37bcc84"
+    },
+    {
+     "location": "Remote - India",
+     "title": "Data Engineer I",
+     "url": "https://jobs.lever.co/netomi/02b45afd-5a49-41b2-a244-b0ca76306692"
     },
     {
      "location": "Remote - India",
@@ -29,15 +34,10 @@
      "location": "Gurugram",
      "title": "Data Scientist - II",
      "url": "https://jobs.lever.co/netomi/f24c0390-c103-4609-b8e4-abab0aca928c"
-    },
-    {
-     "location": "Remote - India",
-     "title": "SDE II - Backend",
-     "url": "https://jobs.lever.co/netomi/3d500423-7cac-4ef0-9834-5f895f03a00e"
     }
    ],
    "open_samples": [],
-   "remote": 18,
+   "remote": 19,
    "restricted_remote": 12,
    "restricted_samples": [
     {
@@ -62,17 +62,17 @@
     }
    ],
    "slug": "netomi",
-   "total": 18,
+   "total": 19,
    "type": "lever",
    "url": "https://jobs.lever.co/netomi",
    "worldwide": 0
   },
-  "changed_at": "2026-12-28T19:59:42Z",
+  "changed_at": "2026-12-30T15:39:07Z",
   "evidence": [
    {
-    "detail": "Agentic Product Manager (Gurugram); Data Engineer II (Remote - India); Data Scientist - II (Gurugram)",
+    "detail": "Agentic Product Manager (Gurugram); Data Engineer I (Remote - India); Data Engineer II (Remote - India)",
     "kind": "board",
-    "label": "6 of 18 open roles are located in India",
+    "label": "7 of 19 open roles are located in India",
     "url": "https://jobs.lever.co/netomi",
     "weight": 5
    },
@@ -87,8 +87,8 @@
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "e6f2edd288",
-  "summary": "6 of 18 open roles are located in India.",
+  "sig": "f61e292d3a",
+  "summary": "7 of 19 open roles are located in India.",
   "verdict": "yes"
  },
  "inferred": true,

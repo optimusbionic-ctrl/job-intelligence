@@ -1,48 +1,55 @@
 {
- "apply_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165214959-software-test-engineer-automation-rca-functional-testing-?oga=true",
+ "apply_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169392610-software-test-engineer?oga=true",
  "board_apply": null,
  "category": "Other",
  "comp_potential": "unknown",
  "company": "NielsenIQ",
  "company_slug": "nielseniq",
  "concerns": [
-  "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
-  "Also asks for: Test management (TestRail/Zephyr), API testing, SQL / databases",
+  "Mentions test automation — be ready to discuss it or show a small script",
+  "Also asks for: SQL / databases, Programming",
   "Office outside Mumbai — relocation within India",
   "Pay not disclosed — ask for the range early",
   "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "39d1807d3390",
+ "content_hash": "50ab0067c054",
  "date_quality": "exact",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-12-16T06:28:07Z",
- "fit": 68,
+ "fit": 71,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
  "id": "ab82f9bdf98f1b",
- "include_reason": "Automation-heavy QA (SDET)",
+ "include_reason": "QA / test engineer title",
  "india": {
   "cities": [
-   "Pune"
+   "Chennai"
   ],
   "company": "yes",
   "reason": "Location lists India",
   "status": "confirmed",
   "visa": false
  },
- "kind": "automation",
- "last_verified": "2026-12-17T10:27:51Z",
- "location": "Pune, MH, India",
+ "kind": "qa-engineer",
+ "last_verified": "2026-12-30T15:39:07Z",
+ "location": "Chennai, TN, India",
  "logo": null,
  "needs_review": false,
  "official": true,
- "posted_at": "2026-12-04T11:00:06Z",
+ "posted_at": "2026-12-30T12:44:37Z",
  "repost": true,
- "requirements": [],
- "responsibilities": [],
+ "requirements": [
+  "1. Minimum 1-3 years of experience of Functional and backend testing experience.",
+  "2. Hands on test automation development using Selenium , Playwright or any standard framework.",
+  "4. Hands on experience in test case, test plan and test strategy creation.",
+  "5. Basics of AI/ML and using AI coding assistants such as Copilot in day to day work"
+ ],
+ "responsibilities": [
+  "Responsible for both the design, development and implementation of short- and long-term solutions to information technology (IT) needs through new and existing applications, systems architecture, network systems and applications infrastructure and the management of the IT infrastructure within an organization."
+ ],
  "salary": {
   "state": "unavailable"
  },
@@ -50,59 +57,47 @@
   "ai": 58,
   "comp": 60,
   "company": 66,
-  "location": 78,
-  "seniority": 94,
-  "skill": 53
+  "location": 60,
+  "seniority": 100,
+  "skill": 67
  },
  "seniority": "unspecified",
- "snippet": "• Ability to work with ambiguous requirements, identify gaps, uncover implicit business rules, and define comprehensive test coverage.\n\n• Strong understanding of BDD and experience collaborating with Product Owners and Developers to create executable specifications using Cucumber/Gherkin .\n\n• Thorough understanding of SDLC , Agile methodologies, and quality engineering practices.\n\n• Ability to define and implement pr",
+ "snippet": "NIQ is the world’s leading consumer intelligence company, delivering the most complete understanding of consumer buying behavior and revealing new pathways to growth. In 2023, NIQ combined with GfK, bringing together the two industry leaders with unparalleled global reach. With a holistic retail read and the most comprehensive consumer insights—delivered with advanced analytics through state-of-the-art platforms—NIQ ",
  "source_primary": "NielsenIQ careers (SmartRecruiters)",
  "sources": [
   {
    "id": "smartrecruiters",
-   "job_id": "sr:nielseniq:744000165214959",
+   "job_id": "sr:nielseniq:744000169392610",
    "kind": "ats",
    "name": "NielsenIQ careers (SmartRecruiters)",
-   "posted_at": "2026-12-04T11:00:06Z",
-   "seen_at": "2026-12-17T10:27:51Z",
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165214959-software-test-engineer-automation-rca-functional-testing-"
-  },
-  {
-   "id": "shine",
-   "job_id": "20255252",
-   "kind": "board",
-   "name": "Shine.com",
-   "posted_at": "2026-12-15T18:34:09Z",
-   "seen_at": "2026-12-17T10:27:51Z",
-   "url": "https://www.shine.com/jobs/software-test-engineer-automation-rca-functional-testing/nielseniq/20255252"
+   "posted_at": "2026-12-30T12:44:37Z",
+   "seen_at": "2026-12-30T15:39:07Z",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169392610-software-test-engineer"
   }
  ],
  "specializations": [],
  "status": "verified",
  "tier": 3,
- "title": "Software Test Engineer (Automation, RCA, functional testing)",
+ "title": "Software Test Engineer",
  "tools": [
-  "Functional testing",
+  "Regression testing",
   "Test cases & scenarios",
-  "Bug reporting",
-  "Jira",
   "Google Sheets / Excel",
-  "Test management (TestRail/Zephyr)",
-  "API testing",
   "SQL / databases",
   "Test automation",
   "Programming",
   "Agile / Scrum"
  ],
  "track": "software",
- "updated_at": "2026-12-15T18:34:09Z",
- "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165214959-software-test-engineer-automation-rca-functional-testing-",
+ "updated_at": null,
+ "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169392610-software-test-engineer",
  "why": [
-  "Already on your resume: Functional testing, Test cases & scenarios, Bug reporting, Jira, Google Sheets / Excel",
-  "Asks for 3+ years — you have about 2.5",
+  "QA / test engineer role",
+  "Already on your resume: Regression testing, Test cases & scenarios, Google Sheets / Excel",
+  "Asks for 1–3 years — you have about 2.5",
   "Location lists India"
  ],
  "work_mode": "onsite",
- "years_max": 7,
- "years_min": 3
+ "years_max": 3,
+ "years_min": 1
 }

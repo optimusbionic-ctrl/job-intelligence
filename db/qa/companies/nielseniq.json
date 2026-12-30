@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-17T10:27:51Z",
+  "changed_at": "2026-12-30T15:39:07Z",
   "evidence": [
    {
-    "detail": "Software Test Engineer (Automation, RCA, functional testing) — Pune, MH, India",
+    "detail": "Software Test Engineer — Chennai, TN, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165214959-software-test-engineer-automation-rca-functional-testing-",
+    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169392610-software-test-engineer",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-16T06:28:07Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "5e15f11d95",
+  "sig": "0156bf5fb7",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

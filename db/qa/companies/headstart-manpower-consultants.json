@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-27T02:49:06Z",
+  "changed_at": "2026-12-30T15:39:07Z",
   "evidence": [
    {
-    "detail": "Quality Assurance Specialist - QA, Audit, Compliance — Anand, Bhuj, Bharuch, Junagarh, Jamnagar, Bhavnagar, India",
+    "detail": "Tea Tester — All India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/quality-assurance-specialist-qa-audit-compliance/headstart-manpower-consultants/20460943",
+    "url": "https://www.shine.com/jobs/tea-tester/headstart-manpower-consultants/20241401",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-16T06:28:07Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "c56f07591c",
+  "sig": "2126f2e482",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
