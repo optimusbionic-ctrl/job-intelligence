@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-31T02:28:18Z",
+  "evidence": [
+   {
+    "detail": "Software Tester (Manual & Automation with Cypress.io) — Uttar Pradesh, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-tester-manual-automation-with-cypressio/fresh-futures-global/20548740",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-31T02:28:18Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "169eed99e5",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Fresh Futures Global",
+ "slug": "fresh-futures-global",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

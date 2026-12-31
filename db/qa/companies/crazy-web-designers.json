@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-23T08:40:41Z",
+  "changed_at": "2026-12-31T02:28:18Z",
   "evidence": [
    {
     "detail": "software tester — Indore, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/software-tester/crazy-web-designers/20392208",
+    "url": "https://www.shine.com/jobs/software-tester/crazy-web-designers/20547142",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-23T08:40:41Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "07a123b75e",
+  "sig": "e260142be7",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

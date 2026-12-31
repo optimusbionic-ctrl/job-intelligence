@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-31T02:28:18Z",
+  "evidence": [
+   {
+    "detail": "Software Tester — Mysore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-tester/infomaze-elite-ltd/20547079",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-31T02:28:18Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "f5f2553c6b",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Infomaze Elite Ltd.",
+ "slug": "infomaze-elite-ltd",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

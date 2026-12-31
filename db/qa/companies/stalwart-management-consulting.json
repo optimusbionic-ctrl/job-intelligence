@@ -1,0 +1,30 @@
+{
+ "category": "Recruiter (client not named)",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-31T02:28:18Z",
+  "evidence": [
+   {
+    "detail": "Automation Tester - Automation Testing, Playwright — Pune, Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/automation-tester-automation-testing-playwright/stalwart-management-consulting/20553476",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-31T02:28:18Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "9aeff9f40f",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Stalwart Management Consulting",
+ "slug": "stalwart-management-consulting",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

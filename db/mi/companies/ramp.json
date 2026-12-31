@@ -24,8 +24,8 @@
    "india": 0,
    "india_samples": [],
    "open_samples": [],
-   "remote": 156,
-   "restricted_remote": 156,
+   "remote": 155,
+   "restricted_remote": 155,
    "restricted_samples": [
     {
      "location": "New York, NY (HQ) • San Francisco, CA • Remote (US)",
@@ -49,17 +49,17 @@
     }
    ],
    "slug": "ramp",
-   "total": 176,
+   "total": 175,
    "type": "ashby",
    "url": "https://jobs.ashbyhq.com/ramp",
    "worldwide": 0
   },
-  "changed_at": "2026-12-30T07:13:24Z",
+  "changed_at": "2026-12-31T02:30:29Z",
   "evidence": [
    {
-    "detail": "None are located in India or open worldwide; 156 remote roles are limited to named countries",
+    "detail": "None are located in India or open worldwide; 155 remote roles are limited to named countries",
     "kind": "board",
-    "label": "All 176 open roles are in United States, Canada, United Kingdom and Sweden",
+    "label": "All 175 open roles are in United States, Canada, United Kingdom and Sweden",
     "url": "https://jobs.ashbyhq.com/ramp",
     "weight": -3
    }
@@ -67,8 +67,8 @@
   "first_checked_at": "2026-12-05T00:53:51Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "553f694744",
-  "summary": "All 176 open roles are in United States, Canada, United Kingdom and Sweden. None are located in India or open worldwide; 156 remote roles are limited to named countries.",
+  "sig": "ba2dc52e06",
+  "summary": "All 175 open roles are in United States, Canada, United Kingdom and Sweden. None are located in India or open worldwide; 155 remote roles are limited to named countries.",
   "verdict": "no"
  },
  "maturity": "Late-stage private",

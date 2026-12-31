@@ -1,0 +1,30 @@
+{
+ "category": "Game studio",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-31T02:28:18Z",
+  "evidence": [
+   {
+    "detail": "QA Analyst — Hyderabad, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-analyst/liquidnitro-games/20549013",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-31T02:28:18Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "42e1732700",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Liquidnitro Games",
+ "slug": "liquidnitro-games",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}
