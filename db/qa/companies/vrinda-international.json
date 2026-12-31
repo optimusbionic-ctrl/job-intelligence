@@ -1,30 +1,29 @@
 {
- "category": "IT services",
+ "category": "Other",
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-11-26T11:28:36Z",
+  "changed_at": "2026-12-31T09:50:39Z",
   "evidence": [
    {
-    "detail": "QA TESTER (ATHENA MASTER) — India",
+    "detail": "SAP MANUAL TESTER (L3) — Pune, Bangalore, Coimbatore, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://himalayas.app/companies/vrinda-international/jobs/qa-tester-athena-master?utm_source=api",
+    "url": "https://www.shine.com/jobs/sap-manual-tester-l3/vrinda-international/20549025",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-20T23:43:22Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "4f53ee18cc",
+  "sig": "138c0bf065",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
  "inferred": true,
- "logo": "https://cdn-images.himalayas.app/pkbf71dc320bw78ymg2k345v04yl",
  "name": "Vrinda International",
  "slug": "vrinda-international",
- "tier": 2,
+ "tier": 3,
  "tracks": [
   "software"
  ]

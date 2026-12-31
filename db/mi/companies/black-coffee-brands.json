@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-31T09:54:48Z",
+  "evidence": [
+   {
+    "detail": "Senior Motion Graphics Designer & Video Editor | 5+ Years Experience — Chennai, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-motion-graphics-designer-video-editor-5-years-experience/black-coffee-brands/20541044",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-31T09:54:48Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "57cbc84866",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Black Coffee Brands",
+ "slug": "black-coffee-brands",
+ "tier": 3
+}

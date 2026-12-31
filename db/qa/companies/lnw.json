@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-31T09:50:39Z",
+  "evidence": [
+   {
+    "detail": "Associate QA Engineer, Software — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/associate-qa-engineer-software/lnw/20548990",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-31T09:50:39Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "4126e47a15",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "LNW",
+ "slug": "lnw",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

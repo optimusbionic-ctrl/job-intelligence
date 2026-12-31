@@ -1,0 +1,30 @@
+{
+ "category": "Fintech",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-31T09:50:39Z",
+  "evidence": [
+   {
+    "detail": "Software Test Engineer — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-test-engineer/kyzer-software-india-pvt-ltd/20547014",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-31T09:50:39Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "83ce3765e4",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Kyzer Software India Pvt Ltd",
+ "slug": "kyzer-software-india-pvt-ltd",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}

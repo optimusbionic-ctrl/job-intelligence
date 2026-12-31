@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-31T09:50:39Z",
+  "evidence": [
+   {
+    "detail": "Manual QA — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/manual-qa/techbulls-softtech-pvt-ltd/20547094",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-31T09:50:39Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "57e92b4777",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Techbulls SoftTech Pvt. Ltd",
+ "slug": "techbulls-softtech-pvt-ltd",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

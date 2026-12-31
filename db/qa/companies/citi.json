@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-31T09:50:39Z",
+  "evidence": [
+   {
+    "detail": "Manual Test Analyst /Manual Tester — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/manual-test-analyst-manual-tester/citi/20548650",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-31T09:50:39Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "e2f4758ef9",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Citi",
+ "slug": "citi",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
