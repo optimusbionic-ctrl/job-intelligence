@@ -1,13 +1,13 @@
 {
- "avg": 5567695,
+ "avg": 5625999,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
  "high": 8907832,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 1875333,
+ "low": 5157166,
  "market": "Remote (global)",
- "n": 14,
+ "n": 15,
  "retrieved_at": "2026-12-31",
  "samples": [
   {
@@ -135,6 +135,15 @@
    "min": 100000,
    "title": "QA Tester",
    "url": "https://himalayas.app/companies/opendatajobs/jobs/qa-tester?utm_source=api"
+  },
+  {
+   "company": "VivSoft Technologies",
+   "currency": "USD",
+   "location": "United States",
+   "max": 130000,
+   "min": 120000,
+   "title": "QA Test Engineer",
+   "url": "https://himalayas.app/companies/vivsoft-technologies/jobs/qa-test-engineer?utm_source=api"
   }
  ],
  "source_name": "QA Intelligence dataset",

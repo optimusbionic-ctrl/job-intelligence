@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-31T17:52:34Z",
+  "evidence": [
+   {
+    "detail": "QA / Test Engineer — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-test-engineer/algoleap-technologies-pvt-ltd/20535389",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-31T17:52:34Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "5b8f49f944",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Algoleap Technologies Pvt Ltd",
+ "slug": "algoleap-technologies-pvt-ltd",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

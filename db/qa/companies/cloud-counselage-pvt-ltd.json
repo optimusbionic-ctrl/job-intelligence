@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-31T02:28:18Z",
+  "changed_at": "2026-12-31T17:52:34Z",
   "evidence": [
    {
-    "detail": "Automation Tester — Vishakhapatnam, India",
+    "detail": "QA Tester — Mumbai City, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/automation-tester/cloud-counselage-pvt-ltd/20548814",
+    "url": "https://www.shine.com/jobs/qa-tester/cloud-counselage-pvt-ltd/20548813",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "0ed7f6ef61",
+  "sig": "b3335733ba",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

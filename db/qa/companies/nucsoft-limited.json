@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-30T21:38:19Z",
+  "changed_at": "2026-12-31T17:52:34Z",
   "evidence": [
    {
-    "detail": "Urgent Opening For QA Tester- Mumbai Andheri Location — Navi Mumbai, Mumbai City, India",
+    "detail": "QA Tester - Testing, LOS, Loan Management System — Navi Mumbai, Mumbai City, Thane, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/urgent-opening-for-qa-tester-mumbai-andheri-location/nucsoft-limited/20248308",
+    "url": "https://www.shine.com/jobs/qa-tester-testing-los-loan-management-system/nucsoft-limited/20411275",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-11T11:50:43Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "bc6eb24d73",
+  "sig": "1a0e3c48ec",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

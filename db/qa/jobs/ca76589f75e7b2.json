@@ -1,27 +1,29 @@
 {
- "apply_url": "https://job-boards.greenhouse.io/newsweek/jobs/4734096006",
+ "apply_url": "https://job-boards.greenhouse.io/newsweek/jobs/4739365006",
  "board_apply": null,
  "category": "Other",
  "comp_potential": "unknown",
  "company": "Newsweek",
  "company_slug": "newsweek",
  "concerns": [
-  "Mentions test automation — be ready to discuss it or show a small script",
-  "Also asks for: Programming",
-  "Pay not disclosed — ask for the range early"
+  "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
+  "Also asks for: API testing, SQL / databases, Programming",
+  "Asks for 4+ years — you have about 2.5",
+  "Pay not disclosed — ask for the range early",
+  "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "e5a7d169d0c5",
+ "content_hash": "4299eb6bdfbd",
  "date_quality": "exact",
  "deadline": "2027-02-15T03:05:47Z",
  "employment": "full-time",
  "first_seen": "2026-12-17T16:56:27Z",
- "fit": 81,
+ "fit": 74,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
  "id": "ca76589f75e7b2",
- "include_reason": "QA / test engineer title",
+ "include_reason": "Automation-heavy QA (SDET)",
  "india": {
   "cities": [],
   "company": "yes",
@@ -29,29 +31,27 @@
   "status": "confirmed",
   "visa": false
  },
- "kind": "qa-engineer",
- "last_verified": "2026-12-17T21:07:12Z",
+ "kind": "automation",
+ "last_verified": "2026-12-31T17:52:34Z",
  "location": "Remote, India",
  "logo": "https://cdn-images.himalayas.app/ltd41qwmsl8g46a6eqrr7k0hkcj7",
  "needs_review": false,
  "official": true,
- "posted_at": "2026-12-15T16:46:35Z",
- "repost": false,
+ "posted_at": "2026-12-17T03:05:48Z",
+ "repost": true,
  "requirements": [
-  "Strong professional experience developing and maintaining production web applications using React and Next.js .",
-  "Strong proficiency in JavaScript (ES6+), TypeScript, HTML5, and modern CSS .",
-  "Solid understanding of React fundamentals, including hooks, component composition, state management, and rendering behavior.",
-  "Experience with Next.js routing, data fetching, server-side rendering, static generation, and modern application architecture.",
-  "Experience integrating frontend applications with RESTful APIs and GraphQL .",
-  "Strong understanding of responsive design, cross-browser compatibility, and accessibility best practices.",
-  "Experience optimizing web applications for performance, including Core Web Vitals, asset loading, and rendering efficiency."
+  "4+ years of professional experience in software QA and testing of production web applications.",
+  "Strong knowledge of manual, functional, regression, and exploratory testing methodologies.",
+  "Hands-on experience building and maintaining automated test suites with Playwright, Cypress, or similar frameworks.",
+  "Working knowledge of JavaScript or TypeScript for writing and maintaining test code.",
+  "Familiarity with Jest or other unit testing frameworks.",
+  "Experience testing REST APIs using Postman, Swagger, or similar tools; GraphQL experience is a plus.",
+  "Experience testing WordPress or other CMS platforms."
  ],
  "responsibilities": [
-  "Newsweek is looking for a Frontend Software Engineer to help build, maintain, and enhance the digital experiences that serve our readers across our publishing platforms.",
-  "In this role, you will focus primarily on React, Next.js, TypeScript, and modern frontend engineering , developing fast, responsive, accessible, and scalable web applications that deliver content to a large and diverse audience.",
-  "You will work on a modern, API-driven frontend architecture, building reusable components, integrating content and backend services, and optimizing the performance and reliability of our digital products.",
-  "We are looking for an engineer who combines strong frontend fundamentals with a modern, AI-assisted approach to software development. You should be comfortable leveraging AI tools to accelerate development, improve code quality, solve problems, and streamline engineering workflows while maintaining ownership of the solutions you deliver.",
-  "The ideal candidate has solid experience building production-grade applications with React and Next.js, understands modern web performance and frontend architecture, and can collaborate effectively with design, product, backend, and engineering teams."
+  "Newsweek is looking for a QA Engineer to ensure the quality, reliability, and performance of the digital experiences that serve our readers across our publishing platforms.",
+  "We are looking for an engineer who combines strong testing fundamentals with a modern, AI-assisted approach to quality engineering. You should be comfortable using AI tools to speed up test design, automation, and defect analysis, while staying fully responsible for the accuracy and coverage of the testing you deliver.",
+  "The ideal candidate has 4–6 years of hands-on QA experience in production web applications. They are comfortable working across frontend, CMS, API, and data layers, and they work closely with Product, Engineering, Editorial, and DevOps teams."
  ],
  "salary": {
   "state": "unavailable"
@@ -61,21 +61,21 @@
   "comp": 60,
   "company": 66,
   "location": 100,
-  "seniority": 84,
-  "skill": 79
+  "seniority": 72,
+  "skill": 66
  },
  "seniority": "unspecified",
- "snippet": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York City, Newsweek also publishes international editions in EMEA and Asia. \n\n Frontend Software Engineer \n (React / Next.js) ",
+ "snippet": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York City, Newsweek also publishes international editions in EMEA and Asia. \n\n QA Engineer \n\n About the Role \n\n Newsweek is lo",
  "source_primary": "Newsweek careers (Greenhouse)",
  "sources": [
   {
    "id": "greenhouse",
-   "job_id": "gh:newsweek:4734096006",
+   "job_id": "gh:newsweek:4739365006",
    "kind": "ats",
    "name": "Newsweek careers (Greenhouse)",
-   "posted_at": "2026-12-15T16:46:35Z",
-   "seen_at": "2026-12-17T21:07:12Z",
-   "url": "https://job-boards.greenhouse.io/newsweek/jobs/4734096006"
+   "posted_at": "2026-12-31T14:53:53Z",
+   "seen_at": "2026-12-31T17:52:34Z",
+   "url": "https://job-boards.greenhouse.io/newsweek/jobs/4739365006"
   },
   {
    "id": "himalayas",
@@ -83,7 +83,7 @@
    "kind": "board",
    "name": "Himalayas",
    "posted_at": "2026-12-17T03:05:48Z",
-   "seen_at": "2026-12-17T21:07:12Z",
+   "seen_at": "2026-12-31T17:52:34Z",
    "url": "https://himalayas.app/companies/newsweek/jobs/qa-engineer-134570127?utm_source=api"
   }
  ],
@@ -97,21 +97,28 @@
  "title": "QA Engineer",
  "tools": [
   "Regression testing",
+  "Smoke testing",
   "Compatibility testing",
+  "Stress / load testing",
   "UI testing",
+  "Exploratory testing",
+  "Test cases & scenarios",
+  "Bug reporting",
+  "Jira",
+  "API testing",
+  "SQL / databases",
   "Test automation",
   "Programming"
  ],
  "track": "software",
- "updated_at": null,
- "url": "https://job-boards.greenhouse.io/newsweek/jobs/4734096006",
+ "updated_at": "2026-12-31T14:53:53Z",
+ "url": "https://job-boards.greenhouse.io/newsweek/jobs/4739365006",
  "why": [
-  "QA / test engineer role",
-  "Already on your resume: Regression testing, Compatibility testing, UI testing",
+  "Already on your resume: Regression testing, Smoke testing, Compatibility testing, Stress / load testing, UI testing, Exploratory testing",
   "Platforms you test on: Windows / PC, Mobile apps",
   "Location lists India"
  ],
  "work_mode": "remote",
- "years_max": null,
- "years_min": null
+ "years_max": 6,
+ "years_min": 4
 }

@@ -1,0 +1,30 @@
+{
+ "category": "Fintech",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-31T17:52:34Z",
+  "evidence": [
+   {
+    "detail": "QA Analyst - Test Analyst, Test Engineer, Payments — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-analyst-test-analyst-test-engineer-payments/mnd-systems-india-private-limited/20539445",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-31T17:52:34Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "ec6c537c7c",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "MND SYSTEMS INDIA PRIVATE LIMITED",
+ "slug": "mnd-systems-india-private-limited",
+ "tier": 1,
+ "tracks": [
+  "software"
+ ]
+}
