@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-30T21:38:19Z",
+  "changed_at": "2026-12-31T23:28:03Z",
   "evidence": [
    {
-    "detail": "Quality Assurance Analyst - QA, QC, Quality Check — Mumbai City, India",
+    "detail": "Quality Assurance Specialist - Quality Control, QA — Mumbai City, Ahmedabad, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/quality-assurance-analyst-qa-qc-quality-check/acme-services-private-limited/20380778",
+    "url": "https://www.shine.com/jobs/quality-assurance-specialist-quality-control-qa/acme-services-private-limited/20322486",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-11-19T20:04:01Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "93aaca25eb",
+  "sig": "dd6369abc3",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

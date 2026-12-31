@@ -6,23 +6,23 @@
   "usd_inr": 93.766649
  },
  "india_checks": {
-  "companies": 296,
+  "companies": 319,
   "roles_clarified": 0,
   "verdicts": {
    "likely": 2,
    "no": 1,
-   "yes": 293
+   "yes": 316
   },
   "web_checked": 0
  },
  "last_run": {
-  "alerts_count": 9,
-  "closed_count": 0,
-  "finished_at": "2026-12-31T17:54:45Z",
-  "id": "20261231T175234Z",
-  "kept": 67,
-  "new_count": 9,
-  "raw_count": 469
+  "alerts_count": 15,
+  "closed_count": 5,
+  "finished_at": "2026-12-31T23:30:07Z",
+  "id": "20261231T232803Z",
+  "kept": 102,
+  "new_count": 15,
+  "raw_count": 528
  },
  "monitor": {
   "cadence": "every 3 hours",
@@ -33,5 +33,5 @@
   "trigger_id": "trig_01HmgCSJ1LCpNdrkynfN4Y7h"
  },
  "pipeline_version": "1.0.0",
- "updated_at": "2026-12-31T17:54:45Z"
+ "updated_at": "2026-12-31T23:30:07Z"
 }

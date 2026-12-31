@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-31T23:28:03Z",
+  "evidence": [
+   {
+    "detail": "Beta Tester — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/beta-tester/safesquid-labs/20561084",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-31T23:28:03Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "61ec09dcd8",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "SafeSquid Labs",
+ "slug": "safesquid-labs",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

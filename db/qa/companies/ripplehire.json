@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2026-12-31T23:28:03Z",
+  "evidence": [
+   {
+    "detail": "Functional Tester with Banking Domain — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/functional-tester-with-banking-domain/ripplehire/20572803",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2026-12-31T23:28:03Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "dec53925e9",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "RippleHire",
+ "slug": "ripplehire",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
