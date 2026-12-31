@@ -1,8 +1,8 @@
 {
- "alerts_count": 0,
+ "alerts_count": 1,
  "changed_count": 0,
  "closed_count": 0,
- "duration_s": 85.1,
+ "duration_s": 71.5,
  "enrichment": {
   "careers_emails": 0,
   "dates_estimated": 0,
@@ -11,19 +11,20 @@
   "searches": 0
  },
  "excluded_counts": {
-  "Adjacent title without substantial motion work": 26,
-  "Character / film / game animation": 15,
-  "Generic product/UX designer (no motion specialisation in title)": 64,
-  "Graphic / illustration role": 23,
-  "Intern / junior / entry level": 24,
-  "Junior experience requirement": 8,
-  "Not a design role": 50,
-  "Not a motion role": 303,
-  "Not open to India": 78,
-  "Older than window": 110,
-  "Pure video editing role": 63,
+  "Adjacent title without substantial motion work": 32,
+  "Character / film / game animation": 10,
+  "Generic product/UX designer (no motion specialisation in title)": 66,
+  "Graphic / illustration role": 32,
+  "Intern / junior / entry level": 22,
+  "Junior experience requirement": 10,
+  "Not a design role": 64,
+  "Not a motion role": 275,
+  "Not open to India": 83,
+  "Older than window": 113,
+  "Pure video editing role": 43,
   "Social content role": 2,
-  "Unpaid / volunteer": 2
+  "Talent pool / not a specific opening": 2,
+  "Unpaid / volunteer": 1
  },
  "excluded_samples": [
   {
@@ -32,6 +33,13 @@
    "source": "Himalayas",
    "title": "Motion Design Intern",
    "url": "https://himalayas.app/companies/noct/jobs/motion-design-intern?utm_source=api"
+  },
+  {
+   "company": "bored panda",
+   "reason": "Character / film / game animation",
+   "source": "Himalayas",
+   "title": "Freelance 3D Character Rigger & Animator",
+   "url": "https://himalayas.app/companies/jobs-boredpanda/jobs/freelance-3d-character-rigger-animator?utm_source=api"
   },
   {
    "company": "Outpost VFX",
@@ -62,13 +70,6 @@
    "url": "https://himalayas.app/companies/silverback-strategies/jobs/senior-motion-graphic-designer?utm_source=api"
   },
   {
-   "company": "DotYeti Design",
-   "reason": "Not open to India: Restricted to Brazil",
-   "source": "Himalayas",
-   "title": "Senior Motion Graphic Designer",
-   "url": "https://himalayas.app/companies/dotyeti-design/jobs/senior-motion-graphic-designer-5252290785?utm_source=api"
-  },
-  {
    "company": "Navigator HR",
    "reason": "Not open to India: Restricted to Pakistan",
    "source": "Himalayas",
@@ -76,18 +77,18 @@
    "url": "https://himalayas.app/companies/navigator-hr/jobs/senior-motion-graphics-designer?utm_source=api"
   },
   {
-   "company": "Pinterest",
+   "company": "Global Overview",
    "reason": "Not open to India: Restricted to United States",
    "source": "Himalayas",
-   "title": "Staff Motion Designer, Design Innovation",
-   "url": "https://himalayas.app/companies/pinterestcareers/jobs/staff-motion-designer-design-innovation-4550058863?utm_source=api"
+   "title": "Temp Senior Motion Designer",
+   "url": "https://himalayas.app/companies/global-overview/jobs/temp-senior-motion-designer?utm_source=api"
   },
   {
-   "company": "TalentCross",
-   "reason": "Not open to India: Restricted to Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Ba",
+   "company": "DotYeti Design",
+   "reason": "Not open to India: Restricted to Brazil",
    "source": "Himalayas",
-   "title": "Senior Brand & Motion Designer",
-   "url": "https://himalayas.app/companies/talentcross/jobs/senior-brand-motion-designer?utm_source=api"
+   "title": "Senior Motion Graphic Designer",
+   "url": "https://himalayas.app/companies/dotyeti-design/jobs/senior-motion-graphic-designer-5252290785?utm_source=api"
   },
   {
    "company": "HR Ways",
@@ -97,11 +98,18 @@
    "url": "https://himalayas.app/companies/hr-ways/jobs/senior-graphic-designer-2d-animator-remote-karachi-pkr-salary-7522981404?utm_source=api"
   },
   {
-   "company": "Barnstorm VFX",
+   "company": "PocketWatch, Inc.",
+   "reason": "Junior experience requirement",
+   "source": "Himalayas",
+   "title": "Digital Animator - Gen AI and Compositing (Temporary)",
+   "url": "https://himalayas.app/companies/pocketwatch-inc/jobs/digital-animator-gen-ai-and-compositing-temporary?utm_source=api"
+  },
+  {
+   "company": "Alloy",
    "reason": "Not open to India: Restricted to United States",
    "source": "Himalayas",
-   "title": "NEW YORK - Motion Graphics Artist",
-   "url": "https://himalayas.app/companies/barnstorm-vfx/jobs/new-york-motion-graphics-artist?utm_source=api"
+   "title": "Video Editor and Motion Designer (Freelance/Contract)",
+   "url": "https://himalayas.app/companies/alloycrew/jobs/video-editor-and-motion-designer-freelance-contract?utm_source=api"
   },
   {
    "company": "DEPT®",
@@ -118,6 +126,20 @@
    "url": "https://himalayas.app/companies/consensys-io/jobs/visual-and-motion-designer?utm_source=api"
   },
   {
+   "company": "Intagono",
+   "reason": "Not open to India: Restricted to Mexico",
+   "source": "Himalayas",
+   "title": "Diseñador motion para publicidad digital",
+   "url": "https://himalayas.app/companies/intagono/jobs/disenador-motion-para-publicidad-digital?utm_source=api"
+  },
+  {
+   "company": "Partyhat",
+   "reason": "Character / film / game animation",
+   "source": "Himalayas",
+   "title": "Animator",
+   "url": "https://himalayas.app/companies/partyhat/jobs/animator-8874702050?utm_source=api"
+  },
+  {
    "company": "Evolving Web",
    "reason": "Not open to India: Restricted to Canada",
    "source": "Himalayas",
@@ -132,11 +154,25 @@
    "url": "https://himalayas.app/companies/boosta/jobs/motion-designer-embody-3882993897?utm_source=api"
   },
   {
-   "company": "WeVote",
-   "reason": "Unpaid / volunteer",
+   "company": "HighLevel",
+   "reason": "Not open to India: Restricted to Spain, United Kingdom, United States",
    "source": "Himalayas",
-   "title": "Motion Graphics Designer 1",
-   "url": "https://himalayas.app/companies/wevote/jobs/motion-graphics-designer-1?utm_source=api"
+   "title": "Staff Product Designer, Graphics & Motion",
+   "url": "https://himalayas.app/companies/highlevel/jobs/staff-product-designer-graphics-motion?utm_source=api"
+  },
+  {
+   "company": "Kirin",
+   "reason": "Not open to India: Restricted to Argentina, South Korea, United States",
+   "source": "Himalayas",
+   "title": "消费硬件 CG 动态设计师 / CG Motion Designer – Consumer Hardware",
+   "url": "https://himalayas.app/companies/kirin/jobs/cg-cg-motion-designer-consumer-hardware?utm_source=api"
+  },
+  {
+   "company": "Clever Recruiting",
+   "reason": "Not open to India: Restricted to Germany",
+   "source": "Himalayas",
+   "title": "Senior Motion Designer",
+   "url": "https://himalayas.app/companies/clever-recruiting/jobs/senior-motion-designer?utm_source=api"
   },
   {
    "company": "Tenengroup Ltd.",
@@ -160,11 +196,18 @@
    "url": "https://himalayas.app/companies/gpc/jobs/graphic-designer-motion-ai-video-specialist-de-en?utm_source=api"
   },
   {
-   "company": "HighLevel",
-   "reason": "Not open to India: Restricted to Spain, United Kingdom, United States",
+   "company": "Inception-1",
+   "reason": "Junior experience requirement",
    "source": "Himalayas",
-   "title": "Staff Product Designer, Graphics & Motion",
-   "url": "https://himalayas.app/companies/highlevel/jobs/staff-product-designer-graphics-motion?utm_source=api"
+   "title": "Motion Designer / Creative Marketer",
+   "url": "https://himalayas.app/companies/inception-1/jobs/motion-designer-creative-marketer?utm_source=api"
+  },
+  {
+   "company": "ICONIC21",
+   "reason": "Character / film / game animation",
+   "source": "Himalayas",
+   "title": "2D Animator",
+   "url": "https://himalayas.app/companies/iconic21/jobs/2d-animator?utm_source=api"
   },
   {
    "company": "DotYeti Design",
@@ -174,6 +217,13 @@
    "url": "https://himalayas.app/companies/dotyeti-design/jobs/web-designer-webflow-web-motion-8727178713?utm_source=api"
   },
   {
+   "company": "Finch",
+   "reason": "Not open to India: Restricted to Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Ba",
+   "source": "Himalayas",
+   "title": "Graphic Designer – Digital Ads (Static & Motion) – Hourly Contract – Remote Lata",
+   "url": "https://himalayas.app/companies/finch/jobs/graphic-designer-digital-ads-static-motion-hourly-contract-remote-lata-7036832621?utm_source=api"
+  },
+  {
    "company": "DotYeti Design",
    "reason": "Not open to India: Restricted to Argentina",
    "source": "Himalayas",
@@ -181,81 +231,25 @@
    "url": "https://himalayas.app/companies/dotyeti-design/jobs/web-designer-webflow-web-motion?utm_source=api"
   },
   {
-   "company": "Reflex Media, Inc.",
-   "reason": "Not open to India: Restricted to United States",
-   "source": "Himalayas",
-   "title": "Integrated Designer, Motion & OOH",
-   "url": "https://himalayas.app/companies/reflex-media-inc/jobs/integrated-designer-motion-ooh?utm_source=api"
-  },
-  {
-   "company": "OKX",
-   "reason": "Not open to India: Restricted to Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, ",
-   "source": "Himalayas",
-   "title": "Social & Motion Brand Designer",
-   "url": "https://himalayas.app/companies/okx/jobs/social-motion-brand-designer?utm_source=api"
-  },
-  {
-   "company": "Mayflower",
-   "reason": "Not open to India: Restricted to Cyprus",
-   "source": "Himalayas",
-   "title": "Digital & Motion Designer",
-   "url": "https://himalayas.app/companies/mayflower/jobs/digital-motion-designer?utm_source=api"
-  },
-  {
-   "company": "Kirin",
-   "reason": "Not open to India: Restricted to Argentina, South Korea, United States",
-   "source": "Himalayas",
-   "title": "消费硬件 CG 动态设计师 / CG Motion Designer – Consumer Hardware",
-   "url": "https://himalayas.app/companies/kirin/jobs/cg-cg-motion-designer-consumer-hardware?utm_source=api"
-  },
-  {
-   "company": "Clever Recruiting",
-   "reason": "Not open to India: Restricted to Germany",
-   "source": "Himalayas",
-   "title": "Senior Motion Designer",
-   "url": "https://himalayas.app/companies/clever-recruiting/jobs/senior-motion-designer?utm_source=api"
-  },
-  {
-   "company": "GoFasti",
+   "company": "Finch",
    "reason": "Not open to India: Restricted to Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Ba",
    "source": "Himalayas",
-   "title": "1212 - Motion Graphics Designer",
-   "url": "https://himalayas.app/companies/gofasti/jobs/1212-motion-graphics-designer?utm_source=api"
+   "title": "Graphic Designer – Digital Ads (Static & Motion) – Hourly Contract – Remote Lata",
+   "url": "https://himalayas.app/companies/finch/jobs/graphic-designer-digital-ads-static-motion-hourly-contract-remote-lata?utm_source=api"
   },
   {
-   "company": "robusta",
-   "reason": "Junior experience requirement",
-   "source": "Himalayas",
-   "title": "Motion Designer - Remote - RTG (Immediate Hire)",
-   "url": "https://himalayas.app/companies/robusta/jobs/motion-designer-remote-rtg-immediate-hire?utm_source=api"
-  },
-  {
-   "company": "Red Door Collaborative",
-   "reason": "Not open to India: Restricted to United States",
-   "source": "Himalayas",
-   "title": "Motion & Animation Designer (Freelance)",
-   "url": "https://himalayas.app/companies/red-door-collaborative/jobs/motion-animation-designer-freelance?utm_source=api"
-  },
-  {
-   "company": "HH Global",
-   "reason": "Not open to India: Restricted to United States",
-   "source": "Himalayas",
-   "title": "Motion Designer",
-   "url": "https://himalayas.app/companies/hh-global/jobs/motion-designer?utm_source=api"
-  },
-  {
-   "company": "Intagono",
-   "reason": "Not open to India: Restricted to Mexico",
-   "source": "Himalayas",
-   "title": "Diseñador motion para publicidad digital",
-   "url": "https://himalayas.app/companies/intagono/jobs/disenador-motion-para-publicidad-digital?utm_source=api"
-  },
-  {
-   "company": "Superside",
-   "reason": "Not open to India: Restricted to LATAM",
+   "company": "HUSH",
+   "reason": "Not open to India: Restricted to USA",
    "source": "Jobicy",
-   "title": "Lead Creative (Motion Design)",
-   "url": "https://jobicy.com/jobs/163171-lead-creative-motion-design"
+   "title": "Freelance Motion Designer",
+   "url": "https://jobicy.com/jobs/172129-freelance-motion-designer"
+  },
+  {
+   "company": "Origin",
+   "reason": "Junior experience requirement",
+   "source": "Workable job marketplace",
+   "title": "Motion & Brand Designer",
+   "url": "https://jobs.workable.com/view/di55igQDcmaavH3onWrH6C/motion-%26-brand-designer-in-bengaluru-at-origin"
   },
   {
    "company": "JoVE",
@@ -279,60 +273,88 @@
    "url": "https://jobs.workable.com/view/mDz6MBZsQUZ7nAUfDtdPCw/remote-motion-capture-(mocap)-animator-in-hyderabad-at-side"
   },
   {
-   "company": "Odopod Marketing Services",
+   "company": "Haus",
+   "reason": "Not open to India: On-site outside India (Los Angeles, California, United States), no sponsorship stated",
+   "source": "Workable job marketplace",
+   "title": "Senior 3D & Motion Designer",
+   "url": "https://jobs.workable.com/view/hakXB9UdAdUjEUnY81MxhP/hybrid-senior-3d-%26-motion-designer-in-los-angeles-at-haus"
+  },
+  {
+   "company": "Evolving Web",
+   "reason": "Not open to India: Restricted to Canada",
+   "source": "Workable job marketplace",
+   "title": "Motion designer freelance",
+   "url": "https://jobs.workable.com/view/ofa7ZJWWz38dFczGqTMURp/remote-motion-designer-freelance-in-montreal-at-evolving-web"
+  },
+  {
+   "company": "Visioneers",
+   "reason": "Not open to India: On-site outside India (Dubai, Dubai, United Arab Emirates), no sponsorship stated",
+   "source": "Workable job marketplace",
+   "title": "Motion Graphics & Design Lead",
+   "url": "https://jobs.workable.com/view/q59fnsiXah4dByZmG2cmn4/motion-graphics-%26-design-lead-in-dubai-at-visioneers"
+  },
+  {
+   "company": "CP Axtra",
+   "reason": "Not open to India: On-site outside India (Bangkok, Bangkok, Thailand), no sponsorship stated",
+   "source": "Workable job marketplace",
+   "title": "Senior Motion Graphic Designer (Contract)",
+   "url": "https://jobs.workable.com/view/wHC6n5sYGWhS4AbRZM4h5h/senior-motion-graphic-designer-(contract)-in-bangkok-at-cp-axtra"
+  },
+  {
+   "company": "CP Axtra",
+   "reason": "Not open to India: On-site outside India (Suanluang, Bangkok, Thailand), no sponsorship stated",
+   "source": "Workable job marketplace",
+   "title": "Senior Motion Graphic Designer (Contract)",
+   "url": "https://jobs.workable.com/view/7UoTPofcepiuVTakMPQCcU/senior-motion-graphic-designer-(contract)-in-suanluang-at-cp-axtra"
+  },
+  {
+   "company": "Visioneers",
+   "reason": "Not open to India: On-site outside India (Dubai, Dubai, United Arab Emirates), no sponsorship stated",
+   "source": "Workable job marketplace",
+   "title": "Motion Graphics & Design",
+   "url": "https://jobs.workable.com/view/jCwqW521oVHJu2ADb1D262/motion-graphics-%26-design-in-dubai-at-visioneers"
+  },
+  {
+   "company": "We Are Social",
    "reason": "Intern / junior / entry level",
-   "source": "Shine.com",
-   "title": "Junior Motion & Graphic Designer (Koregaon Park)",
-   "url": "https://www.shine.com/jobs/junior-motion-graphic-designer-koregaon-park/odopod-marketing-services/20287037"
+   "source": "Workable job marketplace",
+   "title": "Stage - Assistant.e Motion Designer & Cadreur Junior",
+   "url": "https://jobs.workable.com/view/wRERYeR631bBNFi5RghDkm/hybrid-stage---assistant.e-motion-designer-%26-cadreur-junior-in-paris-at-we-are-social"
   },
   {
-   "company": "Modmacon",
-   "reason": "Character / film / game animation",
-   "source": "Shine.com",
-   "title": "Animator/ Senior Animator",
-   "url": "https://www.shine.com/jobs/animator-senior-animator/modmacon/20155063"
+   "company": "Dubizzle MENA",
+   "reason": "Not open to India: On-site outside India (New Cairo City, Cairo Governorate, Egypt), no sponsorship stated",
+   "source": "Workable job marketplace",
+   "title": "Senior Multimedia Designer-Animator",
+   "url": "https://jobs.workable.com/view/fC9JJLoYCvZHXfySKAFrzJ/senior-multimedia-designer-animator-in-new-cairo-city-at-dubizzle-mena"
   },
   {
-   "company": "Lilo And Stitch Merchandise Pvt Ltd",
-   "reason": "Character / film / game animation",
-   "source": "Shine.com",
-   "title": "2D Animator",
-   "url": "https://www.shine.com/jobs/2d-animator/lilo-and-stitch-merchandise-pvt-ltd/20155435"
+   "company": "First Focus",
+   "reason": "Not open to India: On-site outside India (Muntinlupa, Metro Manila, Philippines), no sponsorship stated",
+   "source": "Workable job marketplace",
+   "title": "Video Editor & Animator",
+   "url": "https://jobs.workable.com/view/9hChA4eY35qsyNAndCpAUq/hybrid-video-editor-%26-animator-in-muntinlupa-at-first-focus"
   },
   {
-   "company": "Rendered Ideas",
-   "reason": "Character / film / game animation",
-   "source": "Shine.com",
-   "title": "2D Animator (Spine)",
-   "url": "https://www.shine.com/jobs/2d-animator-spine/rendered-ideas/20183255"
+   "company": "First Focus",
+   "reason": "Not open to India: On-site outside India (Pasig, Metro Manila, Philippines), no sponsorship stated",
+   "source": "Workable job marketplace",
+   "title": "Video Editor & Animator",
+   "url": "https://jobs.workable.com/view/n21XiiyxRobCJ8eg9sGwbE/hybrid-video-editor-%26-animator-in-pasig-at-first-focus"
   },
   {
-   "company": "Gamix Labs",
-   "reason": "Character / film / game animation",
-   "source": "Shine.com",
-   "title": "2D SPINE CHARACTER ANIMATOR",
-   "url": "https://www.shine.com/jobs/2d-spine-character-animator/gamix-labs/20197621"
+   "company": "Costello Medical",
+   "reason": "Talent pool / not a specific opening",
+   "source": "Workable job marketplace",
+   "title": "Graphic, Motion & Digital Designers - Expression of Interest",
+   "url": "https://jobs.workable.com/view/6gvjftMWUi9mdxiakPz1LG/hybrid-graphic%2C-motion-%26-digital-designers---expression-of-interest-in-edinburgh-at-costello-medical"
   },
   {
-   "company": "Lovely Professional University",
-   "reason": "Character / film / game animation",
-   "source": "Shine.com",
-   "title": "Senior 2D Animator",
-   "url": "https://www.shine.com/jobs/senior-2d-animator/lovely-professional-university/20199194"
-  },
-  {
-   "company": "Juego Studios",
-   "reason": "Character / film / game animation",
-   "source": "Shine.com",
-   "title": "2D Animator with Spine",
-   "url": "https://www.shine.com/jobs/2d-animator-with-spine/juego-studios/20282768"
-  },
-  {
-   "company": "Big Happy",
-   "reason": "Character / film / game animation",
-   "source": "Shine.com",
-   "title": "Senior 2D Animator",
-   "url": "https://www.shine.com/jobs/senior-2d-animator/big-happy/20200034"
+   "company": "Costello Medical",
+   "reason": "Talent pool / not a specific opening",
+   "source": "Workable job marketplace",
+   "title": "Graphic, Motion & Digital Designers - Expression of Interest",
+   "url": "https://jobs.workable.com/view/oMiTa4tuumNUANFrcCxcRm/hybrid-graphic%2C-motion-%26-digital-designers---expression-of-interest-in-manchester-at-costello-medical"
   },
   {
    "company": "Ruby Seven Studios, Inc.",
@@ -391,13 +413,6 @@
    "url": "https://job-boards.greenhouse.io/consensys/jobs/8500138"
   },
   {
-   "company": "Krea",
-   "reason": "Not open to India: On-site outside India (San Francisco • Remote (United States)), no sponsorship stated",
-   "source": "Krea careers (Ashby)",
-   "title": "Motion Designer",
-   "url": "https://jobs.ashbyhq.com/krea/a18b2fa2-e435-478f-9554-ed2e418987d6"
-  },
-  {
    "company": "Epic Games",
    "reason": "Character / film / game animation",
    "source": "Epic Games careers (Greenhouse)",
@@ -424,13 +439,6 @@
    "source": "Epic Games careers (Greenhouse)",
    "title": "Senior Animation OS Lead",
    "url": "https://epicgames.com/careers/jobs/6284373004?gh_jid=6284373004"
-  },
-  {
-   "company": "Pogo",
-   "reason": "Not open to India: Remote but limited to United States/Canada",
-   "source": "Pogo careers (Ashby)",
-   "title": "Motion Designer & Video Editor",
-   "url": "https://jobs.ashbyhq.com/joinpogo/982d8b87-316d-437c-92f3-6ae4bf7740b9"
   },
   {
    "company": "Story",
@@ -468,46 +476,11 @@
    "url": "https://jobs.ashbyhq.com/surfshark/b4a14271-ee69-4360-b048-76ba72a66e76"
   },
   {
-   "company": "Vox Media",
-   "reason": "Not open to India: On-site outside India (New York, NY), no sponsorship stated",
-   "source": "Vox Media careers (Greenhouse)",
-   "title": "Motion Design Lead",
-   "url": "http://boards.greenhouse.io/voxmedia/jobs/8232343?gh_jid=8232343"
-  },
-  {
    "company": "Jobgether",
    "reason": "Junior experience requirement",
    "source": "Jobgether careers (Lever)",
-   "title": "AI Performance Evaluator, Film, Theatre & Animation",
-   "url": "https://jobs.lever.co/jobgether/b15ed1e4-8341-4204-863a-531df82f3fca"
-  },
-  {
-   "company": "Jobgether",
-   "reason": "Junior experience requirement",
-   "source": "Jobgether careers (Lever)",
-   "title": "AI Performance Evaluator, Film, Theatre & Animation | Hindi Language Expertise",
-   "url": "https://jobs.lever.co/jobgether/c58bb645-1d21-41a8-ace0-63483023c57f"
-  },
-  {
-   "company": "Jobgether",
-   "reason": "Not open to India: Remote but limited to Spain",
-   "source": "Jobgether careers (Lever)",
-   "title": "AI Performance Evaluator, Film, Theatre & Animation | Spanish Language Expertise",
-   "url": "https://jobs.lever.co/jobgether/cd4eb050-8697-4ead-b280-6006c38560c0"
-  },
-  {
-   "company": "Jobgether",
-   "reason": "Not open to India: Remote but limited to Mexico",
-   "source": "Jobgether careers (Lever)",
-   "title": "Video Editor & Motion Designer - Mid Senior",
-   "url": "https://jobs.lever.co/jobgether/7fbb37b7-4a8f-4bb7-b6bc-79ac368f3399"
-  },
-  {
-   "company": "Jobgether",
-   "reason": "Not open to India: Remote but limited to Mexico",
-   "source": "Jobgether careers (Lever)",
-   "title": "Video Editor & Motion Designer — Mid-Level",
-   "url": "https://jobs.lever.co/jobgether/ee7f1eca-66d7-416a-8ff0-85c64e1ea617"
+   "title": "Customer Support Specialist ABB Motion Service",
+   "url": "https://jobs.lever.co/jobgether/53ed44bc-e9bb-493d-ba98-c31e66acd231"
   },
   {
    "company": "Landor",
@@ -538,28 +511,28 @@
    "url": "https://jobs.ashbyhq.com/universe/3a3d0685-6e8b-4717-b356-5581eaa635f5"
   }
  ],
- "finished_at": "2026-12-22T04:51:06Z",
+ "finished_at": "2026-12-31T10:35:03Z",
  "fx": {
-  "as_of": "Tue, 22 Dec 2026 00:02:31 +0000",
+  "as_of": "Thu, 31 Dec 2026 00:02:31 +0000",
   "source": "https://open.er-api.com/v6/latest/USD (ExchangeRate-API open access)",
-  "usd_inr": 92.496665
+  "usd_inr": 93.766649
  },
- "id": "20261222T044941Z",
+ "id": "20261231T103352Z",
  "india_checks": {
-  "companies": 115,
+  "companies": 119,
   "roles_clarified": 0,
   "verdicts": {
    "likely": 4,
    "no": 2,
-   "unclear": 4,
-   "yes": 105
+   "unclear": 3,
+   "yes": 110
   },
   "web_checked": 0
  },
- "kept": 49,
- "new_count": 0,
+ "kept": 27,
+ "new_count": 1,
  "pipeline_version": "2.1.0",
- "raw_count": 822,
+ "raw_count": 785,
  "source_status": {
   "ashby": {
    "boards": 90,
@@ -568,91 +541,92 @@
     "maxbeauty: HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/maxbeauty?includeCompensation=true: b''"
    ],
    "errors": 2,
-   "fetched": 49,
+   "fetched": 48,
    "ok": true
   },
   "cutshort": {
-   "fetched": 45,
-   "ms": 46535,
+   "fetched": 43,
+   "ms": 41862,
    "ok": true
   },
   "dribbble": {
    "fetched": 19,
-   "ms": 12504,
+   "ms": 10394,
    "ok": true
   },
   "greenhouse": {
    "boards": 88,
    "error_samples": [
     "nothing: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/nothing/jobs: b''",
+    "coursera: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/coursera/jobs: b''",
     "udemy: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs: b''"
    ],
-   "errors": 2,
-   "fetched": 50,
+   "errors": 3,
+   "fetched": 48,
    "ok": true
   },
   "himalayas": {
-   "fetched": 269,
-   "ms": 16501,
+   "fetched": 267,
+   "ms": 15270,
    "ok": true
   },
   "hn": {
    "fetched": 3,
-   "ms": 6950,
+   "ms": 7328,
    "ok": true
   },
   "jobicy": {
-   "fetched": 132,
-   "ms": 3183,
+   "fetched": 145,
+   "ms": 3065,
    "ok": true
   },
   "lever": {
-   "boards": 21,
+   "boards": 22,
    "errors": 0,
-   "fetched": 34,
+   "fetched": 18,
    "ok": true
   },
   "motionographer": {
    "fetched": 0,
-   "ms": 722,
+   "ms": 622,
    "ok": true
   },
   "remoteok": {
-   "fetched": 73,
-   "ms": 7394,
+   "fetched": 78,
+   "ms": 7347,
    "ok": true
   },
   "remotive": {
-   "fetched": 13,
-   "ms": 5029,
+   "fetched": 9,
+   "ms": 4622,
    "ok": true
   },
   "shine": {
-   "fetched": 31,
-   "ms": 12298,
+   "fetched": 3,
+   "ms": 6145,
    "ok": true
   },
   "smartrecruiters": {
    "boards": 7,
    "errors": 0,
-   "fetched": 4,
+   "fetched": 1,
    "ok": true
   },
   "workable": {
-   "fetched": 26,
-   "ms": 54186,
+   "fetched": 40,
+   "ms": 51409,
    "ok": true
   },
   "workingnomads": {
-   "fetched": 39,
-   "ms": 400,
+   "fetched": 35,
+   "ms": 376,
    "ok": true
   },
   "wwr": {
-   "fetched": 35,
-   "ms": 181,
+   "fetched": 28,
+   "ms": 511,
    "ok": true
   }
  },
- "started_at": "2026-12-22T04:49:41Z"
+ "started_at": "2026-12-31T10:33:52Z"
 }
