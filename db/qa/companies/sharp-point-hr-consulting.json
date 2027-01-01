@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-31T23:28:03Z",
+  "changed_at": "2027-01-01T03:58:47Z",
   "evidence": [
    {
-    "detail": "Quality Assurance Engineer - Qaqc — All India",
+    "detail": "Test Engineer - FAT, Ifat, Cfat — Pune, Nashik, Ratnagiri, Ahmednagar, Satara, Thane, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/quality-assurance-engineer-qaqc/sharp-point-hr-consulting/20566407",
+    "url": "https://www.shine.com/jobs/test-engineer-fat-ifat-cfat/sharp-point-hr-consulting/20436302",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-20T08:41:48Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "230b33d943",
+  "sig": "4609b97746",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

@@ -1,23 +1,22 @@
 {
  "apply_url": null,
- "board_apply": "https://www.shine.com/jobs/qa-engineer/igloo/20548948",
- "category": "Other",
+ "board_apply": "https://jobs.workable.com/view/rY7EibTFS7NpBerD5tqPuU/qa-engineer-in-pune-at-igloo",
+ "category": "Fintech",
  "comp_potential": "unknown",
  "company": "Igloo",
  "company_slug": "igloo",
  "concerns": [
   "Also asks for: API testing, Programming, Device logs (ADB/Charles)",
   "Office outside Mumbai — relocation within India",
-  "Pay not disclosed — ask for the range early",
-  "Reposted / refreshed listing — original posting is older"
+  "Pay not disclosed — ask for the range early"
  ],
  "contacts_count": 0,
- "content_hash": "d096873c3765",
+ "content_hash": "74c2de635854",
  "date_quality": "exact",
  "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-10-30T04:43:58Z",
- "fit": 73,
+ "fit": 84,
  "has_hiring_manager": false,
  "has_named_contact": false,
  "has_public_email": false,
@@ -33,70 +32,78 @@
   "visa": false
  },
  "kind": "qa-engineer",
- "last_verified": "2026-12-31T23:28:03Z",
- "location": "Pune, India",
+ "last_verified": "2027-01-01T03:58:47Z",
+ "location": "Pune, Maharashtra, India",
  "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/655279/logo",
  "needs_review": false,
  "official": false,
  "posted_at": "2026-10-30T04:02:12Z",
- "repost": true,
+ "repost": false,
  "requirements": [],
- "responsibilities": [],
+ "responsibilities": [
+  "We are seeking a QA Engineer in Pune to act as the final gatekeeper for our platform’s reliability. Working at the intersection of Product and Engineering, you will drive quality through end-to-end testing, automation, and AI-enhanced workflows. You’ll be responsible for ensuring that every release is seamless, scalable, and meets our rigorous standards for high availability..",
+  "Creating and maintaining test plans/test suites.",
+  "Collaborate with product managers and backend engineers to ensure the software development tasks can be completed within the aggressive timeline.",
+  "Cooperate with other software engineers to analyze bugs in the Production and Test environment.",
+  "Familiar with agile project quality assurance systems.",
+  "Bachelor’s degree or above in computer-related majors.",
+  "Total of 2-4 years of experience in software testing"
+ ],
  "salary": {
   "state": "unavailable"
  },
  "scores": {
-  "ai": 58,
+  "ai": 78,
   "comp": 60,
-  "company": 66,
+  "company": 95,
   "location": 78,
   "seniority": 100,
-  "skill": 66
+  "skill": 81
  },
  "seniority": "unspecified",
- "snippet": "Experience: 2 to 6 Yrs\nSkills: automation, API testing, UI automation, python, javascript, Jira, Git, end to end testing, Postman, Charles, testOps tools, CI CD tools, AI tools, test creation, bug reports\n(Summary from the Shine.com listing; open the posting for the full description.)",
- "source_primary": "Shine.com",
+ "snippet": "About Igloo \n\n Igloo (formerly Axinan) is the first full-stack insurtech firm to emerge from Singapore. With offices across Singapore, Indonesia, Thailand, the Philippines, Vietnam, Malaysia, China and India, Igloo is fueled by a mission of making insurance accessible and affordable for all. Igloo’s innovation solutions empower companies to eliminate operational risk, drive new revenue streams and optimise and enhanc",
+ "source_primary": "Workable job marketplace",
  "sources": [
-  {
-   "id": "shine",
-   "job_id": "20548948",
-   "kind": "board",
-   "name": "Shine.com",
-   "posted_at": "2026-12-30T18:36:00Z",
-   "seen_at": "2026-12-31T23:28:03Z",
-   "url": "https://www.shine.com/jobs/qa-engineer/igloo/20548948"
-  },
   {
    "id": "workable",
    "job_id": "d24a38df-c071-45fd-b05e-05e0c5cfcfd8",
    "kind": "board",
    "name": "Workable job marketplace",
    "posted_at": "2026-10-30T04:02:12Z",
-   "seen_at": "2026-12-31T23:28:03Z",
+   "seen_at": "2027-01-01T03:58:47Z",
    "url": "https://jobs.workable.com/view/rY7EibTFS7NpBerD5tqPuU/qa-engineer-in-pune-at-igloo"
   }
  ],
- "specializations": [],
+ "specializations": [
+  "Mobile apps",
+  "Web apps"
+ ],
  "status": "active",
- "tier": 3,
+ "tier": 1,
  "title": "QA Engineer",
  "tools": [
+  "Functional testing",
+  "Regression testing",
+  "Test cases & scenarios",
   "Bug reporting",
   "Jira",
   "API testing",
   "Programming",
+  "Agile / Scrum",
   "Device logs (ADB/Charles)"
  ],
  "track": "software",
- "updated_at": "2026-12-30T18:36:00Z",
- "url": "https://www.shine.com/jobs/qa-engineer/igloo/20548948",
+ "updated_at": null,
+ "url": "https://jobs.workable.com/view/rY7EibTFS7NpBerD5tqPuU/qa-engineer-in-pune-at-igloo",
  "why": [
   "QA / test engineer role",
-  "Already on your resume: Bug reporting, Jira",
-  "Asks for 2–6 years — you have about 2.5",
-  "Location lists India"
+  "Already on your resume: Functional testing, Regression testing, Test cases & scenarios, Bug reporting, Jira",
+  "Platforms you test on: Mobile apps",
+  "Fintech company",
+  "Location lists India",
+  "Asks for 2–4 years — you have about 2.5"
  ],
  "work_mode": "onsite",
- "years_max": 6,
+ "years_max": 4,
  "years_min": 2
 }

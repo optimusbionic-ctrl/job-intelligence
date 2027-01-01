@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-31T23:28:03Z",
+  "changed_at": "2027-01-01T03:58:47Z",
   "evidence": [
    {
-    "detail": "QA Testing & Automation — India - Bengaluru; India - Hyderabad; India - Pune",
+    "detail": "QA - ATP — India - Bengaluru",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8420056",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8401483",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-04T17:53:06Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "ef3d6050da",
+  "sig": "0928d42a46",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

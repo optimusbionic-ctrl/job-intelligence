@@ -1,22 +1,23 @@
 {
- "category": "Other",
+ "category": "Fintech",
  "classification": "Inferred from job description",
+ "domain": "iglooinsure.com",
  "india_hiring": {
   "board": null,
-  "changed_at": "2026-12-31T23:28:03Z",
+  "changed_at": "2027-01-01T03:58:47Z",
   "evidence": [
    {
-    "detail": "QA Engineer — Pune, India",
+    "detail": "QA Engineer — Pune, Maharashtra, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-engineer/igloo/20548948",
+    "url": "https://jobs.workable.com/view/rY7EibTFS7NpBerD5tqPuU/qa-engineer-in-pune-at-igloo",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-30T04:43:58Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "120ee0ce51",
+  "sig": "abc76ac118",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
@@ -24,7 +25,7 @@
  "logo": "https://workablehr.s3.amazonaws.com/uploads/account/logo/655279/logo",
  "name": "Igloo",
  "slug": "igloo",
- "tier": 3,
+ "tier": 1,
  "tracks": [
   "software"
  ]

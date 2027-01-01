@@ -1,14 +1,14 @@
 {
- "avg": 5625999,
+ "avg": 5617625,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 8907832,
+ "high": 8894573,
  "id": "qa-dataset-remote",
  "label": "Disclosed pay on remote QA postings (any region, this dataset)",
- "low": 5157166,
+ "low": 1872542,
  "market": "Remote (global)",
- "n": 15,
- "retrieved_at": "2026-12-31",
+ "n": 14,
+ "retrieved_at": "2027-01-01",
  "samples": [
   {
    "company": "Kwanii",
@@ -45,15 +45,6 @@
    "min": 16000,
    "title": "Quality Analyst with Akeneo",
    "url": "https://himalayas.app/companies/abn-innovations/jobs/quality-analyst-with-akeneo?utm_source=api"
-  },
-  {
-   "company": "Integrity Management Services, Inc.",
-   "currency": "USD",
-   "location": "United States",
-   "max": 65000,
-   "min": 45000,
-   "title": "Tester: Data Analytics & Technology (Full-time, Remote)",
-   "url": "https://himalayas.app/companies/integrity-management-services-inc/jobs/tester-data-analytics-technology-full-time-remote-6065364025?utm_source=api"
   },
   {
    "company": "Altia",

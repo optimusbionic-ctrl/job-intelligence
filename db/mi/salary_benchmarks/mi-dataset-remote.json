@@ -1,14 +1,14 @@
 {
- "avg": 12330314,
+ "avg": 12311961,
  "basis": "Interquartile range of posting midpoints, converted to INR at today's rate",
  "currency": "INR",
- "high": 18050080,
+ "high": 18023213,
  "id": "mi-dataset-remote",
  "label": "Disclosed pay on remote motion-design postings (any region, this dataset)",
- "low": 8193771,
+ "low": 8168799,
  "market": "Remote (global)",
  "n": 15,
- "retrieved_at": "2026-12-31",
+ "retrieved_at": "2027-01-01",
  "samples": [
   {
    "company": "Intagono",
@@ -121,11 +121,11 @@
   {
    "company": "Pinterest",
    "currency": "USD",
-   "location": "San Francisco, CA, US; Remote, US",
+   "location": "United States",
    "max": 326870,
    "min": 158765,
    "title": "Staff Motion Designer, Design Innovation",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8302281"
+   "url": "https://himalayas.app/companies/pinterestcareers/jobs/staff-motion-designer-design-innovation-4550058863?utm_source=api"
   },
   {
    "company": "Render",
