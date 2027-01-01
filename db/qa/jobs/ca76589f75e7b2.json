@@ -13,9 +13,9 @@
   "Reposted / refreshed listing — original posting is older"
  ],
  "contacts_count": 0,
- "content_hash": "4299eb6bdfbd",
+ "content_hash": "b18a13004932",
  "date_quality": "exact",
- "deadline": "2027-02-15T03:05:47Z",
+ "deadline": null,
  "employment": "full-time",
  "first_seen": "2026-12-17T16:56:27Z",
  "fit": 74,
@@ -32,12 +32,12 @@
   "visa": false
  },
  "kind": "automation",
- "last_verified": "2026-12-31T17:52:34Z",
+ "last_verified": "2027-01-01T12:38:39Z",
  "location": "Remote, India",
- "logo": "https://cdn-images.himalayas.app/ltd41qwmsl8g46a6eqrr7k0hkcj7",
+ "logo": null,
  "needs_review": false,
  "official": true,
- "posted_at": "2026-12-17T03:05:48Z",
+ "posted_at": "2026-12-31T14:53:53Z",
  "repost": true,
  "requirements": [
   "4+ years of professional experience in software QA and testing of production web applications.",
@@ -74,17 +74,8 @@
    "kind": "ats",
    "name": "Newsweek careers (Greenhouse)",
    "posted_at": "2026-12-31T14:53:53Z",
-   "seen_at": "2026-12-31T17:52:34Z",
+   "seen_at": "2027-01-01T12:38:39Z",
    "url": "https://job-boards.greenhouse.io/newsweek/jobs/4739365006"
-  },
-  {
-   "id": "himalayas",
-   "job_id": "https://himalayas.app/companies/newsweek/jobs/qa-engineer-134570127",
-   "kind": "board",
-   "name": "Himalayas",
-   "posted_at": "2026-12-17T03:05:48Z",
-   "seen_at": "2026-12-31T17:52:34Z",
-   "url": "https://himalayas.app/companies/newsweek/jobs/qa-engineer-134570127?utm_source=api"
   }
  ],
  "specializations": [
@@ -111,7 +102,7 @@
   "Programming"
  ],
  "track": "software",
- "updated_at": "2026-12-31T14:53:53Z",
+ "updated_at": null,
  "url": "https://job-boards.greenhouse.io/newsweek/jobs/4739365006",
  "why": [
   "Already on your resume: Regression testing, Smoke testing, Compatibility testing, Stress / load testing, UI testing, Exploratory testing",

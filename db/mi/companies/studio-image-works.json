@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-01T12:40:54Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphic Artist — Gurugram, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphic-artist/studio-image-works/20582333",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-01T12:40:54Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "37fdc84e29",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Studio Image Works",
+ "slug": "studio-image-works",
+ "tier": 3
+}

@@ -246,6 +246,10 @@
    "at": "2026-12-20T02:20:07Z",
    "ats": null
   },
+  "cogculture": {
+   "at": "2027-01-01T12:40:54Z",
+   "ats": null
+  },
   "colissia": {
    "at": "2026-12-19T20:34:46Z",
    "ats": null
@@ -960,7 +964,7 @@
    "ats": null
   },
   "tashiptaeventsentertainment": {
-   "at": "2026-12-17T10:30:09Z",
+   "at": "2027-01-01T12:40:54Z",
    "ats": null
   },
   "tataconsultancyservices": {
@@ -1055,7 +1059,7 @@
    "ats": null
   },
   "verneek": {
-   "at": "2026-12-17T10:30:09Z",
+   "at": "2027-01-01T12:40:54Z",
    "ats": null
   },
   "vervemediaindia": {
@@ -1143,9 +1147,10 @@
   }
  },
  "counts": {
-  "keep": 40,
-  "live": 84,
+  "closed": 5,
+  "keep": 15,
+  "live": 107,
   "stale": 148
  },
- "updated_at": "2027-01-01T04:03:00Z"
+ "updated_at": "2027-01-01T12:43:00Z"
 }

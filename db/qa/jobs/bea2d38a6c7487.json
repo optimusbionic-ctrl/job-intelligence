@@ -1,0 +1,103 @@
+{
+ "apply_url": null,
+ "board_apply": "https://himalayas.app/companies/vivistock/jobs/website-tester-freelance?utm_source=api",
+ "category": "Other",
+ "comp_potential": "listed_global",
+ "company": "Vivistock",
+ "company_slug": "vivistock",
+ "concerns": [
+  "Contract role"
+ ],
+ "contacts_count": 0,
+ "content_hash": "6aa396eaa827",
+ "date_quality": "exact",
+ "deadline": "2027-01-31T08:39:21Z",
+ "employment": "contract",
+ "first_seen": "2027-01-01T12:38:39Z",
+ "fit": 79,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "bea2d38a6c7487",
+ "include_reason": "Freelance / crowd-testing role",
+ "india": {
+  "cities": [],
+  "company": "likely",
+  "reason": "Worldwide remote",
+  "status": "likely",
+  "visa": false
+ },
+ "kind": "crowd",
+ "last_verified": "2027-01-01T12:38:39Z",
+ "location": "Worldwide",
+ "logo": "https://cdn-images.himalayas.app/nrhgkjpf99ynuh5amfr1iku9yv9e",
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2027-01-01T08:39:21Z",
+ "repost": false,
+ "requirements": [],
+ "responsibilities": [],
+ "salary": {
+  "applies_india": "unconfirmed",
+  "basis": "listed",
+  "currency": "EUR",
+  "fx_at": "Fri, 01 Jan 2027 00:02:31 +0000",
+  "fx_rate": 98.9836,
+  "inr_max": 3959343,
+  "inr_min": 3959343,
+  "max": 40000,
+  "min": 40000,
+  "note": "Listed for a worldwide-remote role; confirm it applies to India-based hires",
+  "original_period": "hourly",
+  "period": "annual",
+  "source_name": "Himalayas",
+  "source_url": "https://himalayas.app/companies/vivistock/jobs/website-tester-freelance?utm_source=api",
+  "state": "verified",
+  "verified_at": "2027-01-01T12:38:39Z"
+ },
+ "scores": {
+  "ai": 62,
+  "comp": 96,
+  "company": 66,
+  "location": 86,
+  "seniority": 84,
+  "skill": 79
+ },
+ "seniority": "unspecified",
+ "snippet": "We are looking for one person who tests our stock media shop and tells us clearly what is broken, confusing or badly designed.\n You choose one focus: usability, design or security. You use the shop like a customer: search, sign up, look at sets and templates. Then you send us a clear list: what you saw, where, why it matters and how you would fix it. For security we only want weak spots described. No exploits and no ",
+ "source_primary": "Himalayas",
+ "sources": [
+  {
+   "id": "himalayas",
+   "job_id": "https://himalayas.app/companies/vivistock/jobs/website-tester-freelance",
+   "kind": "board",
+   "name": "Himalayas",
+   "posted_at": "2027-01-01T08:39:21Z",
+   "seen_at": "2027-01-01T12:38:39Z",
+   "url": "https://himalayas.app/companies/vivistock/jobs/website-tester-freelance?utm_source=api"
+  }
+ ],
+ "specializations": [
+  "Web apps"
+ ],
+ "status": "active",
+ "tier": 3,
+ "title": "Website Tester (Freelance)",
+ "tools": [
+  "Stress / load testing",
+  "Usability testing",
+  "Bug reporting"
+ ],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://himalayas.app/companies/vivistock/jobs/website-tester-freelance?utm_source=api",
+ "why": [
+  "Freelance / crowd testing — paid per test cycle, remote",
+  "Already on your resume: Stress / load testing, Usability testing, Bug reporting",
+  "Pay is listed in the posting",
+  "Worldwide remote"
+ ],
+ "work_mode": "remote",
+ "years_max": null,
+ "years_min": null
+}

@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-01T12:40:54Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphics Artist — Thane, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphics-artist/freshbox-media-pvt-ltd/20569816",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-01T12:40:54Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "59ed2f39c6",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "FreshBox Media Pvt Ltd",
+ "slug": "freshbox-media-pvt-ltd",
+ "tier": 3
+}

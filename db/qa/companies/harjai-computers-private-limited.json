@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2027-01-01T03:58:47Z",
+  "changed_at": "2027-01-01T12:38:39Z",
   "evidence": [
    {
-    "detail": "Manual Tester - Manual Testing, Test Cases, Life Insurance — Mumbai City, India",
+    "detail": "Payment Tester - Swift — Navi Mumbai, Panvel, Bhiwandi, Thane, Vasai, Kalyan, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/manual-tester-manual-testing-test-cases-life-insurance/harjai-computers-private-limited/20388015",
+    "url": "https://www.shine.com/jobs/payment-tester-swift/harjai-computers-private-limited/20553898",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "6d44b9f5fc",
+  "sig": "ff1a2610a8",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },
