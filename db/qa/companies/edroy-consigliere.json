@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-02T01:33:03Z",
+  "evidence": [
+   {
+    "detail": "Manual Test Engineer — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/manual-test-engineer/edroy-consigliere/20581152",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-02T01:33:03Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "8fbc95fd01",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "EdRoy Consigliere",
+ "slug": "edroy-consigliere",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

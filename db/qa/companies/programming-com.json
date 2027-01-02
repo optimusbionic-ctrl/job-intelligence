@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-02T01:33:03Z",
+  "evidence": [
+   {
+    "detail": "Qa Engineer Agile — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-engineer-agile/programmingcom/20600563",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-02T01:33:03Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "057b8f91e5",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "programming.com",
+ "slug": "programming-com",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

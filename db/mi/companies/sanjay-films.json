@@ -1,0 +1,27 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-02T01:35:11Z",
+  "evidence": [
+   {
+    "detail": "Video Editor, Motion graphics designer and Assistant directors — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/video-editor-motion-graphics-designer-and-assistant-directors/sanjay-films/20594846",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-02T01:35:11Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "0b3a9624ed",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "SANJAY FILMS",
+ "slug": "sanjay-films",
+ "tier": 1
+}

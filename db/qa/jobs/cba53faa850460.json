@@ -1,0 +1,104 @@
+{
+ "apply_url": null,
+ "board_apply": "https://www.shine.com/jobs/qa-analyst-i-hybrid-work-model/quorum-business-solutions/20596045",
+ "category": "Other",
+ "comp_potential": "listed_good",
+ "company": "Quorum Business Solutions",
+ "company_slug": "quorum-business-solutions",
+ "concerns": [
+  "Automation-heavy role (Selenium/Appium-type scripting) — not on your resume yet",
+  "Also asks for: Programming",
+  "Entry-level role — pay may be at the lower end",
+  "Office outside Mumbai — relocation within India"
+ ],
+ "contacts_count": 0,
+ "content_hash": "747a3a9d190a",
+ "date_quality": "exact",
+ "deadline": null,
+ "employment": "full-time",
+ "first_seen": "2027-01-02T01:33:03Z",
+ "fit": 64,
+ "has_hiring_manager": false,
+ "has_named_contact": false,
+ "has_public_email": false,
+ "id": "cba53faa850460",
+ "include_reason": "Automation-heavy QA (SDET)",
+ "india": {
+  "cities": [
+   "Pune"
+  ],
+  "company": "yes",
+  "reason": "Location lists India",
+  "status": "confirmed",
+  "visa": false
+ },
+ "kind": "automation",
+ "last_verified": "2027-01-02T01:33:03Z",
+ "location": "Pune, India",
+ "logo": null,
+ "needs_review": false,
+ "official": false,
+ "posted_at": "2027-01-01T16:00:02Z",
+ "repost": false,
+ "requirements": [],
+ "responsibilities": [],
+ "salary": {
+  "applies_india": true,
+  "basis": "listed",
+  "currency": "INR",
+  "fx_at": "Sat, 02 Jan 2027 00:02:31 +0000",
+  "fx_rate": 1.0,
+  "inr_max": 500000,
+  "inr_min": 200000,
+  "max": 500000,
+  "min": 200000,
+  "note": "Listed in the posting",
+  "original_period": "annual",
+  "period": "annual",
+  "source_name": "Shine.com",
+  "source_url": "https://www.shine.com/jobs/qa-analyst-i-hybrid-work-model/quorum-business-solutions/20596045",
+  "state": "verified",
+  "verified_at": "2027-01-02T01:33:03Z"
+ },
+ "scores": {
+  "ai": 58,
+  "comp": 90,
+  "company": 66,
+  "location": 78,
+  "seniority": 100,
+  "skill": 24
+ },
+ "seniority": "junior",
+ "snippet": "Experience: 2 to 6 Yrs\nSkills: Selenium, Java, TestNG, JUnit, Jenkins, UI automation frameworks, bug triages, CICD pipelines, AIpowered tools, GitHub Actions\n(Summary from the Shine.com listing; open the posting for the full description.)",
+ "source_primary": "Shine.com",
+ "sources": [
+  {
+   "id": "shine",
+   "job_id": "20596045",
+   "kind": "board",
+   "name": "Shine.com",
+   "posted_at": "2027-01-01T16:00:02Z",
+   "seen_at": "2027-01-02T01:33:03Z",
+   "url": "https://www.shine.com/jobs/qa-analyst-i-hybrid-work-model/quorum-business-solutions/20596045"
+  }
+ ],
+ "specializations": [],
+ "status": "active",
+ "tier": 3,
+ "title": "QA Analyst I (Hybrid Work Model)",
+ "tools": [
+  "Test automation",
+  "Programming"
+ ],
+ "track": "software",
+ "updated_at": null,
+ "url": "https://www.shine.com/jobs/qa-analyst-i-hybrid-work-model/quorum-business-solutions/20596045",
+ "why": [
+  "Asks for 2–6 years — you have about 2.5",
+  "Pay is listed in the posting",
+  "Location lists India"
+ ],
+ "work_mode": "onsite",
+ "years_max": 6,
+ "years_min": 2
+}

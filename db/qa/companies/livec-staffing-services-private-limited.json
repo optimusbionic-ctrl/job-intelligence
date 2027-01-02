@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2027-01-01T20:31:22Z",
+  "changed_at": "2027-01-02T01:33:03Z",
   "evidence": [
    {
-    "detail": "Automation Tester - Automation Testing — All India",
+    "detail": "QA Tester - QA Testing — All India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/automation-tester-automation-testing/livec-staffing-services-private-limited/20438583",
+    "url": "https://www.shine.com/jobs/qa-tester-qa-testing/livec-staffing-services-private-limited/20551840",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-12-13T09:37:35Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "088e1cf753",
+  "sig": "30b1ed4fc0",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

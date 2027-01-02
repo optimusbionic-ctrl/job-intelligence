@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-02T01:33:03Z",
+  "evidence": [
+   {
+    "detail": "Software QA Tester — Vadodara, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-qa-tester/aviasole-technologies/20603990",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-02T01:33:03Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "9094d91e76",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "aviasole technologies",
+ "slug": "aviasole-technologies",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-02T01:33:03Z",
+  "evidence": [
+   {
+    "detail": "Tester — Pune, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/tester/arvind-envisol-pvt-ltd/20603154",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-02T01:33:03Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "3fe29fdecb",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Arvind Envisol Pvt. Ltd",
+ "slug": "arvind-envisol-pvt-ltd",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

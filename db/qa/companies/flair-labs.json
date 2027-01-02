@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-02T01:33:03Z",
+  "evidence": [
+   {
+    "detail": "QA Engineer — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa-engineer/flair-labs/20589731",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-02T01:33:03Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "8f80f2b789",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Flair Labs",
+ "slug": "flair-labs",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

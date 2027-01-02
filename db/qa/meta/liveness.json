@@ -129,7 +129,7 @@
    "ats": null
   },
   "appsassociates": {
-   "at": "2026-12-17T21:07:12Z",
+   "at": "2027-01-02T01:33:03Z",
    "ats": null
   },
   "aqm": {
@@ -549,6 +549,10 @@
   },
   "dsource": {
    "at": "2026-12-23T16:33:59Z",
+   "ats": null
+  },
+  "dwf": {
+   "at": "2027-01-02T01:33:03Z",
    "ats": null
   },
   "dynamicnext": {
@@ -2017,10 +2021,10 @@
   }
  },
  "counts": {
-  "closed": 2,
-  "keep": 113,
-  "live": 267,
-  "stale": 163
+  "closed": 1,
+  "keep": 95,
+  "live": 280,
+  "stale": 184
  },
- "updated_at": "2027-01-01T20:34:18Z"
+ "updated_at": "2027-01-02T01:35:10Z"
 }

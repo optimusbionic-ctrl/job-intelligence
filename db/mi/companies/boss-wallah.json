@@ -1,0 +1,27 @@
+{
+ "category": "AI",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-02T01:35:11Z",
+  "evidence": [
+   {
+    "detail": "Motion Graphic Designer & Video Editor — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/motion-graphic-designer-video-editor/boss-wallah/20591079",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-02T01:35:11Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "3320468a3c",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Boss Wallah",
+ "slug": "boss-wallah",
+ "tier": 1
+}
