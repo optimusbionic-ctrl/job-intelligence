@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-02T15:45:48Z",
+  "evidence": [
+   {
+    "detail": "OPENING  SOFTWARE TESTER (MANUAL TESTING) — All India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/job-opening-software-tester-manual-testing/testometer-edutech/20594897",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-02T15:45:48Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "93cc50ab0c",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "TestoMeter EduTech",
+ "slug": "testometer-edutech",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

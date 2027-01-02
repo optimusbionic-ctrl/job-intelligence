@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2027-01-02T08:26:51Z",
+  "changed_at": "2027-01-02T15:45:48Z",
   "evidence": [
    {
-    "detail": "QA Automation Engineer-CAD Testing — Pune, India",
+    "detail": "QA Engineer — Pune, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-automation-engineer-cad-testing/ncircle-tech-pvt-ltd/20516809",
+    "url": "https://www.shine.com/jobs/qa-engineer/ncircle-tech-pvt-ltd/20410353",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-23T14:44:10Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "f041902459",
+  "sig": "04834f3bfe",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

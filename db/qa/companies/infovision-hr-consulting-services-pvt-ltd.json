@@ -3,20 +3,20 @@
  "classification": "Inferred from job description",
  "india_hiring": {
   "board": null,
-  "changed_at": "2027-01-01T03:58:47Z",
+  "changed_at": "2027-01-02T15:45:48Z",
   "evidence": [
    {
-    "detail": "QA Tester - Testing, Functional, QA Testing — Navi Mumbai, Mumbai City, Dombivali, Thane, Kalyan, India",
+    "detail": "Test Engineer - Functional Testing, Manual Testing, Test Cases — Navi Mumbai, India",
     "kind": "posting",
     "label": "A current posting lists India as a location",
-    "url": "https://www.shine.com/jobs/qa-tester-testing-functional-qa-testing/infovision-hr-consulting-services-pvt-ltd/20333869",
+    "url": "https://www.shine.com/jobs/test-engineer-functional-testing-manual-testing-test-cases/infovision-hr-consulting-services-pvt-ltd/20593257",
     "weight": 5
    }
   ],
   "first_checked_at": "2026-10-19T13:24:59Z",
   "india_based": false,
   "method": "Careers board, posting text",
-  "sig": "8b0da56e4e",
+  "sig": "ebf97ee931",
   "summary": "A current posting lists India as a location.",
   "verdict": "yes"
  },

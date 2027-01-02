@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-02T15:45:48Z",
+  "evidence": [
+   {
+    "detail": "Software Tester — Surat, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/software-tester/casepoint/20590928",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-02T15:45:48Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "62c2ddff43",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Casepoint",
+ "slug": "casepoint",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}
