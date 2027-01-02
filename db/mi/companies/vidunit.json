@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-02T20:47:06Z",
+  "evidence": [
+   {
+    "detail": "Senior Animator — Maharashtra, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-animator/vidunit/20525532",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-02T20:47:06Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "fd33e23fce",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "VidUnit",
+ "slug": "vidunit",
+ "tier": 3
+}

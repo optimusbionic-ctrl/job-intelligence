@@ -1,0 +1,30 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-02T20:44:34Z",
+  "evidence": [
+   {
+    "detail": "QA — Mumbai City, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/qa/hoonartek/20605654",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-02T20:44:34Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "40dec56029",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "HoonarTek",
+ "slug": "hoonartek",
+ "tier": 3,
+ "tracks": [
+  "software"
+ ]
+}

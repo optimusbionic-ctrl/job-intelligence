@@ -36,6 +36,14 @@
    "at": "2026-12-29T02:55:10Z",
    "ats": null
   },
+  "adessose": {
+   "at": "2027-01-02T20:44:34Z",
+   "ats": null
+  },
+  "adhocsoftwares": {
+   "at": "2027-01-02T20:44:34Z",
+   "ats": null
+  },
   "adweb": {
    "at": "2026-12-04T17:53:06Z",
    "ats": null
@@ -323,6 +331,10 @@
    "at": "2026-11-20T11:02:00Z",
    "ats": null
   },
+  "brudite": {
+   "at": "2027-01-02T20:44:34Z",
+   "ats": null
+  },
   "burakmetering": {
    "at": "2027-01-02T08:26:51Z",
    "ats": null
@@ -336,7 +348,11 @@
    "ats": null
   },
   "capgemini": {
-   "at": "2026-11-03T18:55:47Z",
+   "at": "2027-01-02T20:44:34Z",
+   "ats": null
+  },
+  "capgeminiengineering": {
+   "at": "2027-01-02T20:44:34Z",
    "ats": null
   },
   "capgeminiservicesindia": {
@@ -499,16 +515,28 @@
    "at": "2026-12-23T08:40:41Z",
    "ats": null
   },
+  "danaher": {
+   "at": "2027-01-02T20:44:34Z",
+   "ats": null
+  },
   "danaincorporated": {
    "at": "2027-01-02T15:45:48Z",
    "ats": null
   },
   "dassaultsystmes": {
-   "at": "2026-12-18T12:31:41Z",
+   "at": "2027-01-02T20:44:34Z",
    "ats": null
   },
   "datavivmedianetwork": {
    "at": "2027-01-01T20:31:22Z",
+   "ats": null
+  },
+  "daten": {
+   "at": "2027-01-02T20:44:34Z",
+   "ats": null
+  },
+  "db": {
+   "at": "2027-01-02T20:44:34Z",
    "ats": null
   },
   "dcconsultants": {
@@ -629,6 +657,10 @@
   },
   "edgeq": {
    "at": "2026-12-30T15:39:07Z",
+   "ats": null
+  },
+  "edubex": {
+   "at": "2027-01-02T20:44:34Z",
    "ats": null
   },
   "edurelearning": {
@@ -1045,6 +1077,10 @@
    "at": "2026-12-10T05:43:11Z",
    "ats": null
   },
+  "jda": {
+   "at": "2027-01-02T20:44:34Z",
+   "ats": null
+  },
   "jero": {
    "at": "2026-12-04T17:53:06Z",
    "ats": null
@@ -1258,6 +1294,10 @@
    "at": "2026-11-03T19:56:44Z",
    "ats": null
   },
+  "ngglobalitservicesindia": {
+   "at": "2027-01-02T20:44:34Z",
+   "ats": null
+  },
   "ngoconsultingpartners": {
    "at": "2026-12-19T20:29:50Z",
    "ats": null
@@ -1461,6 +1501,10 @@
    "at": "2026-12-10T05:43:11Z",
    "ats": null
   },
+  "qktech": {
+   "at": "2027-01-02T20:44:34Z",
+   "ats": null
+  },
   "qualcomm": {
    "at": "2026-12-28T19:59:42Z",
    "ats": null
@@ -1483,6 +1527,10 @@
   },
   "quantumapptech": {
    "at": "2026-12-31T09:50:39Z",
+   "ats": null
+  },
+  "quenoxaglobal": {
+   "at": "2027-01-02T20:44:34Z",
    "ats": null
   },
   "questbusinesssolution": {
@@ -1677,6 +1725,14 @@
    "at": "2026-12-31T09:50:39Z",
    "ats": null
   },
+  "shyenatechyarns": {
+   "at": "2027-01-02T20:44:34Z",
+   "ats": null
+  },
+  "side": {
+   "at": "2027-01-02T20:44:34Z",
+   "ats": null
+  },
   "siemens": {
    "at": "2027-01-02T15:45:48Z",
    "ats": null
@@ -1746,7 +1802,7 @@
    "ats": null
   },
   "stavtarsolutions": {
-   "at": "2026-12-18T12:31:41Z",
+   "at": "2027-01-02T20:44:34Z",
    "ats": null
   },
   "stellartech": {
@@ -1766,7 +1822,7 @@
    "ats": null
   },
   "supplyhousecom": {
-   "at": "2026-12-18T12:31:41Z",
+   "at": "2027-01-02T20:44:34Z",
    "ats": null
   },
   "supremeconsulting": {
@@ -2004,6 +2060,10 @@
    "at": "2026-11-03T23:44:21Z",
    "ats": null
   },
+  "vjcoresoft": {
+   "at": "2027-01-02T20:44:34Z",
+   "ats": null
+  },
   "vlsbestsoft": {
    "at": "2027-01-01T03:58:47Z",
    "ats": null
@@ -2083,6 +2143,10 @@
    "at": "2027-01-01T12:38:39Z",
    "ats": null
   },
+  "xoriant": {
+   "at": "2027-01-02T20:44:34Z",
+   "ats": null
+  },
   "xperteez": {
    "at": "2026-12-19T13:06:37Z",
    "ats": null
@@ -2126,9 +2190,9 @@
  },
  "counts": {
   "closed": 2,
-  "keep": 74,
-  "live": 292,
-  "stale": 187
+  "keep": 81,
+  "live": 307,
+  "stale": 166
  },
- "updated_at": "2027-01-02T15:48:47Z"
+ "updated_at": "2027-01-02T20:46:56Z"
 }

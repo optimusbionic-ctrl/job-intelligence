@@ -1,0 +1,27 @@
+{
+ "category": "Other",
+ "classification": "Inferred from job description",
+ "india_hiring": {
+  "board": null,
+  "changed_at": "2027-01-02T20:47:06Z",
+  "evidence": [
+   {
+    "detail": "Senior Game Animator - I — Bangalore, India",
+    "kind": "posting",
+    "label": "A current posting lists India as a location",
+    "url": "https://www.shine.com/jobs/senior-game-animator-i/gameberry/20589677",
+    "weight": 5
+   }
+  ],
+  "first_checked_at": "2027-01-02T20:47:06Z",
+  "india_based": false,
+  "method": "Careers board, posting text",
+  "sig": "267cad5782",
+  "summary": "A current posting lists India as a location.",
+  "verdict": "yes"
+ },
+ "inferred": true,
+ "name": "Gameberry",
+ "slug": "gameberry",
+ "tier": 3
+}
